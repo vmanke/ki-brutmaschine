@@ -111,6 +111,11 @@ Stand: 2026-11-02.
   `brut-breed-ollama`, siehe „Echte Modelle über Ollama“. Die ersten drei Läufe auf der H200
   fasst [docs/ERGEBNISSE_STUFE2C_ERSTE_LAEUFE.md](docs/ERGEBNISSE_STUFE2C_ERSTE_LAEUFE.md)
   zusammen (PR #34).
+- **Teilpunkte auf Gittern (ADR 0012).** `brut-breed --domain grid-partial` bewertet eine
+  falsche Gitterantwort nach den Zellen, die sie über die unverändert kopierte Testeingabe
+  hinaus richtig hat, höchstens mit der Hälfte einer exakten Antwort. So bekommt die Auswahl
+  in Läufen mit echten Modellen ein Signal
+  ([ADR 0012](docs/adr/0012-grid-runs-can-give-partial-credit-so-real-models-leave-the-floor.md)).
 - **Eigene VM (PR #26, #30 und #31).** `tools/vm-setup.sh` richtet eine Ubuntu-24.04-VM mit
   einem Befehl ein, siehe „Eigene GPU-VM einrichten (freiwillig)“.
 

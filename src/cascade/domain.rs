@@ -148,6 +148,8 @@ pub enum DomainConfig {
     #[default]
     Grid,
     Circuits(CircuitConfig),
+    /// The grid puzzles with partial credit for wrong answers (`PartialGridDomain`).
+    GridPartial,
 }
 
 impl DomainConfig {
@@ -272,6 +274,136 @@ impl Domain for GridDomain {
     }
 }
 
+/// Weight of the partial credit next to an exact answer, which scores 1. A wrong answer
+/// scores at most this much, so one exact answer outweighs any partial one. Our choice; the
+/// split into a shaped similarity term and a bonus for the exact answer follows the reward of
+/// JaxARC (Aadam, Verma and Abdel-Mottaleb, arXiv:2601.17564, section on reward structures),
+/// not its weights.
+pub const PARTIAL_WEIGHT: f64 = 0.5;
+
+/// Share of cells of `a` equal to `truth` when both have the same shape, else None.
+fn cell_accuracy(a: &Grid, truth: &Grid) -> Option<f64> {
+    if a.len() != truth.len() || a.iter().zip(truth).any(|(x, y)| x.len() != y.len()) {
+        return None;
+    }
+
+    let cells: usize = truth.iter().map(Vec::len).sum();
+
+    if cells == 0 {
+        return None;
+    }
+
+    let equal: usize = a
+        .iter()
+        .zip(truth)
+        .map(|(x, y)| x.iter().zip(y).filter(|(u, v)| u == v).count())
+        .sum();
+
+    Some(equal as f64 / cells as f64)
+}
+
+/// The partial credit of a wrong `answer`, in [0, PARTIAL_WEIGHT): its cell accuracy above
+/// what copying the test input scores, scaled to the cells copying gets wrong. 0 for a
+/// different shape, for an answer no better than the copied input, and when the input
+/// already equals the truth.
+pub fn partial_credit(task: &Puzzle, answer: &Grid) -> f64 {
+    let Some(acc) = cell_accuracy(answer, &task.test_output) else {
+        return 0.0;
+    };
+    let base = cell_accuracy(&task.test_input, &task.test_output).unwrap_or(0.0);
+
+    if base >= 1.0 || acc <= base {
+        return 0.0;
+    }
+
+    PARTIAL_WEIGHT * ((acc - base) / (1.0 - base)).min(1.0)
+}
+
+/// The grid puzzles of Stage 2c with partial credit: an exact answer scores 1, a wrong one
+/// `partial_credit`. Everything else forwards to `GridDomain`, so prompts, panels, judges
+/// and the simulated model are the same. Fitness uses the graded value (`graded` is true);
+/// the solved count still counts exact answers only.
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub struct PartialGridDomain;
+
+impl Domain for PartialGridDomain {
+    type Task = Puzzle;
+    type Answer = Grid;
+
+    fn from_config(cfg: &BreedConfig) -> Result<Self> {
+        if cfg.domain == DomainConfig::GridPartial {
+            Ok(PartialGridDomain)
+        } else {
+            Err(BrutError::Invalid(
+                "breed config: this run breeds on grid puzzles with partial credit, but the config names another domain"
+                    .to_string(),
+            ))
+        }
+    }
+
+    fn panel(&self, seed: u64, n: usize) -> Vec<Puzzle> {
+        GridDomain.panel(seed, n)
+    }
+
+    fn task_id<'t>(&self, task: &'t Puzzle) -> &'t str {
+        GridDomain.task_id(task)
+    }
+
+    fn solve_prompt(&self, task: &Puzzle, previous: &[Grid]) -> String {
+        GridDomain.solve_prompt(task, previous)
+    }
+
+    fn judge_prompt(&self, task: &Puzzle, a: &Grid, b: &Grid) -> String {
+        GridDomain.judge_prompt(task, a, b)
+    }
+
+    fn parse_answer(&self, task: &Puzzle, text: &str) -> Option<Grid> {
+        GridDomain.parse_answer(task, text)
+    }
+
+    fn grade(&self, task: &Puzzle, answer: &Grid) -> Result<Grade> {
+        let right = answer == &task.test_output;
+
+        Ok(Grade {
+            correct: right,
+            solved: right,
+            value: if right {
+                1.0
+            } else {
+                partial_credit(task, answer)
+            },
+        })
+    }
+
+    fn prefer(&self, task: &Puzzle, a: &Grid, b: &Grid) -> Option<bool> {
+        GridDomain.prefer(task, a, b)
+    }
+
+    fn graded(&self) -> bool {
+        true
+    }
+
+    fn artefact(&self, answer: &Grid) -> Option<String> {
+        GridDomain.artefact(answer)
+    }
+
+    fn self_check_text(&self) -> &'static str {
+        GridDomain.self_check_text()
+    }
+
+    fn families(&self) -> Vec<&'static str> {
+        GridDomain.families()
+    }
+
+    fn strengths(&self, task: &Puzzle) -> Vec<f64> {
+        GridDomain.strengths(task)
+    }
+
+    fn example(&self, task: &Puzzle, answer: &Grid) -> Option<String> {
+        GridDomain.example(task, answer)
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -314,6 +446,58 @@ mod tests {
         assert!(!d.graded());
         assert_eq!(d.artefact(&right), None);
         assert_eq!(d.self_check_text(), SELF_CHECK_TEXT);
+    }
+
+    #[test]
+    fn partial_credit_rewards_cells_beyond_the_copied_input() {
+        let mut p = generate_panel(9, 1).remove(0);
+
+        p.test_input = vec![vec![0, 0], vec![0, 0]];
+        p.test_output = vec![vec![1, 1], vec![0, 0]];
+        let d = PartialGridDomain;
+
+        // Exact: 1. Copying the input: 0. One of the two changed cells right: half credit.
+        assert_eq!(
+            d.grade(&p, &p.test_output.clone()).expect("grade").value,
+            1.0
+        );
+        assert_eq!(
+            d.grade(&p, &p.test_input.clone()).expect("grade").value,
+            0.0
+        );
+        let half = d.grade(&p, &vec![vec![1, 0], vec![0, 0]]).expect("grade");
+        assert!(!half.solved && !half.correct);
+        assert!((half.value - PARTIAL_WEIGHT * 0.5).abs() < 1e-12);
+        // Another shape scores nothing; so does an answer worse than the copied input.
+        assert_eq!(d.grade(&p, &vec![vec![1, 1]]).expect("grade").value, 0.0);
+        assert_eq!(
+            d.grade(&p, &vec![vec![2, 2], vec![2, 2]])
+                .expect("grade")
+                .value,
+            0.0
+        );
+        assert!(d.graded());
+    }
+
+    #[test]
+    fn partial_grid_forwards_everything_else_and_checks_its_config() {
+        let (g, d) = (GridDomain, PartialGridDomain);
+        let panel = d.panel(9, 3);
+
+        assert_eq!(panel, g.panel(9, 3));
+        let p = &panel[0];
+        assert_eq!(d.solve_prompt(p, &[]), g.solve_prompt(p, &[]));
+        assert_eq!(d.families(), g.families());
+
+        let mut cfg = BreedConfig::default();
+        assert!(PartialGridDomain::from_config(&cfg).is_err());
+        cfg.domain = DomainConfig::GridPartial;
+        assert!(PartialGridDomain::from_config(&cfg).is_ok());
+        assert!(GridDomain::from_config(&cfg).is_err());
+        assert_eq!(
+            serde_json::to_value(&cfg.domain).expect("json"),
+            serde_json::json!("grid_partial")
+        );
     }
 
     #[test]
