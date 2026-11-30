@@ -1,6 +1,8 @@
 # Recherche: Definitionen von Leben, Minimalmodelle und Leben im Rechner
 
-Stand: 30. November 2026. Geprüft heißt: Titel, Autoren und Kernaussage am Abstract gelesen.
+Stand: 30. November 2026. Bei jeder Quelle steht, was gelesen wurde: der Volltext oder nur der
+Abstract. Aus einer Quelle, von der nur der Abstract gelesen wurde, steht hier nur, was der
+Abstract selbst sagt; sie trägt kein Argument darüber hinaus.
 Folgerungen für die Brutmaschine stehen getrennt; sie sind aus den Befunden abgeleitet und stehen
 so in keiner Quelle.
 
@@ -86,13 +88,6 @@ so in keiner Quelle.
   einer einfachen Form der Autopoiese. [geprüft, Abstract]
 - Das schließt an die Interozeption an: Gefühl als Modell des eigenen Zustands
   (`../seelen-modell/research-chemie-erleben.md`, Befund 2).
-
-### 5. Zwei Lager
-
-Joyce definiert Leben über Evolution, Varela, Maturana und Uribe über Selbsterhalt ohne
-Vermehrung. Gánti verbindet beides: Das Chemoton erfüllt die realen Lebenskriterien als
-Einzelnes, Evolution gehört zu den potenziellen. Diese Gegenüberstellung ist unsere Lesart der
-genannten Abstracts.
 
 ## Folgerungen für die Brutmaschine
 
