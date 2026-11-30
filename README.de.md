@@ -339,8 +339,9 @@ Archiv draußen.
 
 ### Mutation und Kreuzung
 
-Ein Kind eines CNN erhält genau einen Operator, gleichverteilt gezogen, wie bei
-Real et al. 2017 (ICML):
+Ein Kind eines CNN erhält genau einen Operator, gleichverteilt gezogen. Auch bei Real et al.
+2017 (ICML, arXiv:1703.01041) erhält jedes Kind eine Mutation, zufällig aus einer festen
+Liste gewählt; die Verteilung nennt das Paper nicht:
 
 | Operator | Änderung |
 |---|---|
@@ -517,7 +518,7 @@ Ticket 06 bringt ARC-Raster als Aufgaben der CNNs
 ([ADR 0010](docs/adr/0010-arc-grid-tasks-train-a-fresh-cnn-per-training-task-and-score-whole-grids.md)).
 Jede Trainingsaufgabe von ARC-AGI-1 wird zu einer **ARC-Rasteraufgabe**: ihre eigenen
 Paare und ihre Paare aus re-arc (Hodel 2024, arXiv:2404.07353, Vorabdruck), da eine
-Aufgabendatei nur 3 bis 9 Paare hält, meist 4. Jedes Raster liegt oben links auf einer
+Aufgabendatei nur 3 bis 12 Paare hält, meist 4. Jedes Raster liegt oben links auf einer
 **Leinwand** von 30x30 Zellen. Die Eingabe hat je Farbe einen Kanal, die Ausgabe je Zelle
 eine von 10 Farbklassen. Zellen außerhalb des Rasters zählen weder im Verlust noch in der
 Bewertung.

@@ -195,8 +195,9 @@ fit stays out, with a line in the archive.
 
 ### Mutation and crossover
 
-A child of one CNN gets exactly one operator, drawn uniformly at random, as in Real et
-al. 2017 (ICML):
+A child of one CNN gets exactly one operator, drawn uniformly at random. In Real et al.
+2017 (ICML, arXiv:1703.01041) each child also gets one mutation, picked at random from a
+fixed set; the paper does not state the distribution:
 
 | Operator | Change |
 |---|---|
@@ -357,7 +358,7 @@ validation scores compare.
 Ticket 06 brings ARC grids as tasks of the CNNs
 ([ADR 0010](docs/adr/0010-arc-grid-tasks-train-a-fresh-cnn-per-training-task-and-score-whole-grids.md)).
 Each ARC-AGI-1 training task becomes an **ARC grid task**: its own pairs and its pairs from
-re-arc (Hodel 2024, arXiv:2404.07353, preprint), since a task file holds only 3 to 9 pairs,
+re-arc (Hodel 2024, arXiv:2404.07353, preprint), since a task file holds only 3 to 12 pairs,
 4 in most. Each grid lies at the top left of a **canvas** of 30x30 cells. The input has one
 channel per colour, the output one of 10 colour classes per cell. Cells outside the grid
 count neither in the loss nor in the score.

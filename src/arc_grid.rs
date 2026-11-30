@@ -3,7 +3,7 @@
 //! Each ARC-AGI-1 training task becomes a grid-to-grid task with one colour class per cell,
 //! an ARC grid task (`ArcGridTask`). Its examples are the pairs of its task file and its
 //! re-arc generations (Hodel 2024, arXiv:2404.07353, preprint), since a task file alone
-//! holds only 3 to 9 pairs, 4 in most. A genome trains a fresh CNN on each task from its own
+//! holds only 3 to 12 pairs, 4 in most. A genome trains a fresh CNN on each task from its own
 //! seed, and the CNN is scored on the task's held-out examples (`train_and_score`): the
 //! share of whole output grids it gets right (exact match, `Metrics::primary`), and as a
 //! descriptive measure the share of right cells (`Metrics::accuracy`).
