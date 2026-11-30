@@ -48,11 +48,15 @@ DOI = re.compile(r"\b(10\.\d{4,9}/[^\s\"'<>\[\]{}|\\^`]+)")
 
 ATOM = "{http://www.w3.org/2005/Atom}"
 
+# Letters that NFKD does not decompose into a base letter plus accent.
+LETTERS = str.maketrans({"ı": "i", "ł": "l", "Ł": "L", "ø": "o", "Ø": "O", "đ": "d", "Đ": "D", "æ": "ae", "œ": "oe"})
+
 
 def fold(text):
     """Lowercase ASCII form, so 'Gödel' matches 'Godel' and 'Goedel'."""
     text = text.replace("ö", "oe").replace("ä", "ae").replace("ü", "ue").replace("ß", "ss")
     text = text.replace("Ö", "Oe").replace("Ä", "Ae").replace("Ü", "Ue")
+    text = text.translate(LETTERS)
     nfkd = unicodedata.normalize("NFKD", text)
 
     return "".join(c for c in nfkd if not unicodedata.combining(c)).lower()
@@ -60,6 +64,7 @@ def fold(text):
 
 def fold_plain(text):
     """Second folding without the German umlaut expansion: 'Gödel' -> 'godel'."""
+    text = text.translate(LETTERS)
     nfkd = unicodedata.normalize("NFKD", text)
 
     return "".join(c for c in nfkd if not unicodedata.combining(c)).lower()

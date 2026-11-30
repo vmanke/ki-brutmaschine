@@ -126,14 +126,14 @@ sprechen indirekt dagegen, dass kohärente Reaktionsdynamik Massenwirkung reprod
 | Restverbindungen zwischen Lagen können Barren Plateaus verhindern, aber nur mit Einbußen bei der Erfolgswahrscheinlichkeit („accompanied by a trade-off in success probability“). Die Arbeit nutzt dafür LCU. | Heredge, J., West, M., Hollenberg, L., Sevior, M. (2025), „Nonunitary quantum machine learning“, Phys. Rev. Applied 23, 044046, DOI 10.1103/PhysRevApplied.23.044046 | begutachtet; nur Zusammenfassung | bestätigt als Zusammenfassung |
 | Ein Vorabdruck mischt Eingangs- und Ausgangszustand mit Gewicht α und erzwingt Nichtnegativität und Normierung. [arxiv](https://arxiv.org/html/2604.15626v1) | „Bridge the Gap between Classical and Quantum Neural Networks with Residual Connections“, arXiv:2604.15626 | Preprint; Ausschnitt gesehen | bestätigt als Ausschnitt |
 | Neural ODEs werden mit Schrödinger- und Lindblad-Dynamik verbunden: das Netz lernt den Liouville-Operator, gelöst mit Euler- oder Runge-Kutta-Verfahren. [arxiv](https://arxiv.org/pdf/2207.09056) | „Learning quantum dissipation by the neural ordinary differential equation“, arXiv:2207.09056; „Learning quantum dynamics with latent neural ODEs“, arXiv:2110.10721 | Preprints; Ausschnitte gesehen, Zeitschriftendatensatz nicht geprüft | bestätigt als Ausschnitt |
-| Ein Netz, das die Schrödinger-Gleichung als tiefes Netz auffasst [arxiv](https://arxiv.org/pdf/2506.21537) | Nakajima, M., Tanaka, K., Hashimoto, T., „Neural Schrödinger equation: Physical law as deep neural network“, IEEE TNNLS 33(6), S. 2686 bis 2700, 2022 | nur als Literaturangabe in arXiv:2506.21537 gesehen | Datensatz nicht selbst geprüft |
+| Ein Netz, das die Schrödinger-Gleichung als tiefes Netz auffasst; gefunden über DiBrita, Han und Patel (ResQ) [arxiv](https://arxiv.org/pdf/2506.21537) | Nakajima, M., Tanaka, K., Hashimoto, T., „Neural Schrödinger equation: Physical law as deep neural network“, IEEE TNNLS 33(6), S. 2686 bis 2700, 2022 | nur als Literaturangabe in arXiv:2506.21537 gesehen | Datensatz nicht selbst geprüft |
 | He et al. 2016, E 2017, Haber und Ruthotto 2017, Chen et al. 2018 | nicht abgerufen | ohne Beleg | nicht geprüft |
 
 Keine der geprüften QNN-Arbeiten rechnet x + F(x) direkt als einzelne Unitäre. Wen et al. nutzen
 LCU mit Post-Selektion, Kashif und Al-Kuwari addieren klassische Messwerte.
 [springeropen](https://epjquantumtechnology.springeropen.com/articles/10.1140/epjqt/s40507-023-00216-8)
 [nature](https://www.nature.com/articles/s42005-024-01719-1) Ob die Normierung selbst eine
-brauchbare Nichtlinearität liefert, behauptet nur der Vorabdruck arXiv:2604.06866 qualitativ.
+brauchbare Nichtlinearität liefert, behauptet nur der Vorabdruck von Khatun, Karim und Usman, arXiv:2604.06866, qualitativ.
 [arxiv](https://arxiv.org/pdf/2604.06866) Eine begutachtete Quelle dafür haben wir nicht
 gefunden.
 
@@ -172,11 +172,12 @@ beansprucht. Für das Repository ist das kein Problem, weil ohnehin klassisch si
 | Ablation Doppelpendel mit Geschwindigkeiten: zufälliger Start 23 033 Bewertungen, 5 % Fehlschläge, ungefähr 7-mal langsamer als volles NEAT. Ohne Artbildung 25 600 Bewertungen, 25 % Fehlschläge. [utexas](https://nn.cs.utexas.edu/downloads/papers/stanley.ec02.pdf) [utexas](https://nn.cs.utexas.edu/downloads/papers/stanley.cec02.pdf) [gwern](https://gwern.net/doc/reinforcement-learning/exploration/2002-stanley.pdf) | Stanley und Miikkulainen 2002, Tabelle zur Ablation | begutachtet; Tabellenausschnitt gesehen | gemessen laut Quelle |
 | XOR: 100 Läufe, im Mittel 32 Generationen (4 755 Netze, Standardabweichung 2 553), kein Fehlschlag. Auf dem Pendel 25-mal schneller als Cellular Encoding und 5-mal schneller als ESP. [gwern](https://gwern.net/doc/reinforcement-learning/exploration/2002-stanley.pdf) | Stanley und Miikkulainen 2002 | begutachtet; Volltext gesehen | gemessen laut Quelle |
 | Neue Struktur senkt anfangs häufig die Fitness. Nicht funktionale Struktur wie bei GNARL wird eventuell nie angebunden. [gwern](https://gwern.net/doc/reinforcement-learning/exploration/2002-stanley.pdf) | Stanley und Miikkulainen 2002, Abschnitt 2.3 | begutachtet; Volltext gesehen | bestätigt |
-| Wagner 2008 „Robustness and evolvability: a paradox resolved“, Proc. R. Soc. B 275(1630), S. 91 bis 100 | nur als Literaturangabe in arXiv:2211.02270 gesehen [arxiv](https://arxiv.org/pdf/2211.02270) | ohne Inhaltsprüfung | nicht geprüft |
+| Wagner 2008 „Robustness and evolvability: a paradox resolved“, Proc. R. Soc. B 275(1630), S. 91 bis 100 | nur als Literaturangabe in arXiv:2211.02270 (Falk et al.) gesehen [arxiv](https://arxiv.org/pdf/2211.02270) | ohne Inhaltsprüfung | nicht geprüft |
 | Wagner und Altenberg 1996 | nicht abgerufen | ohne Beleg | nicht geprüft |
 
-Belegt ist, dass Evolvierbarkeit vor allem unter wechselnden, modular strukturierten Zielen
-entsteht. [arxiv](https://arxiv.org/pdf/1204.5999)
+In Simulationen entstehen Modularität und Evolvierbarkeit vor allem unter wechselnden, modular
+strukturierten Zielen (Kashtan und Alon 2005; Kashtan, Noor und Alon 2007).
+[pnas](https://doi.org/10.1073/pnas.0503610102) [pnas](https://doi.org/10.1073/pnas.0611630104)
 [phys](https://phys.org/news/2008-11-evolution-environments.html) Die Beschleunigung ist bei
 Kashtan und Alon angegeben, einen sauberen Faktor haben wir aber nicht gesehen. Für „minimal
 starten“ gegen „zufällig starten“ gibt es mit NEAT einen gemessenen Faktor von ungefähr 7.
@@ -240,7 +241,7 @@ Folgende Quellen sprechen gegen Teile der Hypothese.
   [nature](https://www.nature.com/articles/s42005-024-01719-1) Der Normierungsschritt der
   Hypothese ist in einer Simulation billig, auf Hardware wäre er es nicht.
 * Kashtan und Alon 2005 zeigen, dass Modularität unter festen Zielen schnell verloren geht.
-  [arxiv](https://arxiv.org/pdf/1204.5999) [pnas](https://www.pnas.org/doi/10.1073/pnas.0503610102)
+  [pnas](https://www.pnas.org/doi/10.1073/pnas.0503610102)
   Bleibt die Aufgabe in den 57 bestandenen Pilotläufen fest, ist nicht zu erwarten, dass eine
   vererbte Variationssteuerung erhalten bleibt. Der Vortest von Arm W widerspricht dieser
   Erwartung nicht, prüft ihre Erklärung aber nicht (siehe Nachtrag im Prüfvermerk).
@@ -260,7 +261,8 @@ Folgende Quellen sprechen gegen Teile der Hypothese.
 * Für die UND-Bedingung über drei Familien sollte ein Block mindestens zwei Reaktionen
   hintereinander zulassen.
 * Wenn die Seele ihre Variation selbst steuern soll, spricht die Literatur für wechselnde
-  Teilziele statt eines festen Ziels. [arxiv](https://arxiv.org/pdf/1204.5999)
+  Teilziele statt eines festen Ziels (Kashtan, Noor und Alon 2007).
+  [pnas](https://doi.org/10.1073/pnas.0611630104)
 
 ## Nicht bestätigt
 
@@ -276,7 +278,7 @@ Folgende Quellen sprechen gegen Teile der Hypothese.
 * Die Tabellenwerte zu γ = 0 bei Goyal et al. 2017, nicht gesehen.
 * Ein Beschleunigungsfaktor bei Kashtan und Alon 2005 und bei Kashtan, Noor und Alon 2007.
 * Inhalte von Wagner 2008 und Wagner und Altenberg 1996.
-* Die Zeitschriftenfassungen der Vorabdrucke arXiv:2207.09056 und 2110.10721.
+* Die Zeitschriftenfassungen der Vorabdrucke arXiv:2207.09056 (Chen und Wu) und 2110.10721.
 
 ## Vorbehalte
 
