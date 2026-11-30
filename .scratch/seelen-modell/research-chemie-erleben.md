@@ -1,7 +1,8 @@
 # Recherche: von der Chemie zum Erleben
 
 Stand: 30. November 2026. Geprüft heißt: Titel, Autoren und Kernaussage am Abstract gelesen.
-Folgerungen für die Brutmaschine stehen getrennt und sind Hypothesen.
+Folgerungen für die Brutmaschine stehen getrennt; sie sind aus den Befunden abgeleitet und stehen so
+in keiner Quelle.
 
 ## Frage
 
@@ -45,7 +46,7 @@ Bewusstsein? Gibt es eine Ebene zwischen Chemie und Information, die sich in ein
   Bewusstseinstheorien abgeleitete Indikatoren zeigen kein bewusstes KI-System, aber auch keine
   offensichtliche technische Hürde, Systeme zu bauen, die diese Indikatoren erfüllen. [geprüft, Abstract]
 
-## Folgerungen für die Brutmaschine (Hypothesen)
+## Folgerungen für die Brutmaschine
 
 1. Die Forschung trennt zwei Fragen. Wie Chemie Verhalten, Lernen und Gefühlszustände funktional
    steuert, ist gut beschrieben (Befunde 1 und 2). Warum dabei Erleben entsteht, erklärt keine
@@ -57,8 +58,8 @@ Bewusstsein? Gibt es eine Ebene zwischen Chemie und Information, die sich in ein
    (siehe research-wechselwirkung.md).
 4. Ein Gefühl wäre in diesem Modell die Schätzung des Workers über seinen eigenen Zustand
    (Seth, Barrett). Es wirkt auf die Verarbeitung zurück.
-5. Wechselwirkung: Urteile anderer Worker ändern die Zustandsgrößen eines Workers. Ob das Unterschiede
-   erzeugt oder angleicht, entscheidet der Versuch.
+5. Wechselwirkung: Urteile anderer Worker ändern die Zustandsgrößen eines Workers. Nach
+   research-wechselwirkung.md soll diese Wechselwirkung Unterschiede belohnen statt angleichen.
 
 ## Offen
 

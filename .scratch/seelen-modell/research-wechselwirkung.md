@@ -2,7 +2,7 @@
 
 Stand: 30. November 2026. Geprüft heißt: Titel, Autoren und Kernaussage am Abstract oder an der
 genannten Stelle gelesen. Schlussfolgerungen für die Brutmaschine stehen getrennt unter
-„Folgerungen“ und sind Hypothesen, keine Befunde.
+„Folgerungen“; sie sind aus den Befunden abgeleitet und stehen so in keiner Quelle.
 
 ## Frage
 
@@ -90,7 +90,7 @@ Wechselwirkungen auf die Leistung einer Gruppe?
   Multi-Agenten-Lernen von selbst. Agenten mit ähnlicher Rolle teilen ihr Lernen und spezialisieren
   sich auf Teilaufgaben. [geprüft, Abstract]
 
-## Folgerungen für die Brutmaschine (Hypothesen)
+## Folgerungen für die Brutmaschine
 
 1. Die jetzige Seele koppelt angleichend. Nach Lorenz et al. 2011 ist von einer solchen Kopplung kein
    Gewinn für die Gruppe zu erwarten. Das passt zum Nullbefund des Piloten. Die Hauptursache dort ist
@@ -100,10 +100,8 @@ Wechselwirkungen auf die Leistung einer Gruppe?
 3. Die Wechselwirkung sollte nach den Befunden 2 bis 4 und 6 Unterschiede belohnen: indirekte Effekte
    der Partner, Schwellen, die sich durch Ausführen senken, oder ein Strafterm für Ähnlichkeit wie bei
    NCL und Fitness Sharing.
-4. Ein Versuch dazu bräuchte drei Arme: ohne Wechselwirkung, mit angleichender Kopplung (der jetzige
-   Schritt 2) und mit differenzierender Wechselwirkung. Gemessen werden Lösezeit und Vielfalt der
-   Antworten. Die Vorhersage aus der Literatur ist, dass nur der dritte Arm die Vielfalt erhält.
-   Carter et al. 2014 und Yunis 2026 (arXiv:2608.28948) zeigen, dass das nicht garantiert ist.
+4. Die Gegenbefunde von Carter et al. 2014 und Yunis 2026 (arXiv:2608.28948) zeigen, dass
+   differenzierende Wechselwirkung nicht in jedem Fall Vielfalt oder Leistung bringt.
 
 ## Offen
 
