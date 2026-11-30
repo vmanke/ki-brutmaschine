@@ -1,0 +1,4352 @@
+{
+ "errors": [],
+ "resolved": {
+  "arxiv:2003.13720": {
+   "title": "Deep Molecular Programming: A Natural Implementation of Binary-Weight ReLU Neural Networks",
+   "authors": [
+    "Marko Vasic",
+    "Cameron Chalk",
+    "Sarfraz Khurshid",
+    "David Soloveichik"
+   ]
+  },
+  "arxiv:0706.1739": {
+   "title": "Speckle noise and dynamic range in coronagraphic images",
+   "authors": [
+    "Rémi Soummer",
+    "André Ferrari",
+    "Claude Aime",
+    "Laurent Jolissaint"
+   ]
+  },
+  "arxiv:2310.06272": {
+   "title": "Let Models Speak Ciphers: Multiagent Debate through Embeddings",
+   "authors": [
+    "Chau Pham",
+    "Boyi Liu",
+    "Yingxiang Yang",
+    "Zhengyu Chen",
+    "Tianyi Liu",
+    "Jianbo Yuan",
+    "Bryan A. Plummer",
+    "Zhaoran Wang",
+    "Hongxia Yang"
+   ]
+  },
+  "arxiv:2603.19461": {
+   "title": "Hyperagents",
+   "authors": [
+    "Jenny Zhang",
+    "Bingchen Zhao",
+    "Wannan Yang",
+    "Jakob Foerster",
+    "Jeff Clune",
+    "Minqi Jiang",
+    "Sam Devlin",
+    "Tatiana Shavrina"
+   ]
+  },
+  "arxiv:0705.0010": {
+   "title": "Critical phenomena in complex networks",
+   "authors": [
+    "S. N. Dorogovtsev",
+    "A. V. Goltsev",
+    "J. F. F. Mendes"
+   ]
+  },
+  "arxiv:2011.03861": {
+   "title": "Supervised learning in physical networks: From machine learning to learning machines",
+   "authors": [
+    "Menachem Stern",
+    "Daniel Hexner",
+    "Jason W. Rocks",
+    "Andrea J. Liu"
+   ]
+  },
+  "arxiv:2403.07059": {
+   "title": "Better than classical? The subtle art of benchmarking quantum machine learning models",
+   "authors": [
+    "Joseph Bowles",
+    "Shahnawaz Ahmed",
+    "Maria Schuld"
+   ]
+  },
+  "arxiv:1705.08023": {
+   "title": "Quantum speed limits: from Heisenberg's uncertainty principle to optimal quantum control",
+   "authors": [
+    "Sebastian Deffner",
+    "Steve Campbell"
+   ]
+  },
+  "arxiv:2506.11083": {
+   "title": "RedDebate: Safer Responses Through Multi-Agent Red Teaming Debates",
+   "authors": [
+    "Ali Asad",
+    "Stephen Obadinma",
+    "Radin Shayanfar",
+    "Xiaodan Zhu"
+   ]
+  },
+  "arxiv:1905.10985": {
+   "title": "AI-GAs: AI-generating algorithms, an alternate paradigm for producing general artificial intelligence",
+   "authors": [
+    "Jeff Clune"
+   ]
+  },
+  "arxiv:2305.03232": {
+   "title": "Neuromodulation Gated Transformer",
+   "authors": [
+    "Kobe Knowles",
+    "Joshua Bensemann",
+    "Diana Benavides-Prado",
+    "Vithya Yogarajan",
+    "Michael Witbrock",
+    "Gillian Dobbie",
+    "Yang Chen"
+   ]
+  },
+  "arxiv:2207.09056": {
+   "title": "Learning quantum dissipation by the neural ordinary differential equation",
+   "authors": [
+    "Li Chen",
+    "Yadong Wu"
+   ]
+  },
+  "arxiv:2207.06399": {
+   "title": "Pattern recognition in the nucleation kinetics of non-equilibrium self-assembly",
+   "authors": [
+    "Constantine Glen Evans",
+    "Jackson O'Brien",
+    "Erik Winfree",
+    "Arvind Murugan"
+   ]
+  },
+  "arxiv:1911.01547": {
+   "title": "On the Measure of Intelligence",
+   "authors": [
+    "François Chollet"
+   ]
+  },
+  "arxiv:2310.19791": {
+   "title": "LILO: Learning Interpretable Libraries by Compressing and Documenting Code",
+   "authors": [
+    "Gabriel Grand",
+    "Lionel Wong",
+    "Maddy Bowers",
+    "Theo X. Olausson",
+    "Muxin Liu",
+    "Joshua B. Tenenbaum",
+    "Jacob Andreas"
+   ]
+  },
+  "arxiv:1703.05052": {
+   "title": "Unconditionally Positive and Conservative Third Order Modified Patankar-Runge-Kutta Discretizations of Production-Destruction Systems",
+   "authors": [
+    "Stefan Kopecz",
+    "Andreas Meister"
+   ]
+  },
+  "arxiv:2002.09062": {
+   "title": "Autonomous Discovery of Unknown Reaction Pathways from Data by Chemical Reaction Neural Network",
+   "authors": [
+    "Weiqi Ji",
+    "Sili Deng"
+   ]
+  },
+  "arxiv:1202.2439": {
+   "title": "Asymptotic analysis of Hoppe trees",
+   "authors": [
+    "Kevin Leckey",
+    "Ralph Neininger"
+   ]
+  },
+  "arxiv:2604.15626": {
+   "title": "Bridge the Gap between Classical and Quantum Neural Networks with Residual Connections",
+   "authors": [
+    "Junxu Li"
+   ]
+  },
+  "arxiv:0803.2316": {
+   "title": "On the CNOT-cost of TOFFOLI gates",
+   "authors": [
+    "Vivek V. Shende",
+    "Igor L. Markov"
+   ]
+  },
+  "arxiv:2012.14905": {
+   "title": "Meta Learning Backpropagation And Improving It",
+   "authors": [
+    "Louis Kirsch",
+    "Jürgen Schmidhuber"
+   ]
+  },
+  "arxiv:2006.04439": {
+   "title": "Liquid Time-constant Networks",
+   "authors": [
+    "Ramin Hasani",
+    "Mathias Lechner",
+    "Alexander Amini",
+    "Daniela Rus",
+    "Radu Grosu"
+   ]
+  },
+  "arxiv:2404.07353": {
+   "title": "Addressing the Abstraction and Reasoning Corpus via Procedural Example Generation",
+   "authors": [
+    "Michael Hodel"
+   ]
+  },
+  "arxiv:2508.14531": {
+   "title": "Quantum Petri Nets with Event Structures semantics",
+   "authors": [
+    "Julien Saan Joachim",
+    "Marc de Visme",
+    "Stefan Haar"
+   ]
+  },
+  "arxiv:1803.03453": {
+   "title": "The Surprising Creativity of Digital Evolution: A Collection of Anecdotes from the Evolutionary Computation and Artificial Life Research Communities",
+   "authors": [
+    "Joel Lehman",
+    "Jeff Clune",
+    "Dusan Misevic",
+    "Christoph Adami",
+    "Lee Altenberg",
+    "Julie Beaulieu",
+    "Peter J. Bentley",
+    "Samuel Bernard",
+    "Guillaume Beslon",
+    "David M. Bryson",
+    "Patryk Chrabaszcz",
+    "Nick Cheney",
+    "Antoine Cully",
+    "Stephane Doncieux",
+    "Fred C. Dyer",
+    "Kai Olav Ellefsen",
+    "Robert Feldt",
+    "Stephan Fischer",
+    "Stephanie Forrest",
+    "Antoine Frénoy",
+    "Christian Gagné",
+    "Leni Le Goff",
+    "Laura M. Grabowski",
+    "Babak Hodjat",
+    "Frank Hutter",
+    "Laurent Keller",
+    "Carole Knibbe",
+    "Peter Krcah",
+    "Richard E. Lenski",
+    "Hod Lipson",
+    "Robert MacCurdy",
+    "Carlos Maestre",
+    "Risto Miikkulainen",
+    "Sara Mitri",
+    "David E. Moriarty",
+    "Jean-Baptiste Mouret",
+    "Anh Nguyen",
+    "Charles Ofria",
+    "Marc Parizeau",
+    "David Parsons",
+    "Robert T. Pennock",
+    "William F. Punch",
+    "Thomas S. Ray",
+    "Marc Schoenauer",
+    "Eric Shulte",
+    "Karl Sims",
+    "Kenneth O. Stanley",
+    "François Taddei",
+    "Danesh Tarapore",
+    "Simon Thibault",
+    "Westley Weimer",
+    "Richard Watson",
+    "Jason Yosinski"
+   ]
+  },
+  "arxiv:2602.05463": {
+   "title": "Thermodynamic Limits of Physical Intelligence",
+   "authors": [
+    "Koichi Takahashi",
+    "Yusuke Hayashi"
+   ]
+  },
+  "arxiv:2506.21537": {
+   "title": "ResQ: A Novel Framework to Implement Residual Neural Networks on Analog Rydberg Atom Quantum Computers",
+   "authors": [
+    "Nicholas S. DiBrita",
+    "Jason Han",
+    "Tirthak Patel"
+   ]
+  },
+  "arxiv:2506.13131": {
+   "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+   "authors": [
+    "Alexander Novikov",
+    "Ngân Vũ",
+    "Marvin Eisenberger",
+    "Emilien Dupont",
+    "Po-Sen Huang",
+    "Adam Zsolt Wagner",
+    "Sergey Shirobokov",
+    "Borislav Kozlovskii",
+    "Francisco J. R. Ruiz",
+    "Abbas Mehrabian",
+    "M. Pawan Kumar",
+    "Abigail See",
+    "Swarat Chaudhuri",
+    "George Holland",
+    "Alex Davies",
+    "Sebastian Nowozin",
+    "Pushmeet Kohli",
+    "Matej Balog"
+   ]
+  },
+  "arxiv:1101.5280": {
+   "title": "Extended Detailed Balance for Systems with Irreversible Reactions",
+   "authors": [
+    "A. N. Gorban",
+    "G. S. Yablonsky"
+   ]
+  },
+  "arxiv:1206.0758": {
+   "title": "A meet-in-the-middle algorithm for fast synthesis of depth-optimal quantum circuits",
+   "authors": [
+    "Matthew Amy",
+    "Dmitri Maslov",
+    "Michele Mosca",
+    "Martin Roetteler"
+   ]
+  },
+  "arxiv:1504.04909": {
+   "title": "Illuminating search spaces by mapping elites",
+   "authors": [
+    "Jean-Baptiste Mouret",
+    "Jeff Clune"
+   ]
+  },
+  "arxiv:1503.00909": {
+   "title": "The thermodynamics of computational copying in biochemical systems",
+   "authors": [
+    "Thomas E. Ouldridge",
+    "Christopher C. Govern",
+    "Pieter Rein ten Wolde"
+   ]
+  },
+  "arxiv:1602.07360": {
+   "title": "SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model size",
+   "authors": [
+    "Forrest N. Iandola",
+    "Song Han",
+    "Matthew W. Moskewicz",
+    "Khalid Ashraf",
+    "William J. Dally",
+    "Kurt Keutzer"
+   ]
+  },
+  "arxiv:1503.06537": {
+   "title": "Information and thermodynamics: Experimental verification of Landauer's erasure principle",
+   "authors": [
+    "Antoine Bérut",
+    "Artyom Petrosyan",
+    "Sergio Ciliberto"
+   ]
+  },
+  "arxiv:2311.00975": {
+   "title": "Autonomous Learning of Generative Models with Chemical Reaction Network Ensembles",
+   "authors": [
+    "William Poole",
+    "Thomas E. Ouldridge",
+    "Manoj Gopalkrishnan"
+   ]
+  },
+  "arxiv:2302.06675": {
+   "title": "Symbolic Discovery of Optimization Algorithms",
+   "authors": [
+    "Xiangning Chen",
+    "Chen Liang",
+    "Da Huang",
+    "Esteban Real",
+    "Kaiyuan Wang",
+    "Yao Liu",
+    "Hieu Pham",
+    "Xuanyi Dong",
+    "Thang Luong",
+    "Cho-Jui Hsieh",
+    "Yifeng Lu",
+    "Quoc V. Le"
+   ]
+  },
+  "arxiv:2306.01711": {
+   "title": "OMNI: Open-endedness via Models of human Notions of Interestingness",
+   "authors": [
+    "Jenny Zhang",
+    "Joel Lehman",
+    "Kenneth Stanley",
+    "Jeff Clune"
+   ]
+  },
+  "arxiv:2301.03962": {
+   "title": "A Unified Theory of Diversity in Ensemble Learning",
+   "authors": [
+    "Danny Wood",
+    "Tingting Mu",
+    "Andrew Webb",
+    "Henry Reeve",
+    "Mikel Luján",
+    "Gavin Brown"
+   ]
+  },
+  "arxiv:2510.04871": {
+   "title": "Less is More: Recursive Reasoning with Tiny Networks",
+   "authors": [
+    "Alexia Jolicoeur-Martineau"
+   ]
+  },
+  "arxiv:1809.07430": {
+   "title": "CRN++: Molecular Programming Language",
+   "authors": [
+    "Marko Vasic",
+    "David Soloveichik",
+    "Sarfraz Khurshid"
+   ]
+  },
+  "arxiv:1811.00045": {
+   "title": "Quantum-like modeling of the order effect in decision making: POVM viewpoint on the Wang-Busemeyer QQ-equality",
+   "authors": [
+    "Aleksandr Lebedev",
+    "Andrei Khrennikov"
+   ]
+  },
+  "arxiv:1210.0974": {
+   "title": "Quantum circuits of T-depth one",
+   "authors": [
+    "Peter Selinger"
+   ]
+  },
+  "arxiv:2609.17339": {
+   "title": "Local energetic coupling enhances the expressivity of chemical computation",
+   "authors": [
+    "Marco Tuccio",
+    "Jason W. Rocks",
+    "Joshua E. Goldford"
+   ]
+  },
+  "arxiv:1602.07257": {
+   "title": "Nonequilibrium Thermodynamics of Chemical Reaction Networks: Wisdom from Stochastic Thermodynamics",
+   "authors": [
+    "Riccardo Rao",
+    "Massimiliano Esposito"
+   ]
+  },
+  "arxiv:quant-ph/0009066": {
+   "title": "Classical wave-optics analogy of quantum information processing",
+   "authors": [
+    "Robert J. C. Spreeuw"
+   ]
+  },
+  "arxiv:1912.06116": {
+   "title": "E-values: Calibration, combination, and applications",
+   "authors": [
+    "Vladimir Vovk",
+    "Ruodu Wang"
+   ]
+  },
+  "arxiv:2010.13290": {
+   "title": "On reaction network implementations of neural networks",
+   "authors": [
+    "David F. Anderson",
+    "Badal Joshi",
+    "Abhishek Deshpande"
+   ]
+  },
+  "arxiv:2505.11831": {
+   "title": "ARC-AGI-2: A New Challenge for Frontier AI Reasoning Systems",
+   "authors": [
+    "Francois Chollet",
+    "Mike Knoop",
+    "Gregory Kamradt",
+    "Bryan Landers",
+    "Henry Pinkard"
+   ]
+  },
+  "arxiv:2411.07279": {
+   "title": "The Surprising Effectiveness of Test-Time Training for Few-Shot Learning",
+   "authors": [
+    "Ekin Akyürek",
+    "Mehul Damani",
+    "Adam Zweiger",
+    "Linlu Qiu",
+    "Han Guo",
+    "Jyothish Pari",
+    "Yoon Kim",
+    "Jacob Andreas"
+   ]
+  },
+  "arxiv:2603.28973": {
+   "title": "Bell's Inequality, Causal Bounds, and Quantum Bayesian Computation: A Unified Framework",
+   "authors": [
+    "Nick Polson",
+    "Vadim Sokolov",
+    "Daniel Zantedeschi"
+   ]
+  },
+  "arxiv:2603.24755": {
+   "title": "SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-Horizon Iterative Tasks",
+   "authors": [
+    "Gabriel Orlanski",
+    "Devjeet Roy",
+    "Alexander Yun",
+    "Changho Shin",
+    "Alex Gu",
+    "Albert Ge",
+    "Dyah Adila",
+    "Nicholas Roberts",
+    "Frederic Sala",
+    "Aws Albarghouthi"
+   ]
+  },
+  "arxiv:2305.07141": {
+   "title": "The ConceptARC Benchmark: Evaluating Understanding and Generalization in the ARC Domain",
+   "authors": [
+    "Arseny Moskvichev",
+    "Victor Vikram Odouard",
+    "Melanie Mitchell"
+   ]
+  },
+  "arxiv:1910.04098": {
+   "title": "Improving Generalization in Meta Reinforcement Learning using Learned Objectives",
+   "authors": [
+    "Louis Kirsch",
+    "Sjoerd van Steenkiste",
+    "Jürgen Schmidhuber"
+   ]
+  },
+  "arxiv:1204.4176": {
+   "title": "Deterministic Function Computation with Chemical Reaction Networks",
+   "authors": [
+    "Ho-Lin Chen",
+    "David Doty",
+    "David Soloveichik"
+   ]
+  },
+  "arxiv:1905.12561": {
+   "title": "Anti-efficient encoding in emergent communication",
+   "authors": [
+    "Rahma Chaabouni",
+    "Eugene Kharitonov",
+    "Emmanuel Dupoux",
+    "Marco Baroni"
+   ]
+  },
+  "arxiv:1508.03273": {
+   "title": "On the advantages of using relative phase Toffolis with an application to multiple control Toffoli optimization",
+   "authors": [
+    "Dmitri Maslov"
+   ]
+  },
+  "arxiv:2502.08788": {
+   "title": "Stop Overvaluing Multi-Agent Debate -- We Must Rethink Evaluation and Embrace Model Heterogeneity",
+   "authors": [
+    "Hangfan Zhang",
+    "Zhiyao Cui",
+    "Jianhao Chen",
+    "Xinrun Wang",
+    "Qiaosheng Zhang",
+    "Zhen Wang",
+    "Dinghao Wu",
+    "Shuyue Hu"
+   ]
+  },
+  "arxiv:2110.10721": {
+   "title": "Learning quantum dynamics with latent neural ODEs",
+   "authors": [
+    "Matthew Choi",
+    "Daniel Flam-Shepherd",
+    "Thi Ha Kyaw",
+    "Alán Aspuru-Guzik"
+   ]
+  },
+  "arxiv:2304.08467": {
+   "title": "Learning to Compress Prompts with Gist Tokens",
+   "authors": [
+    "Jesse Mu",
+    "Xiang Lisa Li",
+    "Noah Goodman"
+   ]
+  },
+  "arxiv:2604.06866": {
+   "title": "A hardware efficient quantum residual neural network without post-selection",
+   "authors": [
+    "Amena Khatun",
+    "Akib Karim",
+    "Muhammad Usman"
+   ]
+  },
+  "arxiv:2301.05349": {
+   "title": "Roadmap on structured waves",
+   "authors": [
+    "K. Y. Bliokh",
+    "E. Karimi",
+    "M. J. Padgett",
+    "M. A. Alonso",
+    "M. R. Dennis",
+    "A. Dudley",
+    "A. Forbes",
+    "S. Zahedpour",
+    "S. W. Hancock",
+    "H. M. Milchberg",
+    "S. Rotter",
+    "F. Nori",
+    "Ş. K. Özdemir",
+    "N. Bender",
+    "H. Cao",
+    "P. B. Corkum",
+    "C. Hernández-García",
+    "H. Ren",
+    "Y. Kivshar",
+    "M. G. Silveirinha",
+    "N. Engheta",
+    "A. Rauschenbeutel",
+    "P. Schneeweiss",
+    "J. Volz",
+    "D. Leykam",
+    "D. A. Smirnova",
+    "K. Rong",
+    "B. Wang",
+    "E. Hasman",
+    "M. F. Picardi",
+    "A. V. Zayats",
+    "F. J. Rodríguez-Fortuño",
+    "C. Yang",
+    "J. Ren",
+    "A. B. Khanikaev",
+    "A. Alù",
+    "E. Brasselet",
+    "M. Shats",
+    "J. Verbeeck",
+    "P. Schattschneider",
+    "D. Sarenac",
+    "D. G. Cory",
+    "D. Pushin",
+    "M. Birk",
+    "A. Gorlach",
+    "I. Kaminer",
+    "F. Cardano",
+    "L. Marrucci",
+    "M. Krenn",
+    "F. Marquardt"
+   ]
+  },
+  "arxiv:2101.03958": {
+   "title": "Evolving Reinforcement Learning Algorithms",
+   "authors": [
+    "John D. Co-Reyes",
+    "Yingjie Miao",
+    "Daiyi Peng",
+    "Esteban Real",
+    "Sergey Levine",
+    "Quoc V. Le",
+    "Honglak Lee",
+    "Aleksandra Faust"
+   ]
+  },
+  "arxiv:quant-ph/9908043": {
+   "title": "Ultimate physical limits to computation",
+   "authors": [
+    "Seth Lloyd"
+   ]
+  },
+  "arxiv:2305.19118": {
+   "title": "Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate",
+   "authors": [
+    "Tian Liang",
+    "Zhiwei He",
+    "Wenxiang Jiao",
+    "Xing Wang",
+    "Yan Wang",
+    "Rui Wang",
+    "Yujiu Yang",
+    "Shuming Shi",
+    "Zhaopeng Tu"
+   ]
+  },
+  "arxiv:2506.21734": {
+   "title": "Hierarchical Reasoning Model",
+   "authors": [
+    "Guan Wang",
+    "Jin Li",
+    "Yuhao Sun",
+    "Xing Chen",
+    "Changling Liu",
+    "Yue Wu",
+    "Meng Lu",
+    "Sen Song",
+    "Yasin Abbasi Yadkori"
+   ]
+  },
+  "arxiv:2411.02272": {
+   "title": "Combining Induction and Transduction for Abstract Reasoning",
+   "authors": [
+    "Wen-Ding Li",
+    "Keya Hu",
+    "Carter Larsen",
+    "Yuqing Wu",
+    "Simon Alford",
+    "Caleb Woo",
+    "Spencer M. Dunn",
+    "Hao Tang",
+    "Michelangelo Naim",
+    "Dat Nguyen",
+    "Wei-Long Zheng",
+    "Zenna Tavares",
+    "Yewen Pu",
+    "Kevin Ellis"
+   ]
+  },
+  "arxiv:1504.07422": {
+   "title": "Is there contextuality in behavioral and social systems?",
+   "authors": [
+    "Ehtibar Dzhafarov",
+    "Ru Zhang",
+    "Janne Kujala"
+   ]
+  },
+  "arxiv:1810.02854": {
+   "title": "Stochastic Chemical Reaction Networks for Robustly Approximating Arbitrary Probability Distributions",
+   "authors": [
+    "Daniele Cappelletti",
+    "Andrés Ortiz-Muñoz",
+    "David Anderson",
+    "Erik Winfree"
+   ]
+  },
+  "arxiv:2511.00162": {
+   "title": "ARC-GEN: A Mimetic Procedural Benchmark Generator for the Abstraction and Reasoning Corpus",
+   "authors": [
+    "Michael D. Moffitt"
+   ]
+  },
+  "arxiv:2108.13109": {
+   "title": "Signal-carrying speckle in Optical Coherence Tomography: a methodological review on biomedical applications",
+   "authors": [
+    "Vania Bastos Silva",
+    "Danilo Andrade De Jesus",
+    "Stefan Klein",
+    "Theo van Walsum",
+    "João Cardoso",
+    "Luisa Sánchez Brea",
+    "Pedro G. Vaz"
+   ]
+  },
+  "arxiv:1903.03096": {
+   "title": "Meta-Dataset: A Dataset of Datasets for Learning to Learn from Few Examples",
+   "authors": [
+    "Eleni Triantafillou",
+    "Tyler Zhu",
+    "Vincent Dumoulin",
+    "Pascal Lamblin",
+    "Utku Evci",
+    "Kelvin Xu",
+    "Ross Goroshin",
+    "Carles Gelada",
+    "Kevin Swersky",
+    "Pierre-Antoine Manzagol",
+    "Hugo Larochelle"
+   ]
+  },
+  "arxiv:2601.10679": {
+   "title": "Are Your Reasoning Models Reasoning or Guessing? A Mechanistic Analysis of Hierarchical Reasoning Models",
+   "authors": [
+    "Zirui Ren",
+    "Ziming Liu"
+   ]
+  },
+  "arxiv:2211.09760": {
+   "title": "VeLO: Training Versatile Learned Optimizers by Scaling Up",
+   "authors": [
+    "Luke Metz",
+    "James Harrison",
+    "C. Daniel Freeman",
+    "Amil Merchant",
+    "Lucas Beyer",
+    "James Bradbury",
+    "Naman Agrawal",
+    "Ben Poole",
+    "Igor Mordatch",
+    "Adam Roberts",
+    "Jascha Sohl-Dickstein"
+   ]
+  },
+  "arxiv:2002.10585": {
+   "title": "Backpropamine: training self-modifying neural networks with differentiable neuromodulated plasticity",
+   "authors": [
+    "Thomas Miconi",
+    "Aditya Rawal",
+    "Jeff Clune",
+    "Kenneth O. Stanley"
+   ]
+  },
+  "arxiv:2505.22954": {
+   "title": "Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents",
+   "authors": [
+    "Jenny Zhang",
+    "Shengran Hu",
+    "Cong Lu",
+    "Robert Lange",
+    "Jeff Clune"
+   ]
+  },
+  "arxiv:1803.01271": {
+   "title": "An Empirical Evaluation of Generic Convolutional and Recurrent Networks for Sequence Modeling",
+   "authors": [
+    "Shaojie Bai",
+    "J. Zico Kolter",
+    "Vladlen Koltun"
+   ]
+  },
+  "arxiv:2209.13085": {
+   "title": "Defining and Characterizing Reward Hacking",
+   "authors": [
+    "Joar Skalse",
+    "Nikolaus H. R. Howe",
+    "Dmitrii Krasheninnikov",
+    "David Krueger"
+   ]
+  },
+  "arxiv:2310.20048": {
+   "title": "A stochastic approximation for the finite-size Kuramoto-Sakaguchi model",
+   "authors": [
+    "Wenqi Yue",
+    "Georg A. Gottwald"
+   ]
+  },
+  "arxiv:2107.13681": {
+   "title": "Rate-Independent Computation in Continuous Chemical Reaction Networks",
+   "authors": [
+    "Ho-Lin Chen",
+    "David Doty",
+    "Wyatt Reeves",
+    "David Soloveichik"
+   ]
+  },
+  "arxiv:1308.4134": {
+   "title": "An algorithm for the T-count",
+   "authors": [
+    "David Gosset",
+    "Vadym Kliuchnikov",
+    "Michele Mosca",
+    "Vincent Russo"
+   ]
+  },
+  "arxiv:2405.15568": {
+   "title": "OMNI-EPIC: Open-endedness via Models of human Notions of Interestingness with Environments Programmed in Code",
+   "authors": [
+    "Maxence Faldor",
+    "Jenny Zhang",
+    "Antoine Cully",
+    "Jeff Clune"
+   ]
+  },
+  "arxiv:2206.09624": {
+   "title": "Algebraic Biochemistry: a Framework for Analog Online Computation in Cells",
+   "authors": [
+    "Mathieu Hemery",
+    "François Fages"
+   ]
+  },
+  "arxiv:1803.00314": {
+   "title": "Diversity and degrees of freedom in regression ensembles",
+   "authors": [
+    "Henry WJ Reeve",
+    "Gavin Brown"
+   ]
+  },
+  "arxiv:quant-ph/0404042": {
+   "title": "How does the entropy/information bound work ?",
+   "authors": [
+    "Jacob D. Bekenstein"
+   ]
+  },
+  "arxiv:2308.08708": {
+   "title": "Consciousness in Artificial Intelligence: Insights from the Science of Consciousness",
+   "authors": [
+    "Patrick Butlin",
+    "Robert Long",
+    "Eric Elmoznino",
+    "Yoshua Bengio",
+    "Jonathan Birch",
+    "Axel Constant",
+    "George Deane",
+    "Stephen M. Fleming",
+    "Chris Frith",
+    "Xu Ji",
+    "Ryota Kanai",
+    "Colin Klein",
+    "Grace Lindsay",
+    "Matthias Michel",
+    "Liad Mudrik",
+    "Megan A. K. Peters",
+    "Eric Schwitzgebel",
+    "Jonathan Simon",
+    "Rufin VanRullen"
+   ]
+  },
+  "arxiv:2305.06944": {
+   "title": "Quantum reaction-limited reaction-diffusion dynamics of annihilation processes",
+   "authors": [
+    "Gabriele Perfetto",
+    "Federico Carollo",
+    "Juan P. Garrahan",
+    "Igor Lesanovsky"
+   ]
+  },
+  "arxiv:1410.2849": {
+   "title": "Entropy in the Kuramoto model and its implications for the stability of partially synchronized states",
+   "authors": [
+    "Anders Nordenfelt"
+   ]
+  },
+  "arxiv:2406.03456": {
+   "title": "Recurrent neural chemical reaction networks that approximate arbitrary dynamics",
+   "authors": [
+    "Alexander Dack",
+    "Benjamin Qureshi",
+    "Thomas E. Ouldridge",
+    "Tomislav Plesa"
+   ]
+  },
+  "arxiv:2206.05831": {
+   "title": "Learning without neurons in physical systems",
+   "authors": [
+    "Menachem Stern",
+    "Arvind Murugan"
+   ]
+  },
+  "arxiv:2511.03700": {
+   "title": "Mean-field approach to finite-size fluctuations in the Kuramoto-Sakaguchi model",
+   "authors": [
+    "Oleh E. Omel'chenko",
+    "Georg A. Gottwald"
+   ]
+  },
+  "arxiv:1602.05179": {
+   "title": "Equilibrium Propagation: Bridging the Gap Between Energy-Based Models and Backpropagation",
+   "authors": [
+    "Benjamin Scellier",
+    "Yoshua Bengio"
+   ]
+  },
+  "arxiv:2409.00034": {
+   "title": "Neural CRNs: A Natural Implementation of Learning in Chemical Reaction Networks",
+   "authors": [
+    "Rajiv Teja Nagipogu",
+    "John H. Reif"
+   ]
+  },
+  "arxiv:2003.08039": {
+   "title": "ROMA: Multi-Agent Reinforcement Learning with Emergent Roles",
+   "authors": [
+    "Tonghan Wang",
+    "Heng Dong",
+    "Victor Lesser",
+    "Chongjie Zhang"
+   ]
+  },
+  "arxiv:1711.11240": {
+   "title": "Quantum Neuron: an elementary building block for machine learning on quantum computers",
+   "authors": [
+    "Yudong Cao",
+    "Gian Giacomo Guerreschi",
+    "Alán Aspuru-Guzik"
+   ]
+  },
+  "arxiv:2211.02270": {
+   "title": "Learning to learn: Non-equilibrium design protocols for adaptable materials",
+   "authors": [
+    "Martin J. Falk",
+    "Jiayi Wu",
+    "Ayanna Matthews",
+    "Vedant Sachdeva",
+    "Nidhi Pashine",
+    "Margaret Gardel",
+    "Sidney Nagel",
+    "Arvind Murugan"
+   ]
+  },
+  "arxiv:2512.06104": {
+   "title": "ARC-AGI Without Pretraining",
+   "authors": [
+    "Isaac Liao",
+    "Albert Gu"
+   ]
+  },
+  "arxiv:1704.04861": {
+   "title": "MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications",
+   "authors": [
+    "Andrew G. Howard",
+    "Menglong Zhu",
+    "Bo Chen",
+    "Dmitry Kalenichenko",
+    "Weijun Wang",
+    "Tobias Weyand",
+    "Marco Andreetto",
+    "Hartwig Adam"
+   ]
+  },
+  "arxiv:2106.03539": {
+   "title": "How to Bake Quantum into Your Pet Petri Nets and Have Your Net Theory Too",
+   "authors": [
+    "Heinz W. Schmidt"
+   ]
+  },
+  "arxiv:2509.04000": {
+   "title": "Directed evolution effectively selects for DNA based physical reservoir computing networks capable of multiple tasks",
+   "authors": [
+    "Tanmay Pandey",
+    "Petro Feketa",
+    "Jan Steinkühler"
+   ]
+  },
+  "arxiv:2006.12440": {
+   "title": "A polynomial time and space heuristic algorithm for T-count",
+   "authors": [
+    "Michele Mosca",
+    "Priyanka Mukhopadhyay"
+   ]
+  },
+  "arxiv:1804.00222": {
+   "title": "Meta-Learning Update Rules for Unsupervised Representation Learning",
+   "authors": [
+    "Luke Metz",
+    "Niru Maheswaranathan",
+    "Brian Cheung",
+    "Jascha Sohl-Dickstein"
+   ]
+  },
+  "arxiv:2408.08369": {
+   "title": "Quantum Buffer Design Using Petri Nets",
+   "authors": [
+    "Syed Asad Shah",
+    "A. Yavuz Oruç"
+   ]
+  },
+  "arxiv:0803.3042": {
+   "title": "Product-form stationary distributions for deficiency zero chemical reaction networks",
+   "authors": [
+    "David F. Anderson",
+    "Gheorghe Craciun",
+    "Thomas G. Kurtz"
+   ]
+  },
+  "arxiv:1602.04058": {
+   "title": "Quantum decision theory in simple risky choices",
+   "authors": [
+    "M. Favre",
+    "A. Wittwer",
+    "H. R. Heinimann",
+    "V. I. Yukalov",
+    "D. Sornette"
+   ]
+  },
+  "arxiv:2103.15341": {
+   "title": "Stiff Neural Ordinary Differential Equations",
+   "authors": [
+    "Suyong Kim",
+    "Weiqi Ji",
+    "Sili Deng",
+    "Yingbo Ma",
+    "Christopher Rackauckas"
+   ]
+  },
+  "arxiv:2006.04418": {
+   "title": "Learning Long-Term Dependencies in Irregularly-Sampled Time Series",
+   "authors": [
+    "Mathias Lechner",
+    "Ramin Hasani"
+   ]
+  },
+  "arxiv:quant-ph/0308006": {
+   "title": "Optimal Quantum Circuits for General Two-Qubit Gates",
+   "authors": [
+    "Farrokh Vatan",
+    "Colin Williams"
+   ]
+  },
+  "arxiv:1611.01491": {
+   "title": "Understanding Deep Neural Networks with Rectified Linear Units",
+   "authors": [
+    "Raman Arora",
+    "Amitabh Basu",
+    "Poorya Mianjy",
+    "Anirbit Mukherjee"
+   ]
+  },
+  "arxiv:1703.01041": {
+   "title": "Large-Scale Evolution of Image Classifiers",
+   "authors": [
+    "Esteban Real",
+    "Sherry Moore",
+    "Andrew Selle",
+    "Saurabh Saxena",
+    "Yutaka Leon Suematsu",
+    "Jie Tan",
+    "Quoc Le",
+    "Alex Kurakin"
+   ]
+  },
+  "arxiv:2608.18066": {
+   "title": "On the Fragility of Self-Improving Agents: Variance, Task Order, and Underspecification",
+   "authors": [
+    "Qinyuan Ye",
+    "Yu Li",
+    "Yada Pruksachatkun",
+    "Jiaxin Zhang",
+    "Chien-Sheng Wu"
+   ]
+  },
+  "arxiv:1606.07413": {
+   "title": "Parallelizing quantum circuit synthesis",
+   "authors": [
+    "Olivia Di Matteo",
+    "Michele Mosca"
+   ]
+  },
+  "arxiv:2609.17817": {
+   "title": "Reflections on Trusting Trust, Revisited: Contaminating Self-Modifying AI Coding Agents with Poisoned Benchmarks",
+   "authors": [
+    "Franziska Roesner",
+    "Tadayoshi Kohno"
+   ]
+  },
+  "arxiv:2311.04018": {
+   "title": "Quantum reaction-limited reaction-diffusion dynamics of noninteracting Bose gases",
+   "authors": [
+    "Shiphrah Rowlands",
+    "Igor Lesanovsky",
+    "Gabriele Perfetto"
+   ]
+  },
+  "arxiv:2409.05827": {
+   "title": "Limits on the computational expressivity of non-equilibrium biophysical processes",
+   "authors": [
+    "Carlos Floyd",
+    "Aaron R. Dinner",
+    "Arvind Murugan",
+    "Suriyanarayanan Vaikuntanathan"
+   ]
+  },
+  "arxiv:1806.07366": {
+   "title": "Neural Ordinary Differential Equations",
+   "authors": [
+    "Ricky T. Q. Chen",
+    "Yulia Rubanova",
+    "Jesse Bettencourt",
+    "David Duvenaud"
+   ]
+  },
+  "arxiv:1902.07638": {
+   "title": "Random Search and Reproducibility for Neural Architecture Search",
+   "authors": [
+    "Liam Li",
+    "Ameet Talwalkar"
+   ]
+  },
+  "arxiv:2408.03314": {
+   "title": "Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters",
+   "authors": [
+    "Charlie Snell",
+    "Jaehoon Lee",
+    "Kelvin Xu",
+    "Aviral Kumar"
+   ]
+  },
+  "arxiv:1907.07266": {
+   "title": "Realizations of kinetic differential equations",
+   "authors": [
+    "G. Craciun",
+    "M. D. Johnston",
+    "G. Szederkényi",
+    "E. Tonello",
+    "J. Tóth",
+    "P. Y. Yu"
+   ]
+  },
+  "arxiv:2606.26294": {
+   "title": "The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators",
+   "authors": [
+    "Alex Iacob",
+    "Andrej Jovanović",
+    "William F. Shen",
+    "Daniel Burkhardt",
+    "Meghdad Kurmanji",
+    "Nurbek Tastan",
+    "Lorenzo Sani",
+    "Niccolò Alberto Elia Venanzi",
+    "Jiayi Nie",
+    "Ambroise Odonnat",
+    "Zeyu Cao",
+    "Bill Marino",
+    "Xinchi Qiu",
+    "Rika Antonova",
+    "Nicholas D. Lane"
+   ]
+  },
+  "arxiv:2205.06313": {
+   "title": "Detailed Balanced Chemical Reaction Networks as Generalized Boltzmann Machines",
+   "authors": [
+    "William Poole",
+    "Thomas Ouldridge",
+    "Manoj Gopalkrishnan",
+    "Erik Winfree"
+   ]
+  },
+  "arxiv:2302.02714": {
+   "title": "Differentiable Programming of Chemical Reaction Networks",
+   "authors": [
+    "Alexander Mordvintsev",
+    "Ettore Randazzo",
+    "Eyvind Niklasson"
+   ]
+  },
+  "arxiv:2310.02782": {
+   "title": "Discovering General Reinforcement Learning Algorithms with Adversarial Environment Design",
+   "authors": [
+    "Matthew Thomas Jackson",
+    "Minqi Jiang",
+    "Jack Parker-Holder",
+    "Risto Vuorio",
+    "Chris Lu",
+    "Gregory Farquhar",
+    "Shimon Whiteson",
+    "Jakob Nicolaus Foerster"
+   ]
+  },
+  "arxiv:1606.03430": {
+   "title": "Quantum-like models cannot account for the conjunction fallacy",
+   "authors": [
+    "Thomas Boyer-Kassem",
+    "Sébastien Duchêne",
+    "Eric Guerci"
+   ]
+  },
+  "arxiv:quant-ph/0308045": {
+   "title": "Recognizing Small-Circuit Structure in Two-Qubit Operators and Timing Hamiltonians to Compute Controlled-Not Gates",
+   "authors": [
+    "Vivek V. Shende",
+    "Stephen S. Bullock",
+    "Igor L. Markov"
+   ]
+  },
+  "arxiv:2406.20028": {
+   "title": "Kinetics of Quantum Reaction-Diffusion systems",
+   "authors": [
+    "Federico Gerbino",
+    "Igor Lesanovsky",
+    "Gabriele Perfetto"
+   ]
+  },
+  "arxiv:2403.02419": {
+   "title": "Are More LLM Calls All You Need? Towards Scaling Laws of Compound Inference Systems",
+   "authors": [
+    "Lingjiao Chen",
+    "Jared Quincy Davis",
+    "Boris Hanin",
+    "Peter Bailis",
+    "Ion Stoica",
+    "Matei Zaharia",
+    "James Zou"
+   ]
+  },
+  "arxiv:2003.03384": {
+   "title": "AutoML-Zero: Evolving Machine Learning Algorithms From Scratch",
+   "authors": [
+    "Esteban Real",
+    "Chen Liang",
+    "David R. So",
+    "Quoc V. Le"
+   ]
+  },
+  "arxiv:2604.14355": {
+   "title": "Reverse-Robust Computation with Chemical Reaction Networks",
+   "authors": [
+    "Ravi Kini",
+    "David Doty"
+   ]
+  },
+  "arxiv:2506.14006": {
+   "title": "Evolutionary chemical learning in dimerization networks",
+   "authors": [
+    "Alexei V. Tkachenko",
+    "Bortolo Matteo Mognetti",
+    "Sergei Maslov"
+   ]
+  },
+  "arxiv:1909.09157": {
+   "title": "Rapid Learning or Feature Reuse? Towards Understanding the Effectiveness of MAML",
+   "authors": [
+    "Aniruddh Raghu",
+    "Maithra Raghu",
+    "Samy Bengio",
+    "Oriol Vinyals"
+   ]
+  },
+  "arxiv:2606.13003": {
+   "title": "The Illusion of Multi-Agent Advantage",
+   "authors": [
+    "Prathyusha Jwalapuram",
+    "Hehai Lin",
+    "Chuyuan Li",
+    "Fangkai Jiao",
+    "Sudong Wang",
+    "Yifei Ming",
+    "Zixuan Ke",
+    "Chengwei Qin",
+    "Giuseppe Carenini",
+    "Shafiq Joty"
+   ]
+  },
+  "arxiv:2106.15884": {
+   "title": "Compiling Elementary Mathematical Functions into Finite Chemical Reaction Networks via a Polynomialization Algorithm for ODEs",
+   "authors": [
+    "Mathieu Hemery",
+    "François Fages",
+    "Sylvain Soliman"
+   ]
+  },
+  "arxiv:cs/0608084": {
+   "title": "The computational power of population protocols",
+   "authors": [
+    "Dana Angluin",
+    "James Aspnes",
+    "David Eisenstat",
+    "Eric Ruppert"
+   ]
+  },
+  "arxiv:2608.28948": {
+   "title": "From the Loss Landscape to Diverse Feature Learning in Neural Networks",
+   "authors": [
+    "David Aram Yunis"
+   ]
+  },
+  "arxiv:2410.12853": {
+   "title": "Diversity of Thought Elicits Stronger Reasoning Capabilities in Multi-Agent Debate Frameworks",
+   "authors": [
+    "Mahmood Hegazy"
+   ]
+  },
+  "arxiv:1803.02999": {
+   "title": "On First-Order Meta-Learning Algorithms",
+   "authors": [
+    "Alex Nichol",
+    "Joshua Achiam",
+    "John Schulman"
+   ]
+  },
+  "arxiv:2211.11260": {
+   "title": "Discovering Evolution Strategies via Meta-Black-Box Optimization",
+   "authors": [
+    "Robert Tjarko Lange",
+    "Tom Schaul",
+    "Yutian Chen",
+    "Tom Zahavy",
+    "Valentin Dallibard",
+    "Chris Lu",
+    "Satinder Singh",
+    "Sebastian Flennerhag"
+   ]
+  },
+  "arxiv:2109.11422": {
+   "title": "Programming and Training Rate-Independent Chemical Reaction Networks",
+   "authors": [
+    "Marko Vasic",
+    "Cameron Chalk",
+    "Austin Luchsinger",
+    "Sarfraz Khurshid",
+    "David Soloveichik"
+   ]
+  },
+  "arxiv:quant-ph/0110034": {
+   "title": "Implementation of quantum search algorithm using classical Fourier optics",
+   "authors": [
+    "N. Bhattacharya",
+    "H. B. van Linden van den Heuvell",
+    "R. J. C. Spreeuw"
+   ]
+  },
+  "arxiv:2506.07962": {
+   "title": "Correlated Errors in Large Language Models",
+   "authors": [
+    "Elliot Kim",
+    "Avi Garg",
+    "Kenny Peng",
+    "Nikhil Garg"
+   ]
+  },
+  "arxiv:1306.3451": {
+   "title": "Quantum Techniques for Reaction Networks",
+   "authors": [
+    "John C. Baez"
+   ]
+  },
+  "arxiv:2003.08536": {
+   "title": "Enhanced POET: Open-Ended Reinforcement Learning through Unbounded Invention of Learning Challenges and their Solutions",
+   "authors": [
+    "Rui Wang",
+    "Joel Lehman",
+    "Aditya Rawal",
+    "Jiale Zhi",
+    "Yulun Li",
+    "Jeff Clune",
+    "Kenneth O. Stanley"
+   ]
+  },
+  "arxiv:1601.05360": {
+   "title": "Polynomial Time corresponds to Solutions of Polynomial Ordinary Differential Equations of Polynomial Length",
+   "authors": [
+    "Olivier Bournez",
+    "Daniel S. Graça",
+    "Amaury Pouly"
+   ]
+  },
+  "arxiv:2509.07890": {
+   "title": "Quantum Walks for Chemical Reaction Networks",
+   "authors": [
+    "Seenivasan Hariharan",
+    "Sebastian Zur",
+    "Sachin Kinge",
+    "Lucas Visscher",
+    "Kareljan Schoutens",
+    "Stacey Jeffery"
+   ]
+  },
+  "arxiv:2310.01798": {
+   "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+   "authors": [
+    "Jie Huang",
+    "Xinyun Chen",
+    "Swaroop Mishra",
+    "Huaixiu Steven Zheng",
+    "Adams Wei Yu",
+    "Xinying Song",
+    "Denny Zhou"
+   ]
+  },
+  "arxiv:1901.01753": {
+   "title": "Paired Open-Ended Trailblazer (POET): Endlessly Generating Increasingly Complex and Diverse Learning Environments and Their Solutions",
+   "authors": [
+    "Rui Wang",
+    "Joel Lehman",
+    "Jeff Clune",
+    "Kenneth O. Stanley"
+   ]
+  },
+  "arxiv:1305.4988": {
+   "title": "Quantum Techniques for Studying Equilibrium in Reaction Networks",
+   "authors": [
+    "John C. Baez",
+    "Brendan Fong"
+   ]
+  },
+  "arxiv:2203.11171": {
+   "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+   "authors": [
+    "Xuezhi Wang",
+    "Jason Wei",
+    "Dale Schuurmans",
+    "Quoc Le",
+    "Ed Chi",
+    "Sharan Narang",
+    "Aakanksha Chowdhery",
+    "Denny Zhou"
+   ]
+  },
+  "arxiv:2407.21787": {
+   "title": "Large Language Monkeys: Scaling Inference Compute with Repeated Sampling",
+   "authors": [
+    "Bradley Brown",
+    "Jordan Juravsky",
+    "Ryan Ehrlich",
+    "Ronald Clark",
+    "Quoc V. Le",
+    "Christopher Ré",
+    "Azalia Mirhoseini"
+   ]
+  },
+  "arxiv:cond-mat/0110565": {
+   "title": "Superchemistry: dynamics of coupled atomic and molecular Bose-Einstein condensates",
+   "authors": [
+    "D. J. Heinzen",
+    "R. H. Wynar",
+    "P. D. Drummond",
+    "K. V. Kheruntsyan"
+   ]
+  },
+  "arxiv:2302.05433": {
+   "title": "Unified Functional Hashing in Automatic Machine Learning",
+   "authors": [
+    "Ryan Gillard",
+    "Stephen Jonany",
+    "Yingjie Miao",
+    "Michael Munn",
+    "Connal de Souza",
+    "Jonathan Dungay",
+    "Chen Liang",
+    "David R. So",
+    "Quoc V. Le",
+    "Esteban Real"
+   ]
+  },
+  "arxiv:1209.3632": {
+   "title": "Quantum Techniques for Stochastic Mechanics",
+   "authors": [
+    "John C. Baez",
+    "Jacob Biamonte"
+   ]
+  },
+  "arxiv:quant-ph/9710043": {
+   "title": "The maximum speed of dynamical evolution",
+   "authors": [
+    "Norman Margolus",
+    "Lev B. Levitin"
+   ]
+  },
+  "arxiv:2402.05120": {
+   "title": "More Agents Is All You Need",
+   "authors": [
+    "Junyou Li",
+    "Qin Zhang",
+    "Yangbin Yu",
+    "Qiang Fu",
+    "Deheng Ye"
+   ]
+  },
+  "arxiv:quant-ph/0110141": {
+   "title": "Computational capacity of the universe",
+   "authors": [
+    "Seth Lloyd"
+   ]
+  },
+  "arxiv:1612.07182": {
+   "title": "Multi-Agent Cooperation and the Emergence of (Natural) Language",
+   "authors": [
+    "Angeliki Lazaridou",
+    "Alexander Peysakhovich",
+    "Marco Baroni"
+   ]
+  },
+  "arxiv:1711.09846": {
+   "title": "Population Based Training of Neural Networks",
+   "authors": [
+    "Max Jaderberg",
+    "Valentin Dalibard",
+    "Simon Osindero",
+    "Wojciech M. Czarnecki",
+    "Jeff Donahue",
+    "Ali Razavi",
+    "Oriol Vinyals",
+    "Tim Green",
+    "Iain Dunning",
+    "Karen Simonyan",
+    "Chrisantha Fernando",
+    "Koray Kavukcuoglu"
+   ]
+  },
+  "arxiv:cs/0309048": {
+   "title": "Goedel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements",
+   "authors": [
+    "Juergen Schmidhuber"
+   ]
+  },
+  "arxiv:2309.16797": {
+   "title": "Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution",
+   "authors": [
+    "Chrisantha Fernando",
+    "Dylan Banarse",
+    "Henryk Michalewski",
+    "Simon Osindero",
+    "Tim Rocktäschel"
+   ]
+  },
+  "arxiv:1706.02677": {
+   "title": "Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour",
+   "authors": [
+    "Priya Goyal",
+    "Piotr Dollár",
+    "Ross Girshick",
+    "Pieter Noordhuis",
+    "Lukasz Wesolowski",
+    "Aapo Kyrola",
+    "Andrew Tulloch",
+    "Yangqing Jia",
+    "Kaiming He"
+   ]
+  },
+  "arxiv:1607.06450": {
+   "title": "Layer Normalization",
+   "authors": [
+    "Jimmy Lei Ba",
+    "Jamie Ryan Kiros",
+    "Geoffrey E. Hinton"
+   ]
+  },
+  "arxiv:1904.04232": {
+   "title": "A Closer Look at Few-shot Classification",
+   "authors": [
+    "Wei-Yu Chen",
+    "Yen-Cheng Liu",
+    "Zsolt Kira",
+    "Yu-Chiang Frank Wang",
+    "Jia-Bin Huang"
+   ]
+  },
+  "arxiv:1203.5426": {
+   "title": "The Energetic Costs of Cellular Computation",
+   "authors": [
+    "Pankaj Mehta",
+    "David J. Schwab"
+   ]
+  },
+  "arxiv:2412.04604": {
+   "title": "ARC Prize 2024: Technical Report",
+   "authors": [
+    "Francois Chollet",
+    "Mike Knoop",
+    "Gregory Kamradt",
+    "Bryan Landers"
+   ]
+  },
+  "doi:10.1002/bies.201100185": {
+   "title": "Beyond the connectome: How neuromodulators shape neural circuits",
+   "authors": [
+    "Bargmann"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1002/cbic.200400178": {
+   "title": "Preliminary Studies on the In Silico Evolution of Biochemical Networks",
+   "authors": [
+    "Deckard",
+    "Sauro"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1002/cne.903410105": {
+   "title": "Polyneuronal innervation of spiny stellate neurons in cat visual cortex",
+   "authors": [
+    "Ahmed",
+    "Anderson",
+    "Douglas",
+    "Martin",
+    "Nelson"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1006/jcss.1997.1504": {
+   "title": "A Decision-Theoretic Generalization of On-Line Learning and an Application to Boosting",
+   "authors": [
+    "Freund",
+    "Schapire"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1007/978-3-030-85633-5_5": {
+   "title": "Compiling Elementary Mathematical Functions into Finite Chemical Reaction Networks via a Polynomialization Algorithm for ODEs",
+   "authors": [
+    "Hemery",
+    "Fages",
+    "Soliman"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1007/978-3-030-87568-8_1": {
+   "title": "How to Bake Quantum into Your Pet Petri Nets and Have Your Net Theory Too",
+   "authors": [
+    "Schmidt"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1007/978-3-319-66799-7_14": {
+   "title": "Chemical Boltzmann Machines",
+   "authors": [
+    "Poole",
+    "Ortiz-Muñoz",
+    "Behera",
+    "Jones",
+    "Ouldridge",
+    "Winfree",
+    "Gopalkrishnan"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1007/978-3-319-67471-1_7": {
+   "title": "Strong Turing Completeness of Continuous Chemical Reaction Networks and Compilation of Mixed Analog-Digital Programs",
+   "authors": [
+    "Fages",
+    "Le Guludec",
+    "Bournez",
+    "Pouly"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1007/bf00116037": {
+   "title": "The strength of weak learnability",
+   "authors": [
+    "Schapire"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1007/bf00275863": {
+   "title": "P�lya-like urns and the Ewens' sampling formula",
+   "authors": [
+    "Hoppe"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1007/bf02650179": {
+   "title": "Simulating physics with computers",
+   "authors": [
+    "Feynman"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1007/s00355-011-0546-1": {
+   "title": "Extending the Condorcet Jury Theorem to a general dependent jury",
+   "authors": [
+    "Peleg",
+    "Zamir"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1007/s10543-018-0705-1": {
+   "title": "Unconditionally positive and conservative third order modified Patankar–Runge–Kutta discretizations of production–destruction systems",
+   "authors": [
+    "Kopecz",
+    "Meister"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1007/s11023-007-9079-x": {
+   "title": "Universal Intelligence: A Definition of Machine Intelligence",
+   "authors": [
+    "Legg",
+    "Hutter"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1007/s11047-008-9067-y": {
+   "title": "Computation with finite stochastic chemical reaction networks",
+   "authors": [
+    "Soloveichik",
+    "Cook",
+    "Winfree",
+    "Bruck"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1007/s11047-013-9393-6": {
+   "title": "Deterministic function computation with chemical reaction networks",
+   "authors": [
+    "Chen",
+    "Doty",
+    "Soloveichik"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1007/s11047-014-9435-8": {
+   "title": "Leaderless deterministic chemical reaction networks",
+   "authors": [
+    "Doty",
+    "Hajiaghayi"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1007/s11047-017-9646-x": {
+   "title": "The importance of thermodynamics for molecular systems, and the importance of molecular systems for thermodynamics",
+   "authors": [
+    "Ouldridge"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1007/s11047-019-09775-1": {
+   "title": "CRN++: Molecular programming language",
+   "authors": [
+    "Vasić",
+    "Soloveichik",
+    "Khurshid"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1007/s11238-008-9120-4": {
+   "title": "Aggregation of correlated votes and Condorcet’s Jury Theorem",
+   "authors": [
+    "Kaniovski"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1007/s11238-010-9216-5": {
+   "title": "Bounds on the competence of a homogeneous jury",
+   "authors": [
+    "Zaigraev",
+    "Kaniovski"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1007/s11538-010-9517-4": {
+   "title": "Product-Form Stationary Distributions for Deficiency Zero Chemical Reaction Networks",
+   "authors": [
+    "Anderson",
+    "Craciun",
+    "Kurtz"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/0005-1098(78)90005-5": {
+   "title": "Modeling by shortest data description",
+   "authors": [
+    "Rissanen"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/j.biosystems.2009.12.001": {
+   "title": "In vitro molecular pattern classification via DNA-based weighted-sum operation",
+   "authors": [
+    "Lim",
+    "Lee",
+    "Yang",
+    "Lee",
+    "Yoo",
+    "Park",
+    "Zhang"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/j.cell.2019.05.050": {
+   "title": "Glia Accumulate Evidence that Actions Are Futile and Suppress Unsuccessful Behavior",
+   "authors": [
+    "Mu",
+    "Bennett",
+    "Rubinov",
+    "Narayan",
+    "Yang",
+    "Tanimoto",
+    "Mensh",
+    "Looger",
+    "Ahrens"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/j.cell.2024.03.016": {
+   "title": "Neurotransmitter classification from electron microscopy images at synaptic sites in Drosophila melanogaster",
+   "authors": [
+    "Eckstein",
+    "Bates",
+    "Champion",
+    "Du",
+    "Yin",
+    "Schlegel",
+    "Lu",
+    "Rymer",
+    "Finley-May",
+    "Paterson",
+    "Parekh",
+    "Dorkenwald",
+    "Matsliah",
+    "Yu",
+    "McKellar",
+    "Sterling",
+    "Eichler",
+    "Costa",
+    "Seung",
+    "Murthy",
+    "Hartenstein",
+    "Jefferis",
+    "Funke"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/j.cels.2026.101572": {
+   "title": "Recurrent neural chemical reaction networks that approximate arbitrary dynamics",
+   "authors": [
+    "Dack",
+    "Qureshi",
+    "Ouldridge",
+    "Plesa"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/j.ces.2011.07.054": {
+   "title": "Extended detailed balance for systems with irreversible reactions",
+   "authors": [
+    "Gorban",
+    "Yablonsky"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/j.cognition.2015.03.016": {
+   "title": "Compression and communication in the cultural evolution of linguistic structure",
+   "authors": [
+    "Kirby",
+    "Tamariz",
+    "Cornish",
+    "Smith"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/j.cognition.2017.05.001": {
+   "title": "Zipf’s Law of Abbreviation and the Principle of Least Effort: Language users optimise a miniature lexicon for efficient communication",
+   "authors": [
+    "Kanwal",
+    "Smith",
+    "Culbertson",
+    "Kirby"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/j.ic.2006.05.002": {
+   "title": "Statistical probabilistic model checking with a focus on time-bounded properties",
+   "authors": [
+    "Younes",
+    "Simmons"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/j.jmateco.2017.06.001": {
+   "title": "Epistemic democracy with correlated voters",
+   "authors": [
+    "Pivato"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/j.neuron.2012.09.010": {
+   "title": "Neuromodulation of Neuronal Circuits: Back to the Future",
+   "authors": [
+    "Marder"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/j.neuron.2021.07.002": {
+   "title": "Single cortical neurons as deep artificial neural networks",
+   "authors": [
+    "Beniaguev",
+    "Segev",
+    "London"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/j.neuron.2023.09.043": {
+   "title": "The neuropeptidergic connectome of C. elegans",
+   "authors": [
+    "Ripoll-Sánchez",
+    "Watteyne",
+    "Sun",
+    "Fernandez",
+    "Taylor",
+    "Weinreb",
+    "Bentley",
+    "Hammarlund",
+    "Miller",
+    "Hobert",
+    "Beets",
+    "Vértes",
+    "Schafer"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/j.swevo.2011.02.002": {
+   "title": "A practical tutorial on the use of nonparametric statistical tests as a methodology for comparing evolutionary and swarm intelligence algorithms",
+   "authors": [
+    "Derrac",
+    "García",
+    "Molina",
+    "Herrera"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/j.swevo.2011.05.001": {
+   "title": "Surrogate-assisted evolutionary computation: Recent advances and future challenges",
+   "authors": [
+    "Jin"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/j.tics.2013.09.007": {
+   "title": "Interoceptive inference, emotion, and the embodied self",
+   "authors": [
+    "Seth"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/j.tics.2019.02.003": {
+   "title": "How Efficiency Shapes Human Language",
+   "authors": [
+    "Gibson",
+    "Futrell",
+    "Piantadosi",
+    "Dautriche",
+    "Mahowald",
+    "Bergen",
+    "Levy"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/j.tins.2021.12.008": {
+   "title": "Informing deep neural networks by multiscale principles of neuromodulatory systems",
+   "authors": [
+    "Mei",
+    "Muller",
+    "Ramaswamy"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/j.tree.2010.06.012": {
+   "title": "Animal personality due to social niche specialisation",
+   "authors": [
+    "Bergmüller",
+    "Taborsky"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/s0301-0082(00)00067-8": {
+   "title": "Glutamate uptake",
+   "authors": [
+    "Danbolt"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/s0306-4522(00)00496-6": {
+   "title": "Total number and distribution of inhibitory and excitatory synapses on hippocampal CA1 pyramidal cells",
+   "authors": [
+    "Megı́as",
+    "Emri",
+    "Freund",
+    "Gulyás"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/s0378-3758(01)00077-5": {
+   "title": "Optimally weighted, fixed sequence and gatekeeper multiple testing procedures",
+   "authors": [
+    "Westfall",
+    "Krishen"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/s0893-6080(02)00044-8": {
+   "title": "Metalearning and neuromodulation",
+   "authors": [
+    "Doya"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/s0896-6273(03)00149-1": {
+   "title": "Pyramidal Neuron as Two-Layer Neural Network",
+   "authors": [
+    "Poirazi",
+    "Brannon",
+    "Mel"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1016/s0960-9822(03)00135-0": {
+   "title": "The Cost of Cortical Computation",
+   "authors": [
+    "Lennie"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1017/cbo9781139644181.016": {
+   "title": "Elements of the theory of interference and interferometers",
+   "authors": [],
+   "registry": "crossref"
+  },
+  "doi:10.1017/s0140525x12001525": {
+   "title": "Can quantum probability provide a new direction for cognitive modeling?",
+   "authors": [
+    "Pothos",
+    "Busemeyer"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1017/s0140525x12002889": {
+   "title": "Uncertainty about the value of quantum probability for cognitive modeling",
+   "authors": [
+    "Behme"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1017/s0140525x12003056": {
+   "title": "What are the mechanics of quantum cognition?",
+   "authors": [
+    "Navarro",
+    "Fuss"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1017/s0140525x12003226": {
+   "title": "Quantum principles in psychology: The debate, the evidence, and the future",
+   "authors": [
+    "Pothos",
+    "Busemeyer"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1021/acs.jpca.0c09316": {
+   "title": "Autonomous Discovery of Unknown Reaction Pathways from Data by Chemical Reaction Neural Network",
+   "authors": [
+    "Ji",
+    "Deng"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1021/acssynbio.1c00318": {
+   "title": "A Loser-Take-All DNA Circuit",
+   "authors": [
+    "Rodriguez",
+    "Sarraf",
+    "Qian"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1021/acssynbio.1c00596": {
+   "title": "DNA Input Classification by a Riboregulator-Based Cell-Free Perceptron",
+   "authors": [
+    "van der Linden",
+    "Pieters",
+    "Bartelds",
+    "Nathalia",
+    "Yin",
+    "Huck",
+    "Kim",
+    "de Greef"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1021/acssynbio.5b00163": {
+   "title": "Chemical Reaction Networks for Computing Polynomials",
+   "authors": [
+    "Salehi",
+    "Parhi",
+    "Riedel"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1021/acssynbio.5c00099": {
+   "title": "Neural CRNs: A Natural Implementation of Learning in Chemical Reaction Networks",
+   "authors": [
+    "Nagipogu",
+    "Reif"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1021/j100540a008": {
+   "title": "Exact stochastic simulation of coupled chemical reactions",
+   "authors": [
+    "Gillespie"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1021/jacs.5c04886": {
+   "title": "Reusable Noncomplementary DNA-Based Neural Network",
+   "authors": [
+    "Sun",
+    "Liu",
+    "Zhong",
+    "Zhou",
+    "Cheng"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1023/a:1010933404324": {
+   "title": "Random Forests",
+   "authors": [
+    "Breiman"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1023/a:1015059928466": {
+   "title": "Evolution strategies – A comprehensive introduction",
+   "authors": [
+    "Beyer",
+    "Schwefel"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1037/0033-2909.112.1.155": {
+   "title": "A power primer.",
+   "authors": [
+    "Cohen"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/35005094": {
+   "title": "NMDA spikes in basal dendrites of cortical pyramidal neurons",
+   "authors": [
+    "Schiller",
+    "Major",
+    "Koester",
+    "Schiller"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/384170a0": {
+   "title": "Timing of neurotransmission at fast synapses in the mammalian brain",
+   "authors": [
+    "Sabatini",
+    "Regehr"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/47029": {
+   "title": "A network of fast-spiking cells in the neocortex connected by electrical synapses",
+   "authors": [
+    "Galarreta",
+    "Hestrin"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/47035": {
+   "title": "Two networks of electrically coupled inhibitory neurons in neocortex",
+   "authors": [
+    "Gibson",
+    "Beierlein",
+    "Connors"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/nature05835": {
+   "title": "Life-history trade-offs favour the evolution of animal personalities",
+   "authors": [
+    "Wolf",
+    "van Doorn",
+    "Leimar",
+    "Weissing"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/nature06292": {
+   "title": "Dissecting a circuit for olfactory behaviour in Caenorhabditis elegans",
+   "authors": [
+    "Chalasani",
+    "Chronis",
+    "Tsunozaki",
+    "Gray",
+    "Ramot",
+    "Goodman",
+    "Bargmann"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/nature10262": {
+   "title": "Neural network computation with DNA strand displacement cascades",
+   "authors": [
+    "Qian",
+    "Winfree",
+    "Bruck"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/nn.3488": {
+   "title": "Tuned thalamic excitation is amplified by visual cortical circuits",
+   "authors": [
+    "Lien",
+    "Scanziani"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/nn.3494": {
+   "title": "Linear transformation of thalamocortical input by intracortical excitation",
+   "authors": [
+    "Li",
+    "Ibrahim",
+    "Liu",
+    "Zhang",
+    "Tao"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/nnano.2010.194": {
+   "title": "Training a molecular automaton to play a game",
+   "authors": [
+    "Pei",
+    "Matamoros",
+    "Liu",
+    "Stefanovic",
+    "Stojanovic"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/nphys3412": {
+   "title": "The free-energy cost of accurate biochemical oscillations",
+   "authors": [
+    "Cao",
+    "Wang",
+    "Ouyang",
+    "Tu"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41467-018-07090-4": {
+   "title": "Barren plateaus in quantum neural network training landscapes",
+   "authors": [
+    "McClean",
+    "Boixo",
+    "Smelyanskiy",
+    "Babbush",
+    "Neven"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41467-019-11889-0": {
+   "title": "Metabolic perceptrons for neural computing in biological systems",
+   "authors": [
+    "Pandi",
+    "Koch",
+    "Voyvodic",
+    "Soudier",
+    "Bonnet",
+    "Kushwaha",
+    "Faulon"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41467-020-14454-2": {
+   "title": "Training deep quantum neural networks",
+   "authors": [
+    "Beer",
+    "Bondarenko",
+    "Farrelly",
+    "Osborne",
+    "Salzmann",
+    "Scheiermann",
+    "Wolf"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41467-020-15190-3": {
+   "title": "A programmable chemical computer with memory and pattern recognition",
+   "authors": [
+    "Parrilla-Gutierrez",
+    "Sharma",
+    "Tsuda",
+    "Cooper",
+    "Aragon-Camarasa",
+    "Donkers",
+    "Cronin"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41467-025-61873-0": {
+   "title": "Limits on the computational expressivity of non-equilibrium biophysical processes",
+   "authors": [
+    "Floyd",
+    "Dinner",
+    "Murugan",
+    "Vaikuntanathan"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41467-025-63099-6": {
+   "title": "Does provable absence of barren plateaus imply classical simulability?",
+   "authors": [
+    "Cerezo",
+    "Larocca",
+    "García-Martín",
+    "Diaz",
+    "Braccia",
+    "Fontana",
+    "Rudolph",
+    "Bermejo",
+    "Ijaz",
+    "Thanasilp",
+    "Anschuetz",
+    "Holmes"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41534-021-00369-3": {
+   "title": "A quantum algorithm for string matching",
+   "authors": [
+    "Niroula",
+    "Nam"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41534-022-00651-y": {
+   "title": "T-count and T-depth of any multi-qubit unitary",
+   "authors": [
+    "Gheorghiu",
+    "Mosca",
+    "Mukhopadhyay"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41557-025-01981-y": {
+   "title": "A recursive enzymatic competition network capable of multitask molecular information processing",
+   "authors": [
+    "Ghosh",
+    "Baltussen",
+    "Knox",
+    "Haije",
+    "Duez",
+    "Tsitsimeli",
+    "Chak",
+    "Beves",
+    "Huck"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41565-020-0699-0": {
+   "title": "Cancer diagnosis with DNA molecular computation",
+   "authors": [
+    "Zhang",
+    "Zhao",
+    "Xu",
+    "Xu",
+    "Li",
+    "Teng",
+    "Du",
+    "Miao",
+    "Lin",
+    "Han"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41567-019-0648-8": {
+   "title": "Quantum convolutional neural networks",
+   "authors": [
+    "Cong",
+    "Choi",
+    "Lukin"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41586-018-0289-6": {
+   "title": "Scaling up molecular pattern recognition with DNA-based winner-take-all neural networks",
+   "authors": [
+    "Cherry",
+    "Qian"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41586-019-1352-7": {
+   "title": "Whole-animal connectomes of both Caenorhabditis elegans sexes",
+   "authors": [
+    "Cook",
+    "Jarrell",
+    "Brittin",
+    "Wang",
+    "Bloniarz",
+    "Yakovlev",
+    "Nguyen",
+    "Tang",
+    "Bayer",
+    "Duerr",
+    "Bülow",
+    "Hobert",
+    "Hall",
+    "Emmons"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41586-021-03778-8": {
+   "title": "Connectomes across development reveal principles of brain maturation",
+   "authors": [
+    "Witvliet",
+    "Mulcahy",
+    "Mitchell",
+    "Meirovitch",
+    "Berger",
+    "Wu",
+    "Liu",
+    "Koh",
+    "Parvathala",
+    "Holmyard",
+    "Schalek",
+    "Shavit",
+    "Chisholm",
+    "Lichtman",
+    "Samuel",
+    "Zhen"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41586-021-04160-4": {
+   "title": "Quantum theory based on real numbers can be experimentally falsified",
+   "authors": [
+    "Renou",
+    "Trillo",
+    "Weilenmann",
+    "Le",
+    "Tavakoli",
+    "Gisin",
+    "Acín",
+    "Navascués"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41586-022-05218-7": {
+   "title": "Nonlinear decision-making with enzymatic neural networks",
+   "authors": [
+    "Okumura",
+    "Gines",
+    "Lobato-Dauzier",
+    "Baccouche",
+    "Deteix",
+    "Fujii",
+    "Rondelez",
+    "Genot"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41586-023-06668-3": {
+   "title": "Human-like systematic generalization through a meta-learning neural network",
+   "authors": [
+    "Lake",
+    "Baroni"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41586-023-06683-4": {
+   "title": "Neural signal propagation atlas of Caenorhabditis elegans",
+   "authors": [
+    "Randi",
+    "Sharma",
+    "Dvali",
+    "Leifer"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41586-023-06890-z": {
+   "title": "Pattern recognition in the nucleation kinetics of non-equilibrium self-assembly",
+   "authors": [
+    "Evans",
+    "O’Brien",
+    "Winfree",
+    "Murugan"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41586-024-07558-y": {
+   "title": "Neuronal wiring diagram of an adult brain",
+   "authors": [
+    "Dorkenwald",
+    "Matsliah",
+    "Sterling",
+    "Schlegel",
+    "Yu",
+    "McKellar",
+    "Lin",
+    "Costa",
+    "Eichler",
+    "Yin",
+    "Silversmith",
+    "Schneider-Mizell",
+    "Jordan",
+    "Brittain",
+    "Halageri",
+    "Kuehner",
+    "Ogedengbe",
+    "Morey",
+    "Gager",
+    "Kruk",
+    "Perlman",
+    "Yang",
+    "Deutsch",
+    "Bland",
+    "Sorek",
+    "Lu",
+    "Macrina",
+    "Lee",
+    "Bae",
+    "Mu",
+    "Nehoran",
+    "Mitchell",
+    "Popovych",
+    "Wu",
+    "Jia",
+    "Castro",
+    "Kemnitz",
+    "Ih",
+    "Bates",
+    "Eckstein",
+    "Funke",
+    "Collman",
+    "Bock",
+    "Jefferis",
+    "Seung",
+    "Murthy",
+    "The FlyWire Consortium",
+    "Lenizo",
+    "Burke",
+    "Willie",
+    "Serafetinidis",
+    "Hadjerol",
+    "Willie",
+    "Silverman",
+    "Ocho",
+    "Bañez",
+    "Candilada",
+    "Kristiansen",
+    "Panes",
+    "Yadav",
+    "Tancontian",
+    "Serona",
+    "Dolorosa",
+    "Vinson",
+    "Garner",
+    "Salem",
+    "Dagohoy",
+    "Skelton",
+    "Lopez",
+    "Capdevila",
+    "Badalamente",
+    "Stocks",
+    "Pandey",
+    "Akiatan",
+    "Hebditch",
+    "David",
+    "Sapkal",
+    "Monungolh",
+    "Sane",
+    "Pielago",
+    "Albero",
+    "Laude",
+    "dos Santos",
+    "Vohra",
+    "Wang",
+    "Gogo",
+    "Kind",
+    "Mandahay",
+    "Martinez",
+    "Asis",
+    "Nair",
+    "Patel",
+    "Manaytay",
+    "Tamimi",
+    "Lim",
+    "Ampo",
+    "Pantujan",
+    "Javier",
+    "Bautista",
+    "Rana",
+    "Seguido",
+    "Parmar",
+    "Saguimpa",
+    "Moore",
+    "Pleijzier",
+    "Larson",
+    "Hsu",
+    "Joshi",
+    "Kakadiya",
+    "Braun",
+    "Pilapil",
+    "Gkantia",
+    "Parmar",
+    "Vanderbeck",
+    "Salgarella",
+    "Dunne",
+    "Munnelly",
+    "Kang",
+    "Lörsch",
+    "Lee",
+    "Kmecova",
+    "Sancer",
+    "Baker",
+    "Joroff",
+    "Calle",
+    "Patel",
+    "Sato",
+    "Fang",
+    "Salocot",
+    "Salman",
+    "Molina-Obando",
+    "Brooks",
+    "Bui",
+    "Lichtenberger",
+    "Tamboboy",
+    "Molloy",
+    "Santana-Cruz",
+    "Hernandez",
+    "Yu",
+    "Diwan",
+    "Patel",
+    "Aiken",
+    "Morejohn",
+    "Koskela",
+    "Yang",
+    "Lehmann",
+    "Chojetzki",
+    "Sisodiya",
+    "Koolman",
+    "Shiu",
+    "Cho",
+    "Bast",
+    "Reicher",
+    "Blanquart",
+    "Houghton",
+    "Choi",
+    "Ioannidou",
+    "Collie",
+    "Eckhardt",
+    "Gorko",
+    "Guo",
+    "Zheng",
+    "Poh",
+    "Lin",
+    "Taisz",
+    "Murfin",
+    "Díez",
+    "Reinhard",
+    "Gibb",
+    "Patel",
+    "Kumar",
+    "Yun",
+    "Wang",
+    "Jones",
+    "Encarnacion-Rivera",
+    "Oswald",
+    "Jadia",
+    "Erginkaya",
+    "Drummond",
+    "Walter",
+    "Tastekin",
+    "Zhong",
+    "Mabuchi",
+    "Figueroa Santiago",
+    "Verma",
+    "Byrne",
+    "Kunze",
+    "Crahan",
+    "Margossian",
+    "Kim",
+    "Georgiev",
+    "Szorenyi",
+    "Adachi",
+    "Bargeron",
+    "Stürner",
+    "Demarest",
+    "Gür",
+    "Becker",
+    "Turnbull",
+    "Morren",
+    "Sandoval",
+    "Moreno-Sanchez",
+    "Pacheco",
+    "Samara",
+    "Croke",
+    "Thomson",
+    "Laughland",
+    "Dutta",
+    "de Antón",
+    "Huang",
+    "Pujols",
+    "Haber",
+    "González-Segarra",
+    "Choe",
+    "Lukyanova",
+    "Mancini",
+    "Liu",
+    "Okubo",
+    "Flynn",
+    "Vitelli",
+    "Laturney",
+    "Li",
+    "Cao",
+    "Manyari-Diaz",
+    "Yim",
+    "Duc Le",
+    "Maier",
+    "Yu",
+    "Nam",
+    "Bąba",
+    "Abusaif",
+    "Francis",
+    "Gayk",
+    "Huntress",
+    "Barajas",
+    "Kim",
+    "Cui",
+    "Sterne",
+    "Li",
+    "Park",
+    "Dempsey",
+    "Mathew",
+    "Kim",
+    "Kim",
+    "Wu",
+    "Dhawan",
+    "Brotas",
+    "Zhang",
+    "Bailey",
+    "Del Toro",
+    "Yang",
+    "Gerhard",
+    "Champion",
+    "Anderson",
+    "Behnia",
+    "Bidaye",
+    "Borst",
+    "Chiappe",
+    "Colodner",
+    "Dacks",
+    "Dickson",
+    "Garcia",
+    "Hampel",
+    "Hartenstein",
+    "Hassan",
+    "Helfrich-Forster",
+    "Huetteroth",
+    "Kim",
+    "Kim",
+    "Kim",
+    "Kwon",
+    "Lee",
+    "Linneweber",
+    "Maimon",
+    "Mann",
+    "Noselli",
+    "Pankratz",
+    "Prieto-Godino",
+    "Read",
+    "Reiser",
+    "von Reyn",
+    "Ribeiro",
+    "Scott",
+    "Seeds",
+    "Selcho",
+    "Silies",
+    "Simpson",
+    "Waddell",
+    "Wernet",
+    "Wilson",
+    "Wolf",
+    "Yao",
+    "Yapici",
+    "Zandawala"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41586-024-07567-x": {
+   "title": "Chemical reservoir computation in a self-organizing reaction network",
+   "authors": [
+    "Baltussen",
+    "de Jong",
+    "Duez",
+    "Robinson",
+    "Huck"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41586-024-07763-9": {
+   "title": "A Drosophila computational brain model reveals sensorimotor processing",
+   "authors": [
+    "Shiu",
+    "Sterne",
+    "Spiller",
+    "Franconville",
+    "Sandoval",
+    "Zhou",
+    "Simha",
+    "Kang",
+    "Yu",
+    "Kim",
+    "Dorkenwald",
+    "Matsliah",
+    "Schlegel",
+    "Yu",
+    "McKellar",
+    "Sterling",
+    "Costa",
+    "Eichler",
+    "Bates",
+    "Eckstein",
+    "Funke",
+    "Jefferis",
+    "Murthy",
+    "Bidaye",
+    "Hampel",
+    "Seeds",
+    "Scott"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41586-024-07939-3": {
+   "title": "Connectome-constrained networks predict neural activity across the fly visual system",
+   "authors": [
+    "Lappalainen",
+    "Tschopp",
+    "Prakhya",
+    "McGill",
+    "Nern",
+    "Shinomiya",
+    "Takemura",
+    "Gruntman",
+    "Macke",
+    "Turaga"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41586-024-07968-y": {
+   "title": "Network statistics of the whole-brain connectome of Drosophila",
+   "authors": [
+    "Lin",
+    "Yang",
+    "Dorkenwald",
+    "Matsliah",
+    "Sterling",
+    "Schlegel",
+    "Yu",
+    "McKellar",
+    "Costa",
+    "Eichler",
+    "Bates",
+    "Eckstein",
+    "Funke",
+    "Jefferis",
+    "Murthy"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41586-025-08888-1": {
+   "title": "Adversarial testing of global neuronal workspace and integrated information theories of consciousness",
+   "authors": [
+    "Cogitate Consortium",
+    "Ferrante",
+    "Gorska-Klimowska",
+    "Henin",
+    "Hirschhorn",
+    "Khalaf",
+    "Lepauvre",
+    "Liu",
+    "Richter",
+    "Vidal",
+    "Bonacchi",
+    "Brown",
+    "Sripad",
+    "Armendariz",
+    "Bendtz",
+    "Ghafari",
+    "Hetenyi",
+    "Jeschke",
+    "Kozma",
+    "Mazumder",
+    "Montenegro",
+    "Seedat",
+    "Sharafeldin",
+    "Yang",
+    "Baillet",
+    "Chalmers",
+    "Cichy",
+    "Fallon",
+    "Panagiotaropoulos",
+    "Blumenfeld",
+    "de Lange",
+    "Devore",
+    "Jensen",
+    "Kreiman",
+    "Luo",
+    "Boly",
+    "Dehaene",
+    "Koch",
+    "Tononi",
+    "Pitts",
+    "Mudrik",
+    "Melloni"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41586-025-09479-w": {
+   "title": "Supervised learning in DNA neural networks",
+   "authors": [
+    "Cherry",
+    "Qian"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41586-025-09570-2": {
+   "title": "Heat-rechargeable computation in DNA logic circuits and neural networks",
+   "authors": [
+    "Song",
+    "Qian"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41586-025-09761-x": {
+   "title": "Discovering state-of-the-art reinforcement learning algorithms",
+   "authors": [
+    "Oh",
+    "Farquhar",
+    "Kemaev",
+    "Calian",
+    "Hessel",
+    "Zintgraf",
+    "Singh",
+    "van Hasselt",
+    "Silver"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41593-019-0414-3": {
+   "title": "Circuit mechanisms for the maintenance and manipulation of information in working memory",
+   "authors": [
+    "Masse",
+    "Yang",
+    "Song",
+    "Wang",
+    "Freedman"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s41597-025-05687-1": {
+   "title": "A Comprehensive Behavioral Dataset for the Abstraction and Reasoning Corpus",
+   "authors": [
+    "LeGris",
+    "Vong",
+    "Lake",
+    "Gureckis"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s42005-024-01719-1": {
+   "title": "Enhancing the expressivity of quantum neural networks with residual connections",
+   "authors": [
+    "Wen",
+    "Huang",
+    "Cai",
+    "Qian"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s42256-020-00237-3": {
+   "title": "Neural circuit policies enabling auditable autonomy",
+   "authors": [
+    "Lechner",
+    "Hasani",
+    "Amini",
+    "Henzinger",
+    "Rus",
+    "Grosu"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s42256-022-00502-7": {
+   "title": "Molecular convolutional neural networks with DNA regulatory circuits",
+   "authors": [
+    "Xiong",
+    "Zhu",
+    "Zhu",
+    "Cao",
+    "Xiao",
+    "Li",
+    "Wang",
+    "Fan",
+    "Pei"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1038/s42256-022-00556-7": {
+   "title": "Closed-form continuous-time neural networks",
+   "authors": [
+    "Hasani",
+    "Lechner",
+    "Amini",
+    "Liebenwein",
+    "Ray",
+    "Tschaikowski",
+    "Teschl",
+    "Rus"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1051/jphys:019850046090146900": {
+   "title": "Path integral approach to birth-death processes on a lattice",
+   "authors": [
+    "Peliti"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1063/1.1378322": {
+   "title": "Approximate accelerated stochastic simulation of chemically reacting systems",
+   "authors": [
+    "Gillespie"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1063/5.0060697": {
+   "title": "Stiff neural ordinary differential equations",
+   "authors": [
+    "Kim",
+    "Ji",
+    "Deng",
+    "Ma",
+    "Rackauckas"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1073/pnas.0503610102": {
+   "title": "Spontaneous evolution of modularity and network motifs",
+   "authors": [
+    "Kashtan",
+    "Alon"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1073/pnas.0611630104": {
+   "title": "Varying environments can speed up evolution",
+   "authors": [
+    "Kashtan",
+    "Noor",
+    "Alon"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1073/pnas.1008636108": {
+   "title": "How social influence can undermine the wisdom of crowd effect",
+   "authors": [
+    "Lorenz",
+    "Rauhut",
+    "Schweitzer",
+    "Helbing"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1073/pnas.1113648108": {
+   "title": "Inhibitory interneurons in a cortical column form hot zones of inhibition in layers 2 and 5A",
+   "authors": [
+    "Meyer",
+    "Schwarz",
+    "Wimmer",
+    "Schmitt",
+    "Kerr",
+    "Sakmann",
+    "Helmstaedter"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1073/pnas.1207814109": {
+   "title": "Energetic costs of cellular computation",
+   "authors": [
+    "Mehta",
+    "Schwab"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1073/pnas.1407756111": {
+   "title": "Context effects produced by question orders reveal quantum nature of human judgments",
+   "authors": [
+    "Wang",
+    "Solloway",
+    "Shiffrin",
+    "Busemeyer"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1073/pnas.1800521115": {
+   "title": "Efficient compression in color naming and its evolution",
+   "authors": [
+    "Zaslavsky",
+    "Kemp",
+    "Regier",
+    "Tishby"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1073/pnas.2016569118": {
+   "title": "Communicating artificial neural networks develop efficient color-naming systems",
+   "authors": [
+    "Chaabouni",
+    "Kharitonov",
+    "Dupoux",
+    "Baroni"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1073/pnas.2111552119": {
+   "title": "Programming and training rate-independent chemical reaction networks",
+   "authors": [
+    "Vasić",
+    "Chalk",
+    "Luchsinger",
+    "Khurshid",
+    "Soloveichik"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1073/pnas.88.24.10983": {
+   "title": "Chemical implementation of neural networks and Turing machines.",
+   "authors": [
+    "Hjelmfelt",
+    "Weinberger",
+    "Ross"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1073/pnas.89.1.383": {
+   "title": "Chemical implementation of finite-state machines.",
+   "authors": [
+    "Hjelmfelt",
+    "Weinberger",
+    "Ross"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1073/pnas.94.2.719": {
+   "title": "The neural code between neocortical pyramidal neurons depends on neurotransmitter release probability",
+   "authors": [
+    "Tsodyks",
+    "Markram"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1080/01621459.1946.10501898": {
+   "title": "The Statistical Sign Test",
+   "authors": [
+    "Dixon",
+    "Mood"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1080/01621459.1958.10501452": {
+   "title": "Nonparametric Estimation from Incomplete Observations",
+   "authors": [
+    "Kaplan",
+    "Meier"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1080/01621459.1995.10476572": {
+   "title": "Bayes Factors",
+   "authors": [
+    "Kass",
+    "Raftery"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1088/0305-4470/9/9/008": {
+   "title": "Second quantization representation for classical many-particle system",
+   "authors": [
+    "Doi"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1088/1367-2630/ad397a": {
+   "title": "Quantum reaction-limited reaction–diffusion dynamics of noninteracting Bose gases",
+   "authors": [
+    "Rowlands",
+    "Lesanovsky",
+    "Perfetto"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1088/1742-5468/2015/06/p06015": {
+   "title": "Information and thermodynamics: experimental verification of Landauer's Erasure principle",
+   "authors": [
+    "Bérut",
+    "Petrosyan",
+    "Ciliberto"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1093/bioinformatics/btr543": {
+   "title": "Visual DSD: a design and analysis tool for DNA strand displacement systems",
+   "authors": [
+    "Lakin",
+    "Youssef",
+    "Polo",
+    "Emmott",
+    "Phillips"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1093/cercor/bhq201": {
+   "title": "Weight Consistency Specifies Regularities of Macaque Cortical Networks",
+   "authors": [
+    "Markov",
+    "Misery",
+    "Falchier",
+    "Lamy",
+    "Vezoli",
+    "Quilodran",
+    "Gariel",
+    "Giroud",
+    "Ercsey-Ravasz",
+    "Pilaz",
+    "Huissoud",
+    "Barone",
+    "Dehay",
+    "Toroczkai",
+    "Van Essen",
+    "Kennedy",
+    "Knoblauch"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1093/jrsssb/qkad009": {
+   "title": "Estimating means of bounded random variables by betting",
+   "authors": [
+    "Waudby-Smith",
+    "Ramdas"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1093/jrsssb/qkae011": {
+   "title": "Safe testing",
+   "authors": [
+    "Grünwald",
+    "de Heide",
+    "Koolen"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1093/nar/gkv595": {
+   "title": "BioJazz: <i>in silico</i> evolution of cellular networks with unbounded complexity using rule-based modeling",
+   "authors": [
+    "Feng",
+    "Ollivier",
+    "Swain",
+    "Soyer"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1093/scan/nsw154": {
+   "title": "The theory of constructed emotion: an active inference account of interoception and categorization",
+   "authors": [
+    "Barrett"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1097/00004647-200110000-00001": {
+   "title": "An Energy Budget for Signaling in the Grey Matter of the Brain",
+   "authors": [
+    "Attwell",
+    "Laughlin"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1098/rsif.2021.0031": {
+   "title": "On reaction network implementations of neural networks",
+   "authors": [
+    "Anderson",
+    "Joshi",
+    "Deshpande"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1098/rsif.2024.0373": {
+   "title": "Autonomous learning of generative models with chemical reaction network ensembles",
+   "authors": [
+    "Poole",
+    "Ouldridge",
+    "Gopalkrishnan"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1098/rspb.1996.0229": {
+   "title": "Quantitative study of the fixed threshold model for the regulation of division of labour in insect societies",
+   "authors": [],
+   "registry": "crossref"
+  },
+  "doi:10.1098/rspb.1998.0299": {
+   "title": "Response threshold reinforcements and division of labour in insect societies",
+   "authors": [
+    "Theraulaz",
+    "Bonabeau",
+    "Denuebourg"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1098/rstb.2012.0343": {
+   "title": "Social niche specialization under constraints: personality, social interactions and environmental heterogeneity",
+   "authors": [
+    "Montiglio",
+    "Ferrari",
+    "Réale"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1103/physrevapplied.23.044046": {
+   "title": "Nonunitary quantum machine learning",
+   "authors": [
+    "Heredge",
+    "West",
+    "Hollenberg",
+    "Sevior"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1103/physrevd.23.287": {
+   "title": "Universal upper bound on the entropy-to-energy ratio for bounded systems",
+   "authors": [
+    "Bekenstein"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1103/physreve.108.064104": {
+   "title": "Quantum reaction-limited reaction-diffusion dynamics of annihilation processes",
+   "authors": [
+    "Perfetto",
+    "Carollo",
+    "Garrahan",
+    "Lesanovsky"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1103/physrevlett.114.158101": {
+   "title": "Thermodynamic Uncertainty Relation for Biomolecular Processes",
+   "authors": [
+    "Barato",
+    "Seifert"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1103/physrevlett.60.1351": {
+   "title": "How the result of a measurement of a component of the spin of a spin- <i>1/2</i> particle can turn out to be 100",
+   "authors": [
+    "Aharonov",
+    "Albert",
+    "Vaidman"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1103/physrevlett.77.2154": {
+   "title": "Fringe Visibility and Which-Way Information: An Inequality",
+   "authors": [
+    "Englert"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1103/physrevlett.84.5029": {
+   "title": "Superchemistry: Dynamics of Coupled Atomic and Molecular Bose-Einstein Condensates",
+   "authors": [
+    "Heinzen",
+    "Wynar",
+    "Drummond",
+    "Kheruntsyan"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1103/physrevlett.88.237901": {
+   "title": "Computational Capacity of the Universe",
+   "authors": [
+    "Lloyd"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1103/physrevlett.94.028101": {
+   "title": "Nonequilibrium Thermodynamics and Nonlinear Kinetics in a Cellular Signaling Switch",
+   "authors": [
+    "Qian",
+    "Reluga"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1103/physrevresearch.1.033063": {
+   "title": "Continuous-variable quantum neural networks",
+   "authors": [
+    "Killoran",
+    "Bromley",
+    "Arrazola",
+    "Schuld",
+    "Quesada",
+    "Lloyd"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1103/physrevx.11.021045": {
+   "title": "Supervised Learning in Physical Networks: From Machine Learning to Learning Machines",
+   "authors": [
+    "Stern",
+    "Hexner",
+    "Rocks",
+    "Liu"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1103/physrevx.6.041064": {
+   "title": "Nonequilibrium Thermodynamics of Chemical Reaction Networks: Wisdom from Stochastic Thermodynamics",
+   "authors": [
+    "Rao",
+    "Esposito"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1103/physrevx.7.021004": {
+   "title": "Thermodynamics of Computational Copying in Biochemical Systems",
+   "authors": [
+    "Ouldridge",
+    "Govern",
+    "ten Wolde"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1103/revmodphys.74.825": {
+   "title": "The holographic principle",
+   "authors": [
+    "Bousso"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1103/revmodphys.77.137": {
+   "title": "The Kuramoto model: A simple paradigm for synchronization phenomena",
+   "authors": [
+    "Acebrón",
+    "Bonilla",
+    "Pérez Vicente",
+    "Ritort",
+    "Spigler"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1103/revmodphys.86.307": {
+   "title": "<i>Colloquium</i> : Understanding quantum weak values: Basics and applications",
+   "authors": [
+    "Dressel",
+    "Malik",
+    "Miatto",
+    "Jordan",
+    "Boyd"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1109/4235.585893": {
+   "title": "No free lunch theorems for optimization",
+   "authors": [
+    "Wolpert",
+    "Macready"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1109/4235.735432": {
+   "title": "Fitness sharing and niching methods revisited",
+   "authors": [
+    "Sareni",
+    "Krahenbuhl"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1109/cec.2000.870276": {
+   "title": "Reasons for premature convergence of self-adapting mutation rates",
+   "authors": [
+    "Glickman",
+    "Sycara"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1109/cec.2001.934371": {
+   "title": "A study on non-random mating and varying population size in genetic algorithms using a royal road function",
+   "authors": [
+    "Fernandes",
+    "Rosa"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1109/hpec49654.2021.9622796": {
+   "title": "A Comparison of Automatic Differentiation and Continuous Sensitivity Analysis for Derivatives of Differential Equation Solutions",
+   "authors": [
+    "Ma",
+    "Dixit",
+    "Innes",
+    "Guo",
+    "Rackauckas"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1109/icnn.1996.548872": {
+   "title": "Generalization error of ensemble estimators",
+   "authors": [
+    "Ueda",
+    "Nakano"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1109/proc.1981.12022": {
+   "title": "The importance of phase in signals",
+   "authors": [
+    "Oppenheim",
+    "Lim"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1109/tevc.2013.2243732": {
+   "title": "Artificial Biochemical Networks: Evolving Dynamical Systems to Control Dynamical Systems",
+   "authors": [],
+   "registry": "crossref"
+  },
+  "doi:10.1109/tevc.2022.3210897": {
+   "title": "Anytime Performance Assessment in Blackbox Optimization Benchmarking",
+   "authors": [
+    "Hansen",
+    "Auger",
+    "Brockhoff",
+    "Tusar"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1109/tit.2019.2906374": {
+   "title": "T-Count Optimization and Reed–Muller Codes",
+   "authors": [
+    "Amy",
+    "Mosca"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1111/evo.14427": {
+   "title": "Interacting phenotypes and the coevolutionary process: Interspecific indirect genetic effects alter coevolutionary dynamics",
+   "authors": [
+    "De Lisle",
+    "Bolnick",
+    "Brodie",
+    "Moore",
+    "McGlothlin"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1111/j.1558-5646.1985.tb00391.x": {
+   "title": "GENOTYPE-ENVIRONMENT INTERACTION AND THE EVOLUTION OF PHENOTYPIC PLASTICITY",
+   "authors": [
+    "Via",
+    "Lande"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1111/j.1558-5646.1997.tb01458.x": {
+   "title": "INTERACTING PHENOTYPES AND THE EVOLUTIONARY PROCESS: I. DIRECT AND INDIRECT GENETIC EFFECTS OF SOCIAL INTERACTIONS",
+   "authors": [
+    "Moore",
+    "Brodie",
+    "Wolf"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1111/jeb.12358": {
+   "title": "Cooperative personalities and social niche specialization in female meerkats",
+   "authors": [
+    "Carter",
+    "English",
+    "Clutton‐Brock"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1113/jphysiol.1990.sp017980": {
+   "title": "Analysis of excitatory synaptic action in pyramidal cells using whole‐cell recording from rat hippocampal slices.",
+   "authors": [
+    "Hestrin",
+    "Nicoll",
+    "Perkel",
+    "Sah"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1113/jphysiol.1993.sp019600": {
+   "title": "Characterization of synaptically elicited GABAB responses using patch‐clamp recordings in rat hippocampal slices.",
+   "authors": [
+    "Otis",
+    "De Koninck",
+    "Mody"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1126/science.1150769": {
+   "title": "Synaptic Theory of Working Memory",
+   "authors": [
+    "Mongillo",
+    "Barak",
+    "Tsodyks"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1126/science.1359647": {
+   "title": "The Time Course of Glutamate in the Synaptic Cleft",
+   "authors": [
+    "Clements",
+    "Lester",
+    "Tong",
+    "Jahr",
+    "Westbrook"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1126/science.294.5544.1024": {
+   "title": "The Neurobiology of Slow Synaptic Transmission",
+   "authors": [
+    "Greengard"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1126/science.7638624": {
+   "title": "Recurrent Excitation in Neocortical Circuits",
+   "authors": [
+    "Douglas",
+    "Koch",
+    "Mahowald",
+    "Martin",
+    "Suarez"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1126/science.abj5861": {
+   "title": "Local connectivity and synaptic dynamics in mouse and human neocortex",
+   "authors": [
+    "Campagnola",
+    "Seeman",
+    "Chartrand",
+    "Kim",
+    "Hoggarth",
+    "Gamlin",
+    "Ito",
+    "Trinh",
+    "Davoudian",
+    "Radaelli",
+    "Kim",
+    "Hage",
+    "Braun",
+    "Alfiler",
+    "Andrade",
+    "Bohn",
+    "Dalley",
+    "Henry",
+    "Kebede",
+    "Mukora",
+    "Sandman",
+    "Williams",
+    "Larsen",
+    "Teeter",
+    "Daigle",
+    "Berry",
+    "Dotson",
+    "Enstrom",
+    "Gorham",
+    "Hupp",
+    "Dingman Lee",
+    "Ngo",
+    "Nicovich",
+    "Potekhina",
+    "Ransford",
+    "Gary",
+    "Goldy",
+    "McMillen",
+    "Pham",
+    "Tieu",
+    "Siverts",
+    "Walker",
+    "Farrell",
+    "Schroedter",
+    "Slaughterbeck",
+    "Cobb",
+    "Ellenbogen",
+    "Gwinn",
+    "Keene",
+    "Ko",
+    "Ojemann",
+    "Silbergeld",
+    "Carey",
+    "Casper",
+    "Crichton",
+    "Clark",
+    "Dee",
+    "Ellingwood",
+    "Gloe",
+    "Kroll",
+    "Sulc",
+    "Tung",
+    "Wadhwani",
+    "Brouner",
+    "Egdorf",
+    "Maxwell",
+    "McGraw",
+    "Pom",
+    "Ruiz",
+    "Bomben",
+    "Feng",
+    "Hejazinia",
+    "Shi",
+    "Szafer",
+    "Wakeman",
+    "Phillips",
+    "Bernard",
+    "Esposito",
+    "D’Orazi",
+    "Sunkin",
+    "Smith",
+    "Tasic",
+    "Arkhipov",
+    "Sorensen",
+    "Lein",
+    "Koch",
+    "Murphy",
+    "Zeng",
+    "Jarsky"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1126/science.add9330": {
+   "title": "The connectome of an insect brain",
+   "authors": [
+    "Winding",
+    "Pedigo",
+    "Barnes",
+    "Patsolic",
+    "Park",
+    "Kazimiers",
+    "Fushiki",
+    "Andrade",
+    "Khandelwal",
+    "Valdes-Aleman",
+    "Li",
+    "Randel",
+    "Barsotti",
+    "Correia",
+    "Fetter",
+    "Hartenstein",
+    "Priebe",
+    "Vogelstein",
+    "Cardona",
+    "Zlatic"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1140/epjqt/s40507-023-00216-8": {
+   "title": "ResQNets: a residual approach for mitigating barren plateaus in quantum neural networks",
+   "authors": [
+    "Kashif",
+    "Al-Kuwari"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1142/10623": {
+   "title": "Quantum Techniques in Stochastic Mechanics",
+   "authors": [
+    "Baez",
+    "Biamonte"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1145/1353445.1353446": {
+   "title": "The pitfalls of verifying floating-point computations",
+   "authors": [
+    "Monniaux"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1145/3321707.3321799": {
+   "title": "POET",
+   "authors": [
+    "Wang",
+    "Lehman",
+    "Clune",
+    "Stanley"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1145/3453483.3454080": {
+   "title": "DreamCoder: bootstrapping inductive program synthesis with wake-sleep library learning",
+   "authors": [
+    "Ellis",
+    "Wong",
+    "Nye",
+    "Sablé-Meyer",
+    "Morales",
+    "Hewitt",
+    "Cary",
+    "Solar-Lezama",
+    "Tenenbaum"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1145/3571234": {
+   "title": "Top-Down Synthesis for Library Learning",
+   "authors": [
+    "Bowers",
+    "Olausson",
+    "Wong",
+    "Grand",
+    "Tenenbaum",
+    "Ellis",
+    "Solar-Lezama"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1145/3590776": {
+   "title": "Rate-independent Computation in Continuous Chemical Reaction Networks",
+   "authors": [
+    "Chen",
+    "Doty",
+    "Reeves",
+    "Soloveichik"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1146/annurev-conmatphys-040821-113439": {
+   "title": "Learning Without Neurons in Physical Systems",
+   "authors": [
+    "Stern",
+    "Murugan"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1162/106365602320169811": {
+   "title": "Evolving Neural Networks through Augmenting Topologies",
+   "authors": [
+    "Stanley",
+    "Miikkulainen"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1162/neco.1994.6.1.14": {
+   "title": "An Efficient Method for Computing Synaptic Conductances Based on a Kinetic Model of Receptor Binding",
+   "authors": [
+    "Destexhe",
+    "Mainen",
+    "Sejnowski"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1162/neco.1996.8.7.1341": {
+   "title": "The Lack of A Priori Distinctions Between Learning Algorithms",
+   "authors": [
+    "Wolpert"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1177/0956797611417632": {
+   "title": "False-Positive Psychology",
+   "authors": [
+    "Simmons",
+    "Nelson",
+    "Simonsohn"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1214/10-sts347": {
+   "title": "Test Martingales, Bayes Factors and p-Values",
+   "authors": [
+    "Shafer",
+    "Shen",
+    "Vereshchagin",
+    "Vovk"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1214/20-aos2020": {
+   "title": "E-values: Calibration, combination and applications",
+   "authors": [
+    "Vovk",
+    "Wang"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1214/23-sts894": {
+   "title": "Game-Theoretic Statistics and Safe Anytime-Valid Inference",
+   "authors": [
+    "Ramdas",
+    "Grünwald",
+    "Vovk",
+    "Shafer"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1214/aoms/1177730197": {
+   "title": "Optimum Character of the Sequential Probability Ratio Test",
+   "authors": [
+    "Wald",
+    "Wolfowitz"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1214/aoms/1177731118": {
+   "title": "Sequential Tests of Statistical Hypotheses",
+   "authors": [
+    "Wald"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.12743/quanta.v2i1.14": {
+   "title": "Introduction to Weak Measurements and Weak Values",
+   "authors": [
+    "Tamir",
+    "Cohen"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1364/ao.47.00a111": {
+   "title": "Speckle with a finite number of steps",
+   "authors": [
+    "Goodman"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1364/josa.66.001145": {
+   "title": "Some fundamental properties of speckle*",
+   "authors": [
+    "Goodman"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1371/journal.pbio.0030068": {
+   "title": "Highly Nonrandom Features of Synaptic Connectivity in Local Cortical Circuits",
+   "authors": [
+    "Song",
+    "Sjöström",
+    "Reigl",
+    "Nelson",
+    "Chklovskii",
+    ""
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1371/journal.pcbi.1000112": {
+   "title": "Evolution of Evolvability in Gene Regulatory Networks",
+   "authors": [
+    "Crombach",
+    "Hogeweg",
+    ""
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1371/journal.pcbi.1000206": {
+   "title": "Facilitated Variation: How Evolution Learns from Past Environments To Generalize to New Environments",
+   "authors": [
+    "Parter",
+    "Kashtan",
+    "Alon",
+    ""
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1371/journal.pcbi.1001066": {
+   "title": "Structural Properties of the Caenorhabditis elegans Neuronal Network",
+   "authors": [
+    "Varshney",
+    "Chen",
+    "Paniagua",
+    "Hall",
+    "Chklovskii",
+    ""
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1371/journal.pcbi.1004490": {
+   "title": "Scalability of Asynchronous Networks Is Limited by One-to-One Mapping between Effective Connectivity and Correlations",
+   "authors": [
+    "van Albada",
+    "Helias",
+    "Diesmann",
+    ""
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1371/journal.pcbi.1004792": {
+   "title": "Training Excitatory-Inhibitory Recurrent Neural Networks for Cognitive Tasks: A Simple and Flexible Framework",
+   "authors": [
+    "Song",
+    "Yang",
+    "Wang",
+    ""
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1371/journal.pcbi.1005283": {
+   "title": "The Multilayer Connectome of Caenorhabditis elegans",
+   "authors": [
+    "Bentley",
+    "Branicky",
+    "Barnes",
+    "Chew",
+    "Yemini",
+    "Bullmore",
+    "Vértes",
+    "Schafer",
+    ""
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1371/journal.pcbi.1011530": {
+   "title": "Catalyst: Fast and flexible modeling of reaction networks",
+   "authors": [
+    "Loman",
+    "Ma",
+    "Ilin",
+    "Gowda",
+    "Korsbo",
+    "Yewale",
+    "Rackauckas",
+    "Isaacson",
+    ""
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1523/jneurosci.0016-17.2017": {
+   "title": "Multiple Lines of Evidence Indicate That Gliotransmission Does Not Occur under Physiological Conditions",
+   "authors": [
+    "Fiacco",
+    "McCarthy"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1523/jneurosci.0017-17.2017": {
+   "title": "Gliotransmission: Beyond Black-and-White",
+   "authors": [
+    "Savtchouk",
+    "Volterra"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1523/jneurosci.1419-07.2007": {
+   "title": "Synaptic Islands Defined by the Territory of a Single Astrocyte",
+   "authors": [
+    "Halassa",
+    "Fellin",
+    "Takano",
+    "Dong",
+    "Haydon"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1523/jneurosci.16-12-04017.1996": {
+   "title": "A Dynamic Network Simulation of the Nematode Tap Withdrawal Circuit: Predictions Concerning Synaptic Function Using Behavioral Criteria",
+   "authors": [
+    "Wicks",
+    "Roehrig",
+    "Rankin"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1529/biophysj.103.038679": {
+   "title": "How to Impose Microscopic Reversibility in Complex Reaction Mechanisms",
+   "authors": [
+    "Colquhoun",
+    "Dowsland",
+    "Beato",
+    "Plested"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1529/biophysj.106.094094": {
+   "title": "Thermodynamically Feasible Kinetic Models of Reaction Networks",
+   "authors": [
+    "Ederer",
+    "Gilles"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1609/aaai.v32i1.11492": {
+   "title": "Emergence of Grounded Compositional Language in Multi-Agent Populations",
+   "authors": [
+    "Mordatch",
+    "Abbeel"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1609/aaai.v32i1.11694": {
+   "title": "Deep Reinforcement Learning That Matters",
+   "authors": [
+    "Henderson",
+    "Islam",
+    "Bachman",
+    "Pineau",
+    "Precup",
+    "Meger"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.1609/aaai.v33i01.33014780": {
+   "title": "Regularized Evolution for Image Classifier Architecture Search",
+   "authors": [
+    "Real",
+    "Aggarwal",
+    "Huang",
+    "Le"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.18653/v1/2020.conll-1.26": {
+   "title": "“LazImpa”: Lazy and Impatient neural agents learn to communicate efficiently",
+   "authors": [
+    "Rita",
+    "Chaabouni",
+    "Dupoux"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.18653/v1/2023.emnlp-main.825": {
+   "title": "LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models",
+   "authors": [
+    "Jiang",
+    "Wu",
+    "Lin",
+    "Yang",
+    "Qiu"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.18653/v1/2024.findings-emnlp.623": {
+   "title": "Beyond Natural Language: LLMs Leveraging Alternative Formats for Enhanced Reasoning and Communication",
+   "authors": [
+    "Chen",
+    "Yuan",
+    "Yuan",
+    "Su",
+    "Qian",
+    "Yang",
+    "Xie",
+    "Liu",
+    "Sun"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.18653/v1/d17-1259": {
+   "title": "Deal or No Deal? End-to-End Learning of Negotiation Dialogues",
+   "authors": [
+    "Lewis",
+    "Yarats",
+    "Dauphin",
+    "Parikh",
+    "Batra"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.18653/v1/d17-1321": {
+   "title": "Natural Language Does Not Emerge ‘Naturally’ in Multi-Agent Dialog",
+   "authors": [
+    "Kottur",
+    "Moura",
+    "Lee",
+    "Batra"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.21105/joss.09384": {
+   "title": "diffsol: Rust crate for solving differential equations",
+   "authors": [
+    "Robinson",
+    "Allmont"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.21468/scipostphyscore.8.1.014": {
+   "title": "Kinetics of quantum reaction-diffusion systems",
+   "authors": [
+    "Gerbino",
+    "Lesanovsky",
+    "Perfetto"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.2307/2280577": {
+   "title": "The Statistical Sign Test",
+   "authors": [
+    "Dixon",
+    "Mood"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.2307/2343787": {
+   "title": "Repeated Significance Tests on Accumulating Data",
+   "authors": [
+    "Armitage",
+    "McPherson",
+    "Rowe"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.2307/2348873": {
+   "title": "Majority Systems and the Condorcet Jury Theorem",
+   "authors": [
+    "Boland"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.2307/3214318": {
+   "title": "Modelling dependence in simple and indirect majority systems",
+   "authors": [
+    "Boland",
+    "Proschan",
+    "Tong"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.24963/ijcai.2019/103": {
+   "title": "ANODE: Unconditionally Accurate Memory-Efficient Gradients for Neural ODEs",
+   "authors": [
+    "Gholaminejad",
+    "Keutzer",
+    "Biros"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.3389/fncom.2017.00024": {
+   "title": "Equilibrium Propagation: Bridging the Gap between Energy-Based Models and Backpropagation",
+   "authors": [
+    "Scellier",
+    "Bengio"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.3934/mbe.2020046": {
+   "title": "Realizations of kinetic differential equations",
+   "authors": [
+    "Craciun",
+    "1 Department of Mathematics, University of Wisconsin-Madison, Madison, WI 53706-1325, USA",
+    "D. Johnston",
+    "Szederkényi",
+    "Tonello",
+    "Tóth",
+    "Y. Yu",
+    "2 Department of Biomolecular Chemistry, University of Wisconsin-Madison, Madison, WI 53706, USA",
+    "3 Department of Mathematics and Computer Science, Lawrence Technological University, Southfield, MI 48075, USA",
+    "4 Faculty of Information Technology and Bionics, P&#225;zm&#225;ny P&#233;ter Catholic University, Budapest, Hungary",
+    "5 Department of Mathematics and Computer Science, Freie Universit&#228;t, Berlin, Germany",
+    "6 Department of Analysis, Budapest University of Technology and Economics, Budapest, Hungary",
+    "7 Laboratory for Chemical Kinetics, E&#246;tv&#246;s Lor&#225;nd University, Budapest, Hungary"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.4230/lipics.dna.31.4": {
+   "title": "Differentiable Programming of Indexed Chemical Reaction Networks and Reaction-Diffusion Systems",
+   "authors": [
+    "Lee",
+    "Buse",
+    "Winfree"
+   ],
+   "registry": "datacite"
+  },
+  "doi:10.4230/lipics.icalp.2016.109": {
+   "title": "Polynomial Time Corresponds to Solutions of Polynomial Ordinary Differential Equations of Polynomial Length: The General Purpose Analog Computer and Computable Analysis Are Two Efficiently Equivalent Models of Computations",
+   "authors": [
+    "Bournez",
+    "Graça",
+    "Pouly"
+   ],
+   "registry": "datacite"
+  },
+  "doi:10.5194/ars-7-267-2009": {
+   "title": "Array antennas design in dependence of element-phasing",
+   "authors": [
+    "Zichner",
+    "Chandra"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.5281/zenodo.18993403": {
+   "title": "The Laws of Intelligence: Computation Efficiency and the Physical Scaling Limits of AI Systems",
+   "authors": [
+    "Kumar"
+   ],
+   "registry": "datacite"
+  },
+  "doi:10.7551/mitpress/2887.003.0035": {
+   "title": "Adapting Crossover in Evolutionary Algorithms",
+   "authors": [
+    "Spears"
+   ],
+   "registry": "crossref"
+  },
+  "doi:10.7554/elife.103877": {
+   "title": "A differentiable Gillespie algorithm for simulating chemical kinetics, parameter estimation, and designing synthetic biological circuits",
+   "authors": [
+    "Rijal",
+    "Mehta"
+   ],
+   "registry": "crossref"
+  }
+ }
+}
