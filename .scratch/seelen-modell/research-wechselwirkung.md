@@ -80,7 +80,7 @@ Wechselwirkungen auf die Leistung einer Gruppe?
   Abstract auf scholars.ln.edu.hk; Volltext nicht gelesen]
 - Reeve und Brown (arXiv:1803.00314, Abschn. 2.2): Der zweite Term der NCL-Regel schiebt die Ausgabe
   eines Members vom Ensemble-Mittel weg. [geprüft]
-- Gegenbefund: Yunis 2026 (arXiv:2608.28948, Abschn. 5.4.1, Dissertation „From the Loss Landscape
+- Gegenbefund: Yunis 2026 (arXiv:2608.28948, Abschn. 5.4.1, „From the Loss Landscape
   to Diverse Feature Learning in Neural Networks“) fand für NCL-Ensembles keinen signifikanten
   Unterschied zu zufälligen Ensembles bei Daten außerhalb der Trainingsverteilung. [geprüft, Tab. 5.5]
 - Fitness Sharing (Goldberg und Richardson 1987, ICGA): Die Fitness eines Individuums wird durch die
