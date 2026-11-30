@@ -1,0 +1,69 @@
+name: sources
+
+# Every arXiv id and DOI in the repository must resolve, and an author of the work must be
+# named next to each mention (tools/check_sources.py). Make this check required for main
+# in the repository ruleset, so that no unchecked citation reaches the default branch.
+#
+# On pushes to quellen/* branches the JSON report is also written to the branch
+# quellen-bericht, so that fixes can be worked off without access to the Actions logs.
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - "quellen/**"
+  schedule:
+    # Weekly: catches withdrawn preprints and broken DOIs in text that did not change.
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check sources
+        env:
+          SOURCE_CHECK_JSON: ${{ runner.temp }}/sources.json
+        run: python3 -I tools/check_sources.py
+
+      - name: Keep report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sources-report
+          path: ${{ runner.temp }}/sources.json
+          if-no-files-found: ignore
+
+  report-branch:
+    needs: check
+    if: always() && github.event_name == 'push' && startsWith(github.ref_name, 'quellen/')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: sources-report
+          path: report
+
+      - name: Push report to quellen-bericht
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REF: ${{ github.ref_name }}
+          SHA: ${{ github.sha }}
+        run: |
+          set -eu
+          cd report
+          git init -q
+          git checkout -q -b quellen-bericht
+          printf '%s %s\n' "$REF" "$SHA" > SOURCE
+          git add sources.json SOURCE
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com \
+            commit -q -m "source report for $REF $SHA"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" quellen-bericht
