@@ -37,12 +37,12 @@ Aufgaben lernt, die sie vorher nie gesehen hat.
   Volllast im besten Fall. Mit unserem Interpreter sind es etwa 3 Minuten
   bis 1.7 Stunden [Schätzung].
 - Zum Vergleich: Das Vorbild AutoML-Zero (Real et al., ICML 2020) nutzte
-  etwa 10 000 CPU-Kerne für 5 Tage. Das sind rund 1.2 Millionen
+  in Abschnitt 4.2 etwa 10 000 CPU-Prozesse für 5 Tage. Das sind rund 1.2 Millionen
   Kernstunden. Ein 10¹³-Lauf hier braucht 2 bis 7 Kernstunden. Das ist
   etwa fünf bis sechs Zehnerpotenzen weniger [Schätzung].
-- Selbst AutoML-Zero mit 100 Prozessen zu je 12 Stunden schlug ein einfaches
-  neuronales Netz nur in 11 % der Läufe, wenn es bei null anfing
-  (Tabelle S5) [geprüft].
+- Selbst AutoML-Zero mit 100 Prozessen zu je etwa 12 Stunden schlug ein einfaches
+  neuronales Netz nur in 11 % der Läufe, und das in einem vereinfachten,
+  eingeschränkten Suchraum (Tabelle S5) [geprüft].
 
 ### Was Sie bekommen
 
@@ -281,7 +281,8 @@ gestartet [geprüft].
 ### Suche
 
 - **Regularisierte Evolution** („Aging Evolution“, Real et al., AAAI 2019)
-  [geprüft]: Population P = 256, Turnier T = 10.
+  [geprüft]. Unsere Werte sind Population P = 256 und Turnier T = 10
+  (`src/meta_evolve.rs`). AutoML-Zero nutzte T = 10 und P zwischen 100 und 1000.
 - Pro Runde („Batch“) entstehen 64 Kinder. Sie werden parallel bewertet und
   in fester Reihenfolge eingefügt. Die ältesten Mitglieder fallen heraus.
 - **Mutation** wie bei AutoML-Zero: einen Befehl einfügen oder entfernen

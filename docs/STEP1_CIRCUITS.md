@@ -758,6 +758,7 @@ for the thresholds; the pre-registration, section 8, gives the other sources of 
   [arXiv:1206.0758](https://arxiv.org/abs/1206.0758)
 - Amy, Mosca: T-count optimization and Reed-Muller codes. IEEE Transactions on Information
   Theory 65(8), 2019.
+  [doi:10.1109/TIT.2019.2906374](https://doi.org/10.1109/TIT.2019.2906374)
 - Vatan, Williams: Optimal quantum circuits for general two-qubit gates. Physical Review A
   69, 032315, 2004. [arXiv:quant-ph/0308006](https://arxiv.org/abs/quant-ph/0308006)
 - Shende, Bullock, Markov: Recognizing small-circuit structure in two-qubit operators.
