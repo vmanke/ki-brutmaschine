@@ -1,4 +1,4 @@
-# Recherche: vererbte Merkmale, die über Wechselwirkung wirken
+# Recherche: indirekte genetische Effekte, soziale Nischen und Ensemble-Diversität
 
 Stand: 30. November 2026. Geprüft heißt: Titel, Autoren und Kernaussage am Abstract oder an der
 genannten Stelle gelesen. Schlussfolgerungen für die Brutmaschine stehen getrennt unter
@@ -6,9 +6,10 @@ genannten Stelle gelesen. Schlussfolgerungen für die Brutmaschine stehen getren
 
 ## Frage
 
-Welche Konzepte beschreibt die Forschung für ein verborgenes, vererbtes Merkmal eines Individuums,
-das sich erst in der Wechselwirkung mit anderen zeigt? Was sagt sie über die Wirkung solcher
-Wechselwirkungen auf die Leistung einer Gruppe?
+1. Welche Modelle aus Evolutionsbiologie und Verhaltensökologie beschreiben erbliche Merkmale, deren
+   Ausprägung vom Verhalten der Partner abhängt?
+2. Steigt die Leistung einer Gruppe, wenn sich ihre Mitglieder angleichen oder wenn sie sich
+   unterscheiden? Befunde aus Experimenten mit Menschen, Ensemble-Lernen und Multi-Agenten-Systemen.
 
 ## Ausgangslage im Repository
 

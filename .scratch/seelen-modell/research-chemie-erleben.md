@@ -1,4 +1,4 @@
-# Recherche: von der Chemie zum Erleben
+# Recherche: Neuromodulation, Interozeption und Bewusstseinstheorien
 
 Stand: 30. November 2026. Geprüft heißt: Titel, Autoren und Kernaussage am Abstract gelesen.
 Folgerungen für die Brutmaschine stehen getrennt; sie sind aus den Befunden abgeleitet und stehen so
@@ -6,9 +6,11 @@ in keiner Quelle.
 
 ## Frage
 
-Was sagt die Forschung über den Übergang von der chemischen Ebene des Gehirns zu Gefühl, Erleben und
-Bewusstsein? Gibt es eine Ebene zwischen Chemie und Information, die sich in ein KI-Modell
-übertragen lässt?
+1. Wie verändern Neuromodulatoren wie Dopamin, Serotonin, Noradrenalin und Acetylcholin die
+   Verarbeitung und das Lernen in neuronalen Schaltkreisen?
+2. Wie entstehen Gefühle nach den heutigen Modellen der Interozeption?
+3. Wie gut sind die Theorien des Bewusstseins empirisch gestützt?
+4. Welche Arbeiten übertragen Neuromodulation in künstliche Netze?
 
 ## Befunde
 
