@@ -93,8 +93,9 @@ genannten Stelle gelesen. Schlussfolgerungen für die Brutmaschine stehen getren
 
 ## Folgerungen für die Brutmaschine
 
-1. Die jetzige Seele koppelt angleichend. Nach Lorenz et al. 2011 ist von einer solchen Kopplung kein
-   Gewinn für die Gruppe zu erwarten. Das passt zum Nullbefund des Piloten. Die Hauptursache dort ist
+1. Die jetzige Seele koppelt angleichend. Lorenz et al. 2011 fanden bei Menschen in einer
+   Schätzaufgabe, dass sozialer Einfluss die Vielfalt senkt, ohne den Gruppenfehler zu senken. Ob
+   das für Worker der Brutmaschine gilt, sagt die Quelle nicht. Die Hauptursache dort ist
    aber eine andere: Die Phasen wirken nur bei Gleichstand.
 2. Ein Merkmal mit mehr Gehalt wäre eine vererbte Reaktionsnorm. Sie bestimmt, wie ein Worker auf die
    Merkmale einer Aufgabe antwortet, und wirkt damit in jedem Schritt.
