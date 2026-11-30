@@ -6,7 +6,7 @@ so in keiner Quelle.
 
 ## Fragen
 
-1. Wie definiert die Forschung Leben, und wie fest stehen diese Definitionen?
+1. Wie definiert die Forschung Leben und wie fest stehen diese Definitionen?
 2. Welche Minimalmodelle beschreiben, was ein System mindestens braucht, um zu leben?
 3. Was ist experimentell und im Rechner gelungen?
 4. Welche physikalischen Ansätze erklären, warum lebende Systeme entstehen und sich erhalten?
