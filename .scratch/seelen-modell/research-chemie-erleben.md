@@ -46,6 +46,17 @@ Bewusstsein? Gibt es eine Ebene zwischen Chemie und Information, die sich in ein
   Bewusstseinstheorien abgeleitete Indikatoren zeigen kein bewusstes KI-System, aber auch keine
   offensichtliche technische Hürde, Systeme zu bauen, die diese Indikatoren erfüllen. [geprüft, Abstract]
 
+### 4. Neuromodulation in künstlichen Netzen
+
+- Miconi, Rawal, Clune und Stanley (ICLR 2019, arXiv:2002.10585, „Backpropamine“): Ein vom Netz
+  selbst berechnetes Modulationssignal steuert die Hebb'sche Plastizität seiner Verbindungen. So
+  ändern sich Gewichte auch nach dem Training. Neuromodulierte plastische LSTMs übertrafen
+  Standard-LSTMs bei einer Sprachmodellierungsaufgabe. [geprüft, Abstract]
+- Knowles, Bensemann, Benavides-Prado, Yogarajan, Witbrock, Dobbie und Chen (ICLR 2023 Tiny Papers,
+  arXiv:2305.03232): Der Neuromodulation Gated Transformer setzt Neuromodulation multiplikativ in
+  einen Transformer ein. Er erreichte den besten Mittelwert auf den SuperGLUE-Validierungssätzen,
+  einzelne Datensätze schwanken. [geprüft, Abstract; kurze Workshop-Arbeit]
+
 ## Folgerungen für die Brutmaschine
 
 1. Die Forschung trennt zwei Fragen. Wie Chemie Verhalten, Lernen und Gefühlszustände funktional
@@ -64,4 +75,4 @@ Bewusstsein? Gibt es eine Ebene zwischen Chemie und Information, die sich in ein
 ## Offen
 
 - Volltexte von Doya 2002 und Mei et al. 2022 lesen.
-- Prüfen, welche Arbeiten Neuromodulation schon in Transformer oder Sprachmodelle übertragen haben.
+- Weitere Arbeiten zu Neuromodulation in großen Sprachmodellen suchen; bisher gefunden: Befund 4.
