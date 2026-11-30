@@ -51,7 +51,7 @@ so in keiner Quelle.
 
 - Gánti 2003 (The Principles of Life, Oxford University Press, ISBN 978-0-19-850726-0; ungarisch
   1971): Alle lebenden Systeme sind programmgesteuerte, sich selbst reproduzierende flüssige
-  Automaten. Das Chemoton ist das Minimalmodell des Lebens, und alle lebenden Systeme haben eine
+  Automaten. Das Chemoton ist das Minimalmodell des Lebens und alle lebenden Systeme haben eine
   Organisation vom Chemoton-Typ. Das Buch trennt reale (absolute) von potenziellen
   Lebenskriterien; Szathmárys Kapitel trennt Einheiten des Lebens von Einheiten der Evolution.
   [geprüft an Verlagsabstract und Inhaltsverzeichnis; Volltext hinter Bezahlschranke]
