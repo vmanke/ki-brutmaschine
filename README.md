@@ -663,8 +663,9 @@ Worker calls per puzzle than the seed Cascades
 ([docs/STAGE2C_CASCADE_BREEDING.md](docs/STAGE2C_CASCADE_BREEDING.md), "Not
 compute-matched"). The program `vote-control` of `backend-ollama` computes the control
 arm with as many calls: self-consistency after Wang et al. (2022), that is, asking one
-seed Cascade N times and keeping the most frequent grid, cost-equal as in arXiv
-2606.13003 (preprint).
+seed Cascade N times and keeping the most frequent grid. arXiv 2606.13003 (preprint)
+motivates this baseline: there, self-consistency beat automated multi-agent systems at a
+lower token budget. The paper itself does not run a call-matched comparison.
 
 - **Seed Cascade.** By default the seed finalist with the best search fitness. The choice
   reads no select-panel result.
@@ -946,8 +947,9 @@ wrong usage, and a resume refuses `--soul`. The pilot seeds 901 to 923 never cou
 | Positive control | simulated designer, seed Cascades, phrase pool | `src/cascade/designer.rs`, `src/cascade/circuit_genes.rs` |
 | Program | run directory, hash chain, resume, verify, promotion | `src/bin/brut-breed.rs` |
 
-Everything under `src/cascade/` is pure computation without file, network or clock
-access; `tests/cascade.rs` checks that.
+Everything under `src/cascade/` is meant to be pure computation without file, network or
+clock access. `tests/cascade.rs` checks this by a source scan for I/O paths and helpers;
+the scan is a strict filter, not a proof.
 
 ## Tests
 

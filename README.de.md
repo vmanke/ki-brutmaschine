@@ -1090,8 +1090,10 @@ oft mehr Worker-Aufrufe je Rätsel macht als die Startprogramme
 ([docs/STUFE2C_KASKADEN_ZUCHT.md](docs/STUFE2C_KASKADEN_ZUCHT.md), „Nicht rechenmäßig
 abgeglichen“). Das Programm `vote-control` aus `backend-ollama` rechnet dafür den
 Kontrollarm mit gleich vielen Aufrufen: Self-Consistency nach Wang et al. (2022), also
-ein Startprogramm N-mal fragen und das häufigste Gitter nehmen, kostengleich wie in
-arXiv 2606.13003 (Vorabdruck).
+ein Startprogramm N-mal fragen und das häufigste Gitter nehmen. arXiv 2606.13003
+(Vorabdruck) begründet diese Vergleichsbasis: Dort schlug Self-Consistency automatische
+Multi-Agenten-Systeme bei kleinerem Token-Budget. Einen Vergleich mit gleich vielen
+Aufrufen führt das Paper selbst nicht durch.
 
 - **Startprogramm.** Vorgabe ist der Start-Finalist mit der besten Such-Fitness. Die
   Wahl liest kein Ergebnis des Auswahl-Panels.
@@ -1322,7 +1324,8 @@ Bausteine des Lerner-Modus:
 | Steuerung | Suche, Endphase, Bericht, Abstammung | `src/meta_evolve.rs`, `src/meta_report.rs`, `src/lineage_store.rs` |
 | Nachrichtenformat | Brücke zu Stufe 2 | `src/learner/wire.rs` |
 
-Alles unter `src/learner/` ist reine Rechnung ohne Datei- oder Netzzugriff.
+Alles unter `src/learner/` soll reine Rechnung ohne Datei- oder Netzzugriff sein. `tests/learner_security.rs`
+prüft das mit einem Quelltextscan, der ein strenger Filter ist, aber kein Beweis.
 
 Bausteine der Kaskaden-Zucht (Stufe 2c, Schritt 1 und Schritt 2):
 
@@ -1339,8 +1342,9 @@ Bausteine der Kaskaden-Zucht (Stufe 2c, Schritt 1 und Schritt 2):
 | Positivkontrolle | simulierter Entwerfer, Startprogramme, Satzbausteine | `src/cascade/designer.rs`, `src/cascade/circuit_genes.rs` |
 | Programm | Lauf-Verzeichnis, Hash-Kette, Fortsetzen, Prüfen, Beförderung | `src/bin/brut-breed.rs` |
 
-Alles unter `src/cascade/` ist reine Rechnung ohne Datei-, Netz- oder Uhrzugriff; das
-prüft `tests/cascade.rs`.
+Alles unter `src/cascade/` soll reine Rechnung ohne Datei-, Netz- oder Uhrzugriff sein.
+`tests/cascade.rs` prüft das mit einem Quelltextscan nach I/O-Pfaden und Hilfsfunktionen.
+Der Scan ist ein strenger Filter, aber kein Beweis.
 
 Die Einzelheiten stehen in [docs/ARCHITEKTUR.md](docs/ARCHITEKTUR.md).
 

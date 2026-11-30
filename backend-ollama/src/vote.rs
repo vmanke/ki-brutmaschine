@@ -1,7 +1,8 @@
 //! The compute-equal majority-vote control of a finished grid breeding run: does breeding
 //! beat sampling one seed Cascade several times and keeping its most frequent answer?
 //! Self-consistency (Wang et al. 2022) is that sampler; a cost-equal comparison gives it as
-//! many model calls as the bred Cascade spends (arXiv 2606.13003).
+//! many model calls as the bred Cascade spends. arXiv 2606.13003 (preprint) motivates the
+//! baseline; that paper's own comparisons are not call-matched.
 //!
 //! For a run directory it reads `config.json` and `snapshot.json`, regenerates the select
 //! panel exactly as the arena does (`panel(derive_seed(seed, "panel/select"), n)`), and runs
