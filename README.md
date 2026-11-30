@@ -195,8 +195,9 @@ fit stays out, with a line in the archive.
 
 ### Mutation and crossover
 
-A child of one CNN gets exactly one operator, drawn uniformly at random, as in Real et
-al. 2017 (ICML):
+A child of one CNN gets exactly one operator, drawn uniformly at random. In Real et al.
+2017 (ICML, arXiv:1703.01041) each child also gets one mutation, picked at random from a
+fixed set; the paper does not state the distribution:
 
 | Operator | Change |
 |---|---|
@@ -357,7 +358,7 @@ validation scores compare.
 Ticket 06 brings ARC grids as tasks of the CNNs
 ([ADR 0010](docs/adr/0010-arc-grid-tasks-train-a-fresh-cnn-per-training-task-and-score-whole-grids.md)).
 Each ARC-AGI-1 training task becomes an **ARC grid task**: its own pairs and its pairs from
-re-arc (Hodel 2024, arXiv:2404.07353, preprint), since a task file holds only 3 to 9 pairs,
+re-arc (Hodel 2024, arXiv:2404.07353, preprint), since a task file holds only 3 to 12 pairs,
 4 in most. Each grid lies at the top left of a **canvas** of 30x30 cells. The input has one
 channel per colour, the output one of 10 colour classes per cell. Cells outside the grid
 count neither in the loss nor in the score.
@@ -663,8 +664,9 @@ Worker calls per puzzle than the seed Cascades
 ([docs/STAGE2C_CASCADE_BREEDING.md](docs/STAGE2C_CASCADE_BREEDING.md), "Not
 compute-matched"). The program `vote-control` of `backend-ollama` computes the control
 arm with as many calls: self-consistency after Wang et al. (2022), that is, asking one
-seed Cascade N times and keeping the most frequent grid, cost-equal as in arXiv
-2606.13003 (preprint).
+seed Cascade N times and keeping the most frequent grid. arXiv 2606.13003 (preprint)
+motivates this baseline: there, self-consistency beat automated multi-agent systems at a
+lower token budget. The paper itself does not run a call-matched comparison.
 
 - **Seed Cascade.** By default the seed finalist with the best search fitness. The choice
   reads no select-panel result.
@@ -946,8 +948,9 @@ wrong usage, and a resume refuses `--soul`. The pilot seeds 901 to 923 never cou
 | Positive control | simulated designer, seed Cascades, phrase pool | `src/cascade/designer.rs`, `src/cascade/circuit_genes.rs` |
 | Program | run directory, hash chain, resume, verify, promotion | `src/bin/brut-breed.rs` |
 
-Everything under `src/cascade/` is pure computation without file, network or clock
-access; `tests/cascade.rs` checks that.
+Everything under `src/cascade/` is meant to be pure computation without file, network or
+clock access. `tests/cascade.rs` checks this by a source scan for I/O paths and helpers;
+the scan is a strict filter, not a proof.
 
 ## Tests
 

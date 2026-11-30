@@ -38,8 +38,9 @@ twins), and the mirror grid 3 (the U-Net, ResNet and SqueezeNet). The random gen
 with CNNs are random CNNs; a run of both kinds draws an MLP and a CNN in turn. The generator name
 of a base model names its family, for example `base-model/resnet`.
 
-**A child of one CNN gets exactly one operator.** In Real et al. 2017 (ICML) each child gets one
-mutation, drawn uniformly at random from a list. We do the same. Our list holds the 13 mutations
+**A child of one CNN gets exactly one operator.** In Real et al. 2017 (ICML, arXiv:1703.01041) each
+child gets one mutation, picked at random from a fixed set; the paper does not state the
+distribution. We draw uniformly. Our list holds the 13 mutations
 of the spec: switch the family of a stage; insert or remove a stage; change the width, kernel,
 stride, dilation or groups; turn squeeze-and-excitation or the skip connection on or off; change
 the normalization, the downsampling or the activation. Three more operators let the other genes

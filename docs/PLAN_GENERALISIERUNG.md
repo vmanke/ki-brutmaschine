@@ -1292,10 +1292,10 @@ Wochen.
 - Metz, L. et al. (2022). VeLO. arXiv:2211.09760.
 - Gillard, R. et al. (2023). Unified Functional Hashing in Automatic
   Machine Learning. arXiv:2302.05433.
-- Nur Titel gesehen, nicht gelesen: arXiv:2606.26294 (Red Queen Gödel
-  Machine), arXiv:2608.18066 (Fragility of Self-Improving Agents),
-  arXiv:2609.17817 (Trusting Trust, Revisited), arXiv:2603.19461
-  (Hyperagents).
+- Nur Titel gesehen, nicht gelesen: Iacob et al., arXiv:2606.26294 (Red Queen
+  Gödel Machine); Ye et al., arXiv:2608.18066 (Fragility of Self-Improving Agents);
+  Roesner und Kohno, arXiv:2609.17817 (Trusting Trust, Revisited); Zhang et al.,
+  arXiv:2603.19461 (Hyperagents).
 
 ### Nachtrag: begutachtet, hier zuerst als Vorabdruck geführt
 
