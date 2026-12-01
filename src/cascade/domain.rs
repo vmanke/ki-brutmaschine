@@ -331,7 +331,12 @@ impl Domain for PartialGridDomain {
     type Answer = Grid;
 
     fn from_config(cfg: &BreedConfig) -> Result<Self> {
-        if cfg.domain == DomainConfig::GridPartial {
+        if cfg.domain == DomainConfig::GridPartial && cfg.soul.is_some() {
+            Err(BrutError::Invalid(
+                "breed config: Souls are not available on grids with partial credit (ADR 0012)"
+                    .to_string(),
+            ))
+        } else if cfg.domain == DomainConfig::GridPartial {
             Ok(PartialGridDomain)
         } else {
             Err(BrutError::Invalid(
@@ -498,6 +503,10 @@ mod tests {
             serde_json::to_value(&cfg.domain).expect("json"),
             serde_json::json!("grid_partial")
         );
+
+        cfg.soul = Some(crate::cascade::soul::SoulConfig::arm_s());
+
+        assert!(PartialGridDomain::from_config(&cfg).is_err(), "Souls are refused");
     }
 
     #[test]
