@@ -738,7 +738,7 @@ impl Domain for CircuitDomain {
     fn from_config(cfg: &BreedConfig) -> Result<Self> {
         match &cfg.domain {
             DomainConfig::Circuits(circuits) => CircuitDomain::new(circuits),
-            DomainConfig::Grid => Err(BrutError::Invalid(
+            DomainConfig::Grid | DomainConfig::GridPartial => Err(BrutError::Invalid(
                 "breed config: this run breeds on circuits, but the config names grid puzzles"
                     .to_string(),
             )),

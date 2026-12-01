@@ -903,6 +903,7 @@ mod tests {
             values: None,
             values_now: None,
             effect: None,
+            modulation: None,
         }
     }
 

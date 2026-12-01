@@ -98,6 +98,10 @@ Status on 2026-11-02.
   `brut-breed-ollama`; see "Real models through Ollama". The first three runs on the H200
   are summarized in [docs/ERGEBNISSE_STUFE2C_ERSTE_LAEUFE.md](docs/ERGEBNISSE_STUFE2C_ERSTE_LAEUFE.md)
   (PR #34, in German).
+- **Partial credit on grids (ADR 0012).** `brut-breed --domain grid-partial` scores a wrong
+  grid answer by its cells beyond the copied test input, at most half an exact answer, so
+  that runs with real models get a selection signal
+  ([ADR 0012](docs/adr/0012-grid-runs-can-give-partial-credit-so-real-models-leave-the-floor.md)).
 - **Own VM (PR #26, #30 and #31).** `tools/vm-setup.sh` sets up an Ubuntu 24.04 VM with one
   command; see "Setting up your own GPU VM (optional)".
 
