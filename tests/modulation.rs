@@ -132,3 +132,13 @@ fn the_config_is_checked() {
 
     assert!(got.is_err());
 }
+
+#[test]
+fn it_is_refused_outside_grids_with_partial_credit() {
+    let cfg = BreedConfig {
+        domain: DomainConfig::Grid,
+        ..config(Some(ModulationConfig::default()))
+    };
+
+    assert!(cfg.check().is_err());
+}

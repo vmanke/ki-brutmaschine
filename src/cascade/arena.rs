@@ -1118,6 +1118,12 @@ impl BreedConfig {
         }
 
         if let Some(modulation) = &self.modulation {
+            if self.domain != DomainConfig::GridPartial {
+                return bad(
+                    "the Modulationszustand runs on grids with partial credit only (ADR 0013)",
+                );
+            }
+
             modulation.check()?;
         }
 

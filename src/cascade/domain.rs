@@ -506,7 +506,10 @@ mod tests {
 
         cfg.soul = Some(crate::cascade::soul::SoulConfig::arm_s());
 
-        assert!(PartialGridDomain::from_config(&cfg).is_err(), "Souls are refused");
+        assert!(
+            PartialGridDomain::from_config(&cfg).is_err(),
+            "Souls are refused"
+        );
     }
 
     #[test]

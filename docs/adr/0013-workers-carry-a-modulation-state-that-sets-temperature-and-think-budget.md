@@ -34,7 +34,8 @@ judge and on the select panel, go out under them. Nothing after the birth moves 
 
 **Where it runs.** On grids with partial credit (ADR 0012), so that g is graded. The simulated
 model reads temperature and think budget (`src/cascade/sim.rs`), so the state acts in the
-simulator too.
+simulator too. The config check refuses it on any other domain. Promotion stays with plain grid
+runs (ADR 0012), so no promoted Cascade loses the levels it was evaluated with.
 
 **What stays.** A run without `"modulation"` in its config writes the same bytes as before:
 the config, the members and the `born` events leave it out. The genome is unchanged, so the
