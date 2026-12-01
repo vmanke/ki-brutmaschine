@@ -90,6 +90,9 @@ pub fn run(dir: &Path) -> Result<String, String> {
         DomainConfig::Circuits(_) => {
             table::<CircuitDomain>(dir, &cfg, "target", |t| t.name.to_string())
         }
+        DomainConfig::GridPartial => {
+            Err("the grid domain with partial credit runs without Souls".to_string())
+        }
     }
 }
 

@@ -113,7 +113,9 @@ use brutmaschine::cascade::arena::{
 use brutmaschine::cascade::circuit::{Answered, CircuitDomain, Rediscovery, rediscovery};
 use brutmaschine::cascade::circuit_genes::circuit_pool;
 use brutmaschine::cascade::designer::SimDesigner;
-use brutmaschine::cascade::domain::{CircuitConfig, Domain, DomainConfig, GenePool, GridDomain};
+use brutmaschine::cascade::domain::{
+    CircuitConfig, Domain, DomainConfig, GenePool, GridDomain, PartialGridDomain,
+};
 use brutmaschine::cascade::genome::{CascadeLimits, PhaseState};
 use brutmaschine::cascade::puzzle::Grid;
 use brutmaschine::cascade::sim::SimModel;
@@ -524,6 +526,15 @@ fn run() -> Result<i32> {
         }
         DomainConfig::Circuits(_) if verifying => verify(&out, &cfg, &circuit_family()),
         DomainConfig::Circuits(_) => drive(cfg, &circuit_family(), &args, &out, resume),
+        DomainConfig::GridPartial if cfg.soul.is_some() => Err(BrutError::Invalid(
+            "breed config: Souls are not part of the grid domain with partial credit".to_string(),
+        )),
+        DomainConfig::GridPartial if verifying => verify(&out, &cfg, &partial_grid_family(&cfg)),
+        DomainConfig::GridPartial => {
+            let family = partial_grid_family(&cfg);
+
+            drive(cfg, &family, &args, &out, resume)
+        }
     }
 }
 
@@ -1059,6 +1070,16 @@ fn sim_pool(limits: &CascadeLimits) -> ModelPool {
 /// finished grid run writes nothing besides its report. --verify checks a finished grid run
 /// without Souls as before step 2, and one with Souls as a circuit run's archive
 /// (`check_souled_grid`).
+/// The grid family with partial credit: the grid genes and simulated pool, no Souls.
+fn partial_grid_family(cfg: &BreedConfig) -> Family<PartialGridDomain> {
+    Family {
+        genes: GenePool::grid(),
+        pool: sim_pool(&cfg.limits),
+        after_finish: |_, _| Ok(()),
+        check_finish: |_, _, _| Ok(String::new()),
+    }
+}
+
 fn grid_family(cfg: &BreedConfig) -> Family<GridDomain> {
     Family {
         genes: GenePool::grid(),
@@ -1481,7 +1502,19 @@ fn fresh_config(args: &BTreeMap<String, String>) -> Result<BreedConfig> {
     // to such settings is refused, so they are never dropped unnoticed.
     if let Some(v) = args.get("domain") {
         match (v.as_str(), &cfg.domain) {
-            ("grid", DomainConfig::Grid) | ("circuits", DomainConfig::Circuits(_)) => {}
+            ("grid", DomainConfig::Grid)
+            | ("circuits", DomainConfig::Circuits(_))
+            | ("grid-partial", DomainConfig::GridPartial) => {}
+            ("grid-partial", DomainConfig::Grid) => {
+                cfg.domain = DomainConfig::GridPartial;
+            }
+            ("grid", DomainConfig::GridPartial)
+            | ("grid-partial", DomainConfig::Circuits(_))
+            | ("circuits", DomainConfig::GridPartial) => {
+                return Err(usage(&format!(
+                    "--domain {v} contradicts the domain in --config"
+                )));
+            }
             ("circuits", DomainConfig::Grid) => {
                 cfg.domain = DomainConfig::Circuits(CircuitConfig::default());
             }
@@ -1492,7 +1525,7 @@ fn fresh_config(args: &BTreeMap<String, String>) -> Result<BreedConfig> {
             }
             _ => {
                 return Err(usage(&format!(
-                    "--domain must be grid or circuits, got {v:?}"
+                    "--domain must be grid, grid-partial or circuits, got {v:?}"
                 )));
             }
         }
@@ -1546,6 +1579,12 @@ fn fresh_config(args: &BTreeMap<String, String>) -> Result<BreedConfig> {
 /// a finished grid run without Souls whose report matches its verified log is promoted;
 /// `cfg` holds the run's recorded settings.
 fn promote(out: &Path, cfg: &BreedConfig) -> Result<i32> {
+    if cfg.domain == DomainConfig::GridPartial {
+        return Err(BrutError::Invalid(
+            "promotion of grid runs with partial credit is not part of ADR 0012".to_string(),
+        ));
+    }
+
     if !cfg.domain.is_grid() {
         return Err(BrutError::Invalid(
             "promotion of circuit Cascades is not part of step 1 (ADR 0006)".to_string(),
