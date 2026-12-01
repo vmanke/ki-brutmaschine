@@ -75,6 +75,7 @@ use crate::cascade::mind::{
     ALL_TASKS, Change, Effect, Goal, GoalsConfig, IMAGINING_OPS, ImaginationConfig, VALUE_MAX,
     choose, error, goal_cycle, goal_index, named, prediction, step,
 };
+use crate::cascade::modulation::{self, Gains, Levels, Modulation, ModulationConfig};
 use crate::cascade::observe::{
     ImaginationCounts, LexiconState, MindInput, ObserveInput, SoulInput, UniverseState, observe,
     strength_counts,
@@ -337,6 +338,9 @@ pub struct CascadeRun<A = Grid> {
     /// observed), each a Worker index over the Stages. Empty without Souls, and when the
     /// votes observe nothing.
     pub observed: Vec<(usize, usize)>,
+    /// Each Worker's own usable answer, by its index over the Stages: what the
+    /// Modulationszustand grades (`modulation.rs`).
+    pub worker_answers: Vec<Option<A>>,
 }
 
 /// What the Souls give one run of a Cascade on one task, frozen for the generation (step 2,
@@ -449,6 +453,7 @@ pub fn run_cascade_with<D: Domain>(
     let mut authors: Vec<usize> = Vec::new();
     let mut votes = VoteTally::default();
     let mut observed = Vec::new();
+    let mut worker_answers: Vec<Option<D::Answer>> = Vec::with_capacity(c.worker_count());
     // The phases each Worker's requests carry, readout applied (spec 11.1).
     let phases: Vec<Option<Vec<u16>>> = (0..c.worker_count())
         .map(|w| {
@@ -476,6 +481,8 @@ pub fn run_cascade_with<D: Domain>(
             let answer = resp
                 .filter(|r| r.stop_reason == StopReason::Stop)
                 .and_then(|r| domain.parse_answer(task, &r.text));
+
+            worker_answers.push(answer.clone());
 
             if let Some(a) = answer {
                 match distinct.iter().position(|d| d == &a) {
@@ -546,6 +553,7 @@ pub fn run_cascade_with<D: Domain>(
         authors,
         votes,
         observed,
+        worker_answers,
     }
 }
 
@@ -902,6 +910,12 @@ pub struct BreedConfig {
     /// default, is left out of the JSON.
     #[serde(default, skip_serializing_if = "is_false")]
     pub brevity: bool,
+    /// The Modulationszustand (candidate N, `.scratch/seelen-modell/spec-neuromodulation.md`):
+    /// lived levels per Worker that set its temperature and think budget and move after each
+    /// graded answer. None, the default, is a Run without it; it is left out of the JSON then,
+    /// so configs and fixed hashes of earlier runs are unchanged.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub modulation: Option<ModulationConfig>,
 }
 
 /// For serde: leave a false flag out of the JSON.
@@ -996,7 +1010,9 @@ impl Selector {
     pub(crate) fn observed_weights(&self) -> Vec<f64> {
         match self.kind {
             ParentSelection::Dgm | ParentSelection::Uniform => self.weights.clone(),
-            ParentSelection::Tournament => tournament_weights(&self.rank_of, self.params.tournament_size),
+            ParentSelection::Tournament => {
+                tournament_weights(&self.rank_of, self.params.tournament_size)
+            }
             ParentSelection::Lexicase => {
                 let mut rng = ChaCha8Rng::seed_from_u64(self.observe_seed);
 
@@ -1040,6 +1056,7 @@ impl Default for BreedConfig {
             goals: None,
             lexicon: None,
             brevity: false,
+            modulation: None,
         }
     }
 }
@@ -1098,6 +1115,10 @@ impl BreedConfig {
 
         if let Some(lexicon) = &self.lexicon {
             lexicon.check()?;
+        }
+
+        if let Some(modulation) = &self.modulation {
+            modulation.check()?;
         }
 
         Ok(())
@@ -1180,6 +1201,11 @@ pub struct Member<A = Grid> {
     /// otherwise, and without imagination.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub effect: Option<Effect>,
+    /// The Modulationszustand of each Worker, in Stage order, after its evaluation on the
+    /// search panel: inherited gains and lived levels. Its later requests use these levels.
+    /// None without the Modulationszustand, and then left out of the JSON.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub modulation: Option<Vec<Modulation>>,
 }
 
 /// One Worker of one member: the member's id and the Worker's index over its Stages in
@@ -1299,6 +1325,10 @@ pub enum Event {
         /// imagination.
         #[serde(default, skip_serializing_if = "Option::is_none")]
         effect: Option<Effect>,
+        /// The Modulationszustand of each Worker after the evaluation: inherited gains and
+        /// lived levels. Left out without the Modulationszustand.
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        modulation: Option<Vec<Modulation>>,
     },
     LlmExchange {
         generation: usize,
@@ -1465,6 +1495,9 @@ struct Draft {
     /// What the child brings to its learning, once `experiences` gave it (Runs with
     /// imagination; spec 3.1 to 3.3).
     experience: Option<Experience>,
+    /// The inherited gains of each Worker, in Stage order, once `modulation_genetics` gave
+    /// them (Runs with the Modulationszustand).
+    gains: Option<Vec<Gains>>,
 }
 
 /// How imagination chose a child among the draws of its operator (spec 3.2).
@@ -2180,6 +2213,7 @@ impl<'a, D: Domain> Breeder<'a, D> {
                     steered: Steered::default(),
                     imagined: None,
                     experience: None,
+                    gains: None,
                 })
                 .collect();
 
@@ -2226,6 +2260,10 @@ impl<'a, D: Domain> Breeder<'a, D> {
         // parents' Workers when the parents were chosen, before this commit's learning.
         if self.cfg.imagination.is_some() {
             self.experiences(&mut drafts)?;
+        }
+
+        if let Some(modulation) = &self.cfg.modulation {
+            self.modulation_genetics(g, &mut drafts, modulation)?;
         }
 
         let imagination_counts = self
@@ -2281,7 +2319,23 @@ impl<'a, D: Domain> Breeder<'a, D> {
                 rest: d.imprinted.as_deref().unwrap_or(first),
                 upbringing: d.teaching.as_deref(),
             });
-            let (runs, usage) = self.evaluate(&d.cascade, souls, &self.search, &tag, stop);
+            let (runs, usage, modulation) = match d.gains.as_deref() {
+                Some(gains) => {
+                    match self.evaluate_modulated(&d.cascade, gains, souls, &tag, stop) {
+                        Ok(x) => x,
+                        Err(e) => {
+                            self.calls = calls;
+
+                            return Err(e);
+                        }
+                    }
+                }
+                None => {
+                    let (runs, usage) = self.evaluate(&d.cascade, souls, &self.search, &tag, stop);
+
+                    (runs, usage, None)
+                }
+            };
 
             calls += usage.calls;
 
@@ -2365,6 +2419,7 @@ impl<'a, D: Domain> Breeder<'a, D> {
                 votes,
                 values: values.clone(),
                 effect: effect.clone(),
+                modulation: modulation.clone(),
             });
 
             // The imprinted Souls start the current Souls (spec 4.3, 10.1), and the values
@@ -2398,6 +2453,7 @@ impl<'a, D: Domain> Breeder<'a, D> {
                 values,
                 values_now,
                 effect,
+                modulation,
             });
         }
 
@@ -2899,7 +2955,8 @@ impl<'a, D: Domain> Breeder<'a, D> {
                     rest: now,
                     upbringing: m.teaching.as_deref(),
                 });
-                let (runs, usage) = self.run_panel(&m.cascade, souls, &tasks, &tag, false, stop);
+                let acting = self.acting(m);
+                let (runs, usage) = self.run_panel(&acting, souls, &tasks, &tag, false, stop);
                 let mut complete = true;
                 let got = self.select_answers.entry(id.clone()).or_default();
 
@@ -3027,6 +3084,171 @@ impl<'a, D: Domain> Breeder<'a, D> {
                 !got.is_some_and(|g| g.contains_key(task))
             })
             .collect()
+    }
+
+    /// The Cascade of `m` as its requests go out: under its Workers' lived levels with the
+    /// Modulationszustand, its genome otherwise.
+    fn acting(&self, m: &Member<D::Answer>) -> Cascade {
+        match &m.modulation {
+            Some(states) => {
+                let levels: Vec<Levels> = states.iter().map(|s| s.levels).collect();
+
+                modulation::acting(&m.cascade, &levels, &self.cfg.limits)
+            }
+            None => m.cascade.clone(),
+        }
+    }
+
+    /// The inherited gains of every draft's Workers, in birth order (spec-neuromodulation,
+    /// section 3). A Worker's sources give theirs: one is copied, several are averaged, and
+    /// every gain takes a small random step from the draft's own stream. A seed Worker, and a
+    /// Worker without sources, starts from the configured gains.
+    fn modulation_genetics(
+        &self,
+        g: usize,
+        drafts: &mut [Draft],
+        cfg: &ModulationConfig,
+    ) -> Result<()> {
+        let by_id: HashMap<&str, &Member<D::Answer>> =
+            self.archive.iter().map(|m| (m.id.as_str(), m)).collect();
+        let broken = |what: String| BrutError::Integrity(format!("Modulation: {what}"));
+
+        for (i, d) in drafts.iter_mut().enumerate() {
+            let tag = match g {
+                0 => format!("modulation/seed/{i}"),
+                _ => format!("modulation/{g}/{i}"),
+            };
+            let mut rng = ChaCha8Rng::seed_from_u64(derive_seed(self.cfg.seed, &tag));
+
+            if d.sources.len() != d.cascade.worker_count() {
+                return Err(broken(format!(
+                    "child {i} has {} source lists for {} Workers",
+                    d.sources.len(),
+                    d.cascade.worker_count()
+                )));
+            }
+
+            let mut gains = Vec::with_capacity(d.sources.len());
+
+            for sources in &d.sources {
+                let from = sources
+                    .iter()
+                    .map(|s| {
+                        let parent = by_id.get(d.parents.get(s.parent)?.as_str())?;
+
+                        parent.modulation.as_ref()?.get(s.worker).map(|m| m.gains)
+                    })
+                    .collect::<Option<Vec<Gains>>>()
+                    .ok_or_else(|| broken(format!("a source of child {i} has no gains")))?;
+
+                gains.push(modulation::inherit(
+                    &from,
+                    cfg.seed_gains,
+                    cfg.drift,
+                    &mut rng,
+                ));
+            }
+
+            d.gains = Some(gains);
+        }
+
+        Ok(())
+    }
+
+    /// The evaluation of a newborn with the Modulationszustand (spec-neuromodulation, section
+    /// 2): its Workers start at their baselines, and the search panel runs in waves of
+    /// `wave` tasks. Within a wave the tasks run in parallel under the levels the wave starts
+    /// with; after it, in panel order, each Worker's level moves with the grade of its own
+    /// answer, shared within its Stage. The waves follow the panel order, so the result does
+    /// not depend on the thread count. Returns the runs, their usage and the final states.
+    #[allow(clippy::type_complexity)]
+    fn evaluate_modulated(
+        &self,
+        c: &Cascade,
+        gains: &[Gains],
+        souls: Option<PanelSouls<'_>>,
+        tag: &str,
+        stop: &(dyn Fn() -> bool + Sync),
+    ) -> Result<(
+        Option<Vec<CascadeRun<D::Answer>>>,
+        Usage,
+        Option<Vec<Modulation>>,
+    )> {
+        let cfg = self
+            .cfg
+            .modulation
+            .as_ref()
+            .ok_or_else(|| BrutError::Integrity("Modulation: no settings".to_string()))?;
+        let observe = self.cfg.soul.as_ref().is_some_and(|s| s.observe_vote);
+        let widths: Vec<usize> = c.stages.iter().map(|s| s.workers.len()).collect();
+        let mut levels: Vec<Levels> = c
+            .stages
+            .iter()
+            .flat_map(|s| &s.workers)
+            .map(modulation::start)
+            .collect();
+        let mut runs: Vec<Option<CascadeRun<D::Answer>>> = Vec::with_capacity(self.search.len());
+        let mut usage = Usage::default();
+
+        for (w, wave) in self.search.chunks(cfg.wave.max(1)).enumerate() {
+            let acting = modulation::acting(c, &levels, &self.cfg.limits);
+            let tasks: Vec<&D::Task> = wave.iter().collect();
+            // Only the panel's first task answers with the birth Souls (spec 8.4).
+            let wave_souls = souls.map(|s| match w {
+                0 => s,
+                _ => PanelSouls { first: s.rest, ..s },
+            });
+            let (got, used) = self.run_panel(&acting, wave_souls, &tasks, tag, observe, stop);
+
+            usage.add(&used);
+
+            for (task, run) in tasks.iter().zip(&got) {
+                let Some(run) = run else {
+                    continue;
+                };
+                let mut grades = Vec::with_capacity(run.worker_answers.len());
+
+                for a in &run.worker_answers {
+                    let value = match a {
+                        Some(a) => self.domain.grade(task, a)?.value,
+                        None => 0.0,
+                    };
+
+                    grades.push(modulation::grade_thousandths(value));
+                }
+
+                let learned =
+                    modulation::learned_grades(&widths, &run.worker_answers, &grades, cfg.share);
+
+                for ((l, &g), &k) in levels.iter_mut().zip(&learned).zip(gains) {
+                    *l = modulation::step(*l, k, g);
+                }
+            }
+
+            let stopped = got.iter().any(Option::is_none);
+
+            runs.extend(got);
+
+            if stopped {
+                return Ok((None, usage, None));
+            }
+        }
+
+        let states = gains
+            .iter()
+            .zip(levels)
+            .map(|(&gains, levels)| Modulation { gains, levels })
+            .collect();
+
+        Ok((
+            Some(
+                runs.into_iter()
+                    .collect::<Option<Vec<_>>>()
+                    .unwrap_or_default(),
+            ),
+            usage,
+            Some(states),
+        ))
     }
 
     /// The runs of `c` on `panel`, with `souls` as its Workers' Souls in a Run with Souls,
@@ -3207,7 +3429,9 @@ impl<'a, D: Domain> Breeder<'a, D> {
                 else {
                     return Some((None, Usage::default(), Vec::new()));
                 };
-                let judge = &archive[j].cascade;
+                // The judge sends its requests under its lived levels (Modulationszustand).
+                let acting_judge = self.acting(&archive[j]);
+                let judge = &acting_judge;
                 let mut usage = Usage::default();
                 let Some(w) = judge.stages.last().and_then(|s| s.workers.first()) else {
                     return Some((None, usage, Vec::new()));
@@ -3417,6 +3641,7 @@ impl<'a, D: Domain> Breeder<'a, D> {
                             steered: Steered::default(),
                             imagined: None,
                             experience: None,
+                            gains: None,
                         });
 
                         (true, "ok".to_string())
@@ -3562,6 +3787,7 @@ impl<'a, D: Domain> Breeder<'a, D> {
                     steered: drawn.steered,
                     imagined,
                     experience: None,
+                    gains: None,
                 });
             }
         }
@@ -4305,6 +4531,7 @@ fn standing<A>(m: &Member<A>) -> Member<A> {
         values: None,
         values_now: None,
         effect: None,
+        modulation: None,
     }
 }
 
@@ -5553,12 +5780,18 @@ mod tests {
         for sel in [ParentSelection::Lexicase, ParentSelection::Tournament] {
             let cfg = BreedConfig {
                 selection: sel,
-                selection_params: SelectionParams { lexicase_epsilon: 0.05, tournament_size: 2 },
+                selection_params: SelectionParams {
+                    lexicase_epsilon: 0.05,
+                    tournament_size: 2,
+                },
                 ..small_config(23)
             };
             let json = serde_json::to_string(&cfg).expect("json");
 
-            assert!(json.contains(sel.name()) && json.contains("selection_params"), "{json}");
+            assert!(
+                json.contains(sel.name()) && json.contains("selection_params"),
+                "{json}"
+            );
             assert_ne!(cfg.fixed_hash(), small_config(23).fixed_hash());
 
             let (r1, e1) = breed_to_end(cfg.clone(), &pool, None).expect("run");
@@ -5571,7 +5804,10 @@ mod tests {
 
         // Settings that cannot select are refused.
         let bad = BreedConfig {
-            selection_params: SelectionParams { tournament_size: 0, ..Default::default() },
+            selection_params: SelectionParams {
+                tournament_size: 0,
+                ..Default::default()
+            },
             ..small_config(1)
         };
 
@@ -6348,6 +6584,7 @@ mod tests {
             values: None,
             values_now: None,
             effect: None,
+            modulation: None,
         };
         let mut snap = Snapshot {
             config_hash: "h".to_string(),
@@ -7777,6 +8014,7 @@ mod tests {
             values: None,
             values_now: None,
             effect: None,
+            modulation: None,
         };
         let archive = [tied("a"), tied("b")];
         let keys = |x: &str, y: &str| [x.to_string(), y.to_string()];
@@ -8599,6 +8837,7 @@ mod tests {
             values: None,
             values_now: None,
             effect: None,
+            modulation: None,
         }
     }
 
@@ -11035,6 +11274,7 @@ mod tests {
             values: Some(values.clone()),
             values_now: Some(values),
             effect: None,
+            modulation: None,
         }
     }
 

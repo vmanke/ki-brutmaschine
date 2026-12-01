@@ -1,6 +1,6 @@
 # Spec: a Soul of neuromodulator-like state (candidate N)
 
-Status: draft, 30 November 2026. The decisions in section 8 are the owner's. Sources are the
+Status: implemented, 1 December 2026 (ADR 0013). The owner took the recommendations in section 8. Sources are the
 two research notes `research-chemie-erleben.md` and `research-wechselwirkung.md` in this
 folder; what this spec adds to them is marked as our choice.
 

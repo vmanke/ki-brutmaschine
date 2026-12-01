@@ -54,6 +54,11 @@
 //! on the checkpoint's archive and refuses to go on unless they give the `coined` and
 //! `retired` events the log holds up to the checkpoint.
 //!
+//! The Modulationszustand (`"modulation": {"seed_gains": {"update": 300, "k_explore": 500,
+//! "k_horizon": 500}, "drift": 50, "share": true, "wave": 1}`, candidate N,
+//! `.scratch/seelen-modell/spec-neuromodulation.md`, ADR 0013) has no flag either: it comes
+//! in --config and defines the experiment, so a resume cannot change it.
+//!
 //! A finished circuit run also writes `<dir>/rediscovery.json`, the pre-registered count
 //! of step 1: per library target, what the seed Cascades and the bred ones solved on the
 //! search panel, the share D of the targets the seeds miss that bred Cascades solve, the
@@ -1290,6 +1295,7 @@ fn check_archive<D: Domain>(out: &Path, breeder: &Breeder<'_, D>, events: &[Even
             votes: m.votes,
             values: m.values.clone(),
             effect: m.effect.clone(),
+            modulation: m.modulation.clone(),
         };
 
         if written != *logged {
@@ -1546,9 +1552,11 @@ fn fresh_config(args: &BTreeMap<String, String>) -> Result<BreedConfig> {
     }
 
     if let Some(v) = args.get("tournament-size") {
-        cfg.selection_params.tournament_size = v
-            .parse()
-            .map_err(|_| usage(&format!("--tournament-size must be a whole number, got {v:?}")))?;
+        cfg.selection_params.tournament_size = v.parse().map_err(|_| {
+            usage(&format!(
+                "--tournament-size must be a whole number, got {v:?}"
+            ))
+        })?;
     }
 
     // --soul gives the Run the Souls of arm S, V or K (step 2, spec 12.2 and 12.5). Finer

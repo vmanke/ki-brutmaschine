@@ -16,6 +16,7 @@ pub mod domain;
 pub mod genome;
 pub mod lexicon;
 pub mod mind;
+pub mod modulation;
 pub mod observe;
 pub mod puzzle;
 pub mod qubit;

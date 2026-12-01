@@ -2960,6 +2960,7 @@ mod tests {
                 votes: None,
                 values: None,
                 effect: None,
+                modulation: None,
             };
 
             log.push_str(&serde_json::json!({ "event": event }).to_string());
