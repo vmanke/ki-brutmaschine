@@ -7,11 +7,11 @@ Englische Fassung: [STEP1_CIRCUITS.md](STEP1_CIRCUITS.md).
 Schritt 1 der zweiten Bauordnung (Q47, Tickets 01 bis 03 in `.scratch/universum-erfinden/`)
 öffnet die Kaskaden-Zucht der Stufe 2c für eine zweite Aufgabenart: Quantenschaltungen aus
 den Gattern H, S, S†, T, T†, X, Z und CNOT, deren Richtigkeit ein exakter Simulator
-entscheidet. Später soll die Zucht erfinden: Schaltungen, die exakt richtig sind, eine vorab
+entscheidet. Später soll die Zucht Schaltungen finden, die exakt richtig sind, eine vorab
 festgelegte Referenz schlagen und neu sind (Q38). Zuerst prüfen wir mit einer
 Positivkontrolle, ob sie die bekannten besten T- und CNOT-Zahlen wiederfindet, welche ihre
 Startprogramme verfehlen (Q40). Außerdem schreibt jeder Lauf nach jeder Generation
-Kennzahlen, mit denen wir ihn als Universum untersuchen (Q32, Q33). Die Entscheidungen stehen
+Kennzahlen, mit denen wir Läufe verschiedener Konfiguration vergleichen (Q32, Q33). Die Entscheidungen stehen
 in [ADR 0006](adr/0006-cascades-breed-on-domains-and-circuits-are-checked-exactly.md), das
 vorab festgelegte Experiment in [PREREG_STEP1_CIRCUITS.md](PREREG_STEP1_CIRCUITS.md), die
 Pilotläufe in [pilot-step1/](pilot-step1/README.md) und die Begriffe in `CONTEXT.md`.
@@ -33,7 +33,7 @@ Sprachmodelle sagen sie nichts. Die Daten des Experiments liegen in
   einen Gitter-Lauf, einen Lauf mit LLM-Runden, die Schlüssel der Mutator-Anfragen und die
   Prüfsummen der Einstellungen fest; einzig neu im Protokoll eines Gitter-Laufs ist die
   `state`-Zeile (`tests/universe.rs`).
-- **Universums-Kennzahlen** (Ticket 01, `src/cascade/observe.rs`). Nach jeder
+- **Generationskennzahlen** (Ticket 01, `src/cascade/observe.rs`). Nach jeder
   festgeschriebenen Generation schreibt jeder Lauf eine `state`-Zeile ins Protokoll
   (Abschnitt 4).
 - **Exakter Simulator** (Ticket 02, `src/cascade/qubit.rs`). Er speichert jede Amplitude als
@@ -68,11 +68,11 @@ Sprachmodelle sagen sie nichts. Die Daten des Experiments liegen in
   Referenzzahlen erreicht: Dann gilt die Aufgabe als gelöst. Die Fitness nimmt den mittleren
   Wert statt der Lösungsquote, also 0.8 · mittlerer Wert + 0.2 · Urteilskraft − Kosten. Ein
   Richter wird gewertet, wenn die Aufgabenart eine der beiden Antworten streng vorzieht.
-- **Integritätsalarm und Erfindungskandidat.** Eine exakte Antwort unter einer bewiesenen
+- **Integritätsalarm und Verbesserungskandidat.** Eine exakte Antwort unter einer bewiesenen
   oder abgeleiteten Schranke (Proven, Derived) hält den Lauf mit einem Integritätsfehler
   an, denn dann irrt der Prüfer oder die Referenz; die Generation wird nicht
   festgeschrieben. Eine exakte Antwort unter einem besten bekannten Wert (BestKnown: 7 CNOT
-  für Fredkin, 4 CNOT für CCiX) ist ein Erfindungskandidat; `rediscovery.json` hält den
+  für Fredkin, 4 CNOT für CCiX) ist ein Verbesserungskandidat; `rediscovery.json` hält den
   billigsten je Ziel fest, mit `literature_checked = false`. Neu nennen wir sie erst, wenn
   ein Mensch die Literatur geprüft hat (Q38).
 - **Positivkontrolle** (`src/cascade/designer.rs`, `src/cascade/circuit_genes.rs`). Im
@@ -232,7 +232,7 @@ H, Gatter, Tiefe, T-Tiefe), ob Startprogramme und gezüchtete Kaskaden die Refer
 haben (`reached_by_seed`, `reached_by_bred`), die früheste Generation einer gezüchteten
 Kaskade, die das Ziel löste (`first_generation`), der Text der billigsten exakten
 gezüchteten Antwort (`circuit`; er setzt die verkleidete Aufgabe um, nicht das Ziel in
-seiner Grundform) und der billigste Erfindungskandidat, falls es einen gibt
+seiner Grundform) und der billigste Verbesserungskandidat, falls es einen gibt
 (`below_best_known`, `candidate`). Darunter stehen |L| (`library`), |R_seed|
 (`reached_by_seeds`), |R_bred \ R_seed| (`reached_by_bred_only`), der Anteil D (`share`),
 die Schranke 3 · |R_seed| ≤ |L| (`calibrated`) und `passes` (kalibriert und D > 1/2). Die
@@ -352,7 +352,7 @@ die Stopp-Prüfung `--generations` liest.
 
 - **Kalibrierung.** In allen Läufen lösen die Startprogramme genau SWAP und CS; die Schranke
   hält. Alle Läufe bestehen `--verify`; keiner meldet einen Integritätsalarm oder einen
-  Erfindungskandidaten.
+  Verbesserungskandidaten.
 - **Erste Lösungen.** In diesen Läufen kam jede erste Lösung bis Generation 90, keine in den
   Generationen 91 bis 200. CH und Fredkin löste kein Lauf.
 - **Engpass.** In Arm A auf Seed 101 fielen fünf Ziele in Generation 32, der ersten, in der
@@ -399,7 +399,7 @@ in Klammern die Bestehenszeiten.
   fehlt in allen Zahlen. R-310 und R-402 liefen nicht.
 - **Kalibrierung.** In allen 61 vollständigen Läufen lösen die Startprogramme genau SWAP und
   CS, die Schranke hält, und der Lauf endete mit allen Generationen. Keiner meldete einen
-  Integritätsalarm oder einen Erfindungskandidaten, und keiner löste CH oder Fredkin.
+  Integritätsalarm oder einen Verbesserungskandidaten, und keiner löste CH oder Fredkin.
 - **Späte Erfolge.** Bis Generation 200 bestand Arm A auf 6 der 20 Seeds 101 bis 110 und
   201 bis 210, bis Generation 1000 in 9 der 11 Läufe, die so weit liefen. Erfolge kamen in
   Arm A noch in Generation 810 (Seed 309), in Arm R in Generation 720 (Seed 401). Dass nach
@@ -488,7 +488,7 @@ Startprogramme verfehlen, exakte Schaltungen zu den Referenzzahlen freischalten,
 in mehr als der Hälfte aller Seeds bis Generation 1000. Die Darwin-Gödel-Auswahl kommt
 dorthin früher als eine gleichverteilte Elternwahl mit gleich vielen Kindern: Unter den
 Paaren ohne Gleichstand besteht Arm A öfter zuerst als Arm R. Beides sind Aussagen über den
-Züchter als Positivkontrolle, nicht über echte Modelle und nicht über Erfindungen.
+Züchter als Positivkontrolle, nicht über echte Modelle und nicht über neue Schaltungen.
 
 **Stopp.** Die Regel hielt nach Paar 27 an, nach der zweiten ihrer drei Stopp-Regeln: Der
 Hauptnachweis war erbracht, und E2 hatte eine Schwelle erreicht. Nach Paar 26 stand E2 bei
@@ -598,8 +598,8 @@ Abschnitt 8).
 - **Aufrufe bis zur ersten Lösung** (beschreibend). Wir nehmen dafür `calls_used` der
   Generation, in der ein Ziel zuerst fiel. Tabelle 6 gibt den Median, `counted.json` den
   Wert je Lauf und Ziel.
-- **Aufrufgrenze und Erfindungen** (beschreibend). Kein Lauf endete an der Aufrufgrenze,
-  und kein Lauf fand einen Erfindungskandidaten.
+- **Aufrufgrenze und Verbesserungskandidaten** (beschreibend). Kein Lauf endete an der Aufrufgrenze,
+  und kein Lauf fand einen Verbesserungskandidaten.
 - **Beste Abdeckung einer Kaskade** (beschreibend). Das Mitglied des Archivs mit den meisten
   gelösten Such-Aufgaben löst in Arm A 12 bis 27 der 33 (Median 27), in Arm R 9 bis 27
   (Median 12). Das beste Mitglied nach Fitness löst in Arm A 9 bis 27 (Median 27), in Arm R
@@ -780,8 +780,9 @@ Faktor 5 seltenerer falscher Erfolg, um den Preis von mehr Rechenzeit.
   Läufe ab.
 - **Kein Mutator.** Die Pilotläufe und die gezählten Läufe haben keine LLM-Runden
   (`llm_every` 0). Was Claude als Mutator auf Schaltungen ändert, haben wir nicht gemessen.
-- **Erfindungen.** Kein Pilotlauf und kein gezählter Lauf fand einen Erfindungskandidaten.
-  Ein Kandidat ist keine Erfindung, bis ein Mensch die Literatur geprüft hat. Da `--verify`
+- **Verbesserungskandidaten.** Kein Pilotlauf und kein gezählter Lauf fand einen
+  Verbesserungskandidaten. Ein Kandidat gilt erst als neu, wenn ein Mensch die Literatur
+  geprüft hat. Da `--verify`
   eine veränderte `rediscovery.json` ablehnt, bleibt `literature_checked` im Lauf `false`;
   das Ergebnis einer solchen Prüfung gehört in einen Bericht.
 

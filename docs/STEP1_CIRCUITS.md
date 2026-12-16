@@ -7,11 +7,11 @@ German original: [SCHRITT1_SCHALTUNGEN.md](SCHRITT1_SCHALTUNGEN.md).
 Step 1 of the second build order (Q47, tickets 01 to 03 in `.scratch/universum-erfinden/`)
 opens the Cascade breeding of Stage 2c to a second kind of task: quantum circuits over the
 gates H, S, S†, T, T†, X, Z and CNOT, whose correctness an exact simulator decides. Later
-the breeding is to invent: circuits that are exactly correct, beat a pre-registered
+the breeding is to find circuits that are exactly correct, beat a pre-registered
 reference and are new (Q38). First we check, with a positive control, whether it
 rediscovers the best known T and CNOT counts that its seed Cascades miss (Q40). Every Run
-also writes observables after each generation, so we can study it as a universe (Q32,
-Q33). The decisions are in
+also writes observables after each generation, so we can compare Runs with different
+configurations (Q32, Q33). The decisions are in
 [ADR 0006](adr/0006-cascades-breed-on-domains-and-circuits-are-checked-exactly.md), the
 pre-registered experiment in [PREREG_STEP1_CIRCUITS.md](PREREG_STEP1_CIRCUITS.md), the
 pilot Runs in [pilot-step1/](pilot-step1/README.md), and the terms in `CONTEXT.md`. The
@@ -31,7 +31,7 @@ The data of the experiment are in [step1-counted/](step1-counted/README.md).
   before the change, pin a grid Run, a Run with LLM rounds, the Mutator's request keys and
   the settings hashes; the only new line in a grid log is the `state` line
   (`tests/universe.rs`).
-- **Universe observables** (ticket 01, `src/cascade/observe.rs`). After every committed
+- **Generation observables** (ticket 01, `src/cascade/observe.rs`). After every committed
   generation, every Run writes one `state` line to its log (section 4).
 - **Exact simulator** (ticket 02, `src/cascade/qubit.rs`). It holds every amplitude as
   x/√2^k with x in Z[ω], ω = e^(iπ/4), in four 64-bit integers, and applies every gate in
@@ -64,10 +64,10 @@ The data of the experiment are in [step1-counted/](step1-counted/README.md).
   as solved. Fitness takes the mean value instead of the solved rate, so it is
   0.8 · mean value + 0.2 · judging skill − cost. A judge is scored when the Domain strictly
   prefers one of the two answers.
-- **Integrity alarm and invention candidate.** An exact answer below a proven or derived
+- **Integrity alarm and improvement candidate.** An exact answer below a proven or derived
   bound (Proven, Derived) stops the Run with an integrity error, because then the checker
   or the reference is wrong; the generation is not committed. An exact answer below a best
-  known count (BestKnown: 7 CNOT for Fredkin, 4 CNOT for CCiX) is an invention candidate;
+  known count (BestKnown: 7 CNOT for Fredkin, 4 CNOT for CCiX) is an improvement candidate;
   `rediscovery.json` records the cheapest one per target, with
   `literature_checked = false`. We call it new only after a human has checked the
   literature (Q38).
@@ -221,7 +221,7 @@ answer of the seed Cascades and of the bred ones (`best_seed`, `best_bred`: T, C
 gates, depth, T-depth), whether each reached the reference (`reached_by_seed`,
 `reached_by_bred`), the earliest generation of a bred Cascade that solved the target
 (`first_generation`), the text of the cheapest exact bred answer (`circuit`; it implements
-the disguised task, not the target in its plain form), and the cheapest invention
+the disguised task, not the target in its plain form), and the cheapest improvement
 candidate if there is one (`below_best_known`, `candidate`). Below follow |L| (`library`),
 |R_seed| (`reached_by_seeds`), |R_bred \ R_seed| (`reached_by_bred_only`), the share D
 (`share`), the gate 3 · |R_seed| ≤ |L| (`calibrated`) and `passes` (calibrated and
@@ -335,7 +335,7 @@ stop check reads `--generations`.
 | R | 102 | 1/9 | 2/9 | 2/9 | 2/9 | 2/9 | 153 624 | 12.6 s |
 
 - **Calibration.** In every Run the seed Cascades solve exactly SWAP and CS; the gate
-  holds. Every Run passes `--verify`; none reports an integrity alarm or an invention
+  holds. Every Run passes `--verify`; none reports an integrity alarm or an improvement
   candidate.
 - **First solutions.** In these Runs every first solution came by generation 90, none in
   generations 91 to 200. No Run solved CH or Fredkin.
@@ -382,7 +382,7 @@ pass times are in brackets.
   left out of every figure. R-310 and R-402 were not run.
 - **Calibration.** In all 61 complete Runs the seed Cascades solve exactly SWAP and CS, the
   gate holds, and the Run ended with all generations done. None reported an integrity
-  alarm or an invention candidate, and none solved CH or Fredkin.
+  alarm or an improvement candidate, and none solved CH or Fredkin.
 - **Late passes.** By generation 200, arm A passed on 6 of the 20 seeds 101 to 110 and 201
   to 210; by generation 1000, in 9 of the 11 Runs that went that far. Passes still came in
   generation 810 in arm A (seed 309) and in generation 720 in arm R (seed 401). So the
@@ -464,7 +464,7 @@ prompts and Traits that unlock exact, reference-cost syntheses for most library 
 seed Cascades miss, in more than half of all seeds within 1000 generations. Darwin Gödel
 selection gets there sooner than a uniform choice of parents with the same number of
 children: among untied pairs, arm A passes first more often than arm R. Both are claims
-about the breeder as a positive control, not about real models, and not about inventions.
+about the breeder as a positive control, not about real models, and not about new circuits.
 
 **Stop.** The rule stopped after pair 27, by the second of its three stop rules: the
 primary claim was proven, and E2 had crossed a threshold. After pair 26, E2 stood at
@@ -570,8 +570,8 @@ holds:
 - **Calls to the first hit** (descriptive). We take `calls_used` of the generation in which
   a target first fell. Table 6 gives the median, `counted.json` the value per Run and
   target.
-- **Call cap and inventions** (descriptive). No Run ended at the call cap, and no Run found
-  an invention candidate.
+- **Call cap and improvement candidates** (descriptive). No Run ended at the call cap, and no Run found
+  an improvement candidate.
 - **Best single-Cascade coverage** (descriptive). The member of the archive with the most
   solved search tasks solves 12 to 27 of the 33 in arm A (median 27), 9 to 27 in arm R
   (median 12). The best member by fitness solves 9 to 27 in arm A (median 27), 3 to 27 in
@@ -741,8 +741,8 @@ at more computing time.
   differ.
 - **No Mutator.** The pilot Runs and the counted Runs have no LLM rounds (`llm_every` 0).
   What Claude changes as the Mutator on circuits we have not measured.
-- **Inventions.** No pilot Run and no counted Run found an invention candidate. A candidate
-  is no invention until a human has checked the literature. Since `--verify` refuses a
+- **Improvement candidates.** No pilot Run and no counted Run found an improvement
+  candidate. A candidate is not new until a human has checked the literature. Since `--verify` refuses a
   changed `rediscovery.json`, `literature_checked` stays `false` in the Run; the result of
   such a check belongs in a report.
 

@@ -14,7 +14,7 @@
 //!
 //! The breeder works on any task family (`Domain`, step 1); the grid puzzles of Stage 2c
 //! are the default. Every committed generation ends with a `state` event that holds the
-//! universe observables (`observe.rs`).
+//! generation observables (`observe.rs`).
 //!
 //! In a Run with Souls (step 2, `.scratch/seele-und-kappa/spec.md`), Souletics gives every
 //! newborn Worker its birth Soul and Coupling strength from the Workers it was built from.
@@ -76,7 +76,7 @@ use crate::cascade::mind::{
     choose, error, goal_cycle, goal_index, named, prediction, step,
 };
 use crate::cascade::observe::{
-    ImaginationCounts, LexiconState, MindInput, ObserveInput, SoulInput, UniverseState, observe,
+    ImaginationCounts, LexiconState, MindInput, ObserveInput, SoulInput, GenerationState, observe,
     strength_counts,
 };
 use crate::cascade::puzzle::{Grid, Puzzle, SELF_CHECK_TEXT, Verdict, parse_verdict};
@@ -1352,8 +1352,8 @@ pub enum Event {
         saving: i64,
         generation: usize,
     },
-    /// The universe observables of a committed generation: the last event of its step.
-    State(UniverseState),
+    /// The generation observables of a committed generation: the last event of its step.
+    State(GenerationState),
 }
 
 /// A member's standing, for reports.
@@ -6151,7 +6151,7 @@ mod tests {
         }
 
         // Every generation logs its state, with quality rates; finalists carry theirs.
-        let states: Vec<&UniverseState> = events
+        let states: Vec<&GenerationState> = events
             .iter()
             .filter_map(|e| match e {
                 Event::State(s) => Some(s),
@@ -10373,7 +10373,7 @@ mod tests {
     }
 
     /// The state lines among `events`, in order.
-    fn state_lines(events: &[Event]) -> Vec<UniverseState> {
+    fn state_lines(events: &[Event]) -> Vec<GenerationState> {
         events
             .iter()
             .filter_map(|e| match e {

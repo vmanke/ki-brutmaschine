@@ -68,6 +68,12 @@ _Avoid_: padding (alone), board
 The score of an ARC grid task: the share of held-out pairs whose whole output grid the CNN gets right. Cell accuracy, the share of right cells inside the grids, is only descriptive, since the copy of the input already gets many cells right.
 _Avoid_: accuracy (alone)
 
+### Chemical reaction networks (researched, not built)
+
+**Chemical reaction network**:
+A set of species and reactions with rate constants whose concentrations, integrated over time, compute a function; abbreviated CRN. The research in `.scratch/chemische-netze/` weighs it as a later Model kind beside MLP and CNN. Nothing is built.
+_Avoid_: chemical network, chemisches Netz (alone; both leave open what the network is made of), chemical brain
+
 ### How Learners are made
 
 **Proposer**:
@@ -161,7 +167,7 @@ One model call configured as data: a model tag from the allow-list, a system pro
 _Avoid_: agent, sub-AI, bot
 
 **Trait**:
-An inheritable setting that shapes how a Worker thinks, not what it thinks: thinking budget, temperature, answer length, self-check. Hard ceilings on Traits are code, not genes. The Soul and the Coupling strength are stored with the Traits, but they pass to children by Souletics, not as genes; the Mutator never sees them.
+An inheritable setting that shapes how a Worker thinks, not what it thinks: thinking budget, temperature, answer length, self-check. Hard ceilings on Traits are code, not genes. The Phase state and the Coupling strength are stored with the Traits, but they pass to children by Phase inheritance, not as genes; the Mutator never sees them.
 _Avoid_: hyperparameter (alone), gene (for prompts)
 
 **Stage**:
@@ -246,7 +252,7 @@ _Avoid_: step, round, function call
 The Trait `tool_calls`: the most Tool turns one answer of a Worker may take, from 0 to a ceiling of 3 in code. A Run may set a lower ceiling. At 0 the Worker has no tool.
 _Avoid_: tool limit (alone), quota
 
-### Universes and invention (step 1)
+### Circuit synthesis (step 1)
 
 **Domain**:
 A kind of task Cascades are bred on, seen from the evaluator side: it makes the panels, renders and reads prompts, grades answers and says which of two answers is better. It never sees a Cascade. Grid puzzles and circuits are Domains; a Run names its Domain with `--domain`.
@@ -256,9 +262,9 @@ _Avoid_: task family (that means Learner tasks; doc comments in `src/cascade/` s
 The breeder side of a Domain: the seed Cascades, the phrase pool of the section operators, the Mutator's brief and the admission rule every new Cascade must pass.
 _Avoid_: genome (that is one Cascade), library
 
-**Universe state**:
-The per-generation record of a Run's six observables (performance, diversity, lineage, honesty, judging, cost), logged as one `state` event after every committed generation; a Run with Souls logs a seventh group, `soul`. It is computed from committed state only, so a resumed Run writes the same records as a straight one.
-_Avoid_: metrics, stats, telemetry
+**Generation state**:
+The per-generation record of a Run's six observables (performance, diversity, lineage, honesty, judging, cost), logged as one `state` event after every committed generation; a Run with Phase states logs a seventh group, `soul`. It is computed from committed state only, so a resumed Run writes the same records as a straight one. Code name `GenerationState`.
+_Avoid_: universe state (former name; a Run is no universe), metrics, stats, telemetry
 
 **Target**:
 A unitary that a circuit must implement exactly, given by its action on every basis state and built from its definition, never from a circuit. Only Targets with a verified Reference enter a panel.
@@ -280,9 +286,9 @@ _Avoid_: fidelity test, tolerance
 The stop raised when an exact answer goes below a Proven or Derived Reference: then the checker or the Reference is wrong, and the generation is not committed.
 _Avoid_: discovery
 
-**Invention candidate**:
-An exact answer below a BestKnown Reference. `rediscovery.json` records the cheapest one per Target, with `literature_checked = false`; any others are in the logged answers. It is called new only after a human has checked the literature (Q38).
-_Avoid_: invention, discovery, record
+**Improvement candidate**:
+An exact answer below a BestKnown Reference. `rediscovery.json` records the cheapest one per Target, with `literature_checked = false`; any others are in the logged answers. It is called new only after a human has checked the literature (Q38). Data files keep the key `invention_candidates`.
+_Avoid_: invention candidate (former name), invention, discovery, record
 
 **Designer**:
 The simulated model that writes circuits in circuit Runs, under the tags sim:small and sim:large. It is a positive control: the method families a system prompt names switch its synthesis on, and its thinking budget bounds its search.
@@ -297,49 +303,51 @@ The first generation in which a Run's bred Cascades have solved more than half o
 _Avoid_: T alone (T also counts T gates), success generation, hitting time
 
 **Arm**:
-One configuration of a paired experiment, run on the same seeds as the others: arm A uses Darwin Gödel selection, arm R uniform parent choice. In step 2, arm S has the Soul, arm V the same Soul with the real Readout (German Vorzeichen), and arm K the Soul with the Coupling strength fixed at 0; the pilot adds arm E (equal Family strengths) and arm N (no Soul).
+One configuration of a paired experiment, run on the same seeds as the others: arm A uses Darwin Gödel selection, arm R uniform parent choice. In step 2, arm S has the Phase state, arm V the same Phase state with the real Readout (German Vorzeichen), and arm K the Phase state with the Coupling strength fixed at 0; the pilot adds arm E (equal Family strengths) and arm N (no Phase state).
 _Avoid_: condition, group
 
-### Soul and Character (step 2)
+### Phase state and Interference level (step 2)
 
-**Soul**:
-A Worker's hidden, inherited phases, one per hypothesis family, code name `phase_state`. The phases are its identity; their strengths are not part of the Soul but are the Family strengths of the Task. It is never seen directly, only through the Character it produces. A Worker has three: its birth Soul, part of its genome, the only one it passes on; its imprinted Soul, fixed at birth by Upbringing; and its current Soul, which starts as the imprinted Soul and which Observations change during the Run.
-_Avoid_: spirit, psyche, mind
+These terms replace Soul, Souletics, Character and Upbringing. The code, its data keys and the frozen records (pre-registrations, ADRs, `.scratch/`) still use the old names; each entry gives the old name.
 
-**Soul population**:
-All Souls of a universe. Every child brings its own unit of Soul and nobody gives any up; since the archive keeps every member, the Soul population only grows.
-_Avoid_: soul pool, total soul
+**Phase state**:
+A Worker's hidden, inherited phases, one per hypothesis family, code names `soul` and `phase_state`. German texts call it Phasenlage. The phases are its identity; their strengths are not part of the Phase state but are the Family strengths of the Task. It is never seen directly, only through the Interference level it produces. A Worker has three: its birth Phase state, part of its genome, the only one it passes on; its imprinted Phase state, fixed at birth by Parent transfer; and its current Phase state, which starts as the imprinted Phase state and which Observations change during the Run.
+_Avoid_: Soul, Seele (former names), spirit, psyche, mind
+
+**Phase-state population**:
+All Phase states of a Run. Every child brings its own Phase state and nobody gives any up; since the archive keeps every member, the Phase-state population only grows.
+_Avoid_: Soul population (former name), soul pool, total soul
 
 **Family strength**:
-How well a hypothesis family fits a Task, as the Domain states it; the same for every Worker on that Task. It weights the Soul's phases when the Character is computed.
+How well a hypothesis family fits a Task, as the Domain states it; the same for every Worker on that Task. It weights the Phase state's phases when the Interference level is computed.
 _Avoid_: prior, weight (alone)
 
-**Character**:
-The visible pattern a Worker's Soul produces: for each Task, the squared magnitude of the sum of the Soul's phases, each weighted by its Family strength. It is recomputed from the Soul each time and never inherited; when an Observation changes the Soul, the Character changes with it. The logs use the normalised Character: the Character divided by the sum of the squared Family strengths, whose mean is 1 on every Task over Souls with independent, uniformly distributed phases; shared ancestry, Imprinting and Observations can move it away from 1.
-_Avoid_: personality, temperament, profile
+**Interference level**:
+The visible number a Worker's Phase state produces: for each Task, the squared magnitude of the sum of the Phase state's phases, each weighted by its Family strength. It is recomputed from the Phase state each time and never inherited; when an Observation changes the Phase state, the Interference level changes with it. The logs use the normalised Interference level: the Interference level divided by the sum of the squared Family strengths, whose mean is 1 on every Task over Phase states with independent, uniformly distributed phases; shared ancestry, imprinting and Observations can move it away from 1. German texts call it Interferenzpegel.
+_Avoid_: Character, Charakter (former names), personality, temperament, profile
 
 **Array pattern**:
 The joint pattern of a Stage: for each answer, the squared magnitude of the sum of its Workers' contributions. Observations steer it by shifting phases.
 _Avoid_: stage character, collective judgment, vox populi
 
 **Observation**:
-A Worker judging answers of others, in the vote of its own Stage or as a peer judge. It changes the Souls of both sides, as strongly as the observer's Coupling strength says.
+A Worker judging answers of others, in the vote of its own Stage or as a peer judge. It changes the Phase states of both sides, as strongly as the observer's Coupling strength says.
 _Avoid_: measurement (alone), look
 
 **Coupling strength**:
 The inherited number κ between 0 and 1 with which an observer pulls the phases of the Worker it observes toward its own and is pulled in turn, by half as much. At 1 the observed takes the observer's phases.
 _Avoid_: feeling, measurement strength, gain
 
-**Upbringing**:
-What a child receives from its parents' lives besides genes and Soul. In imprinting, after the child's first answer each of its Workers is shifted toward the current Soul of each parent Worker it came from (one, or two after a crossover, taken in parent order), each time by that parent Worker's Coupling strength, without a model call and without changing the parents. In teaching, a prompt section is written fresh at birth from its parents' best solved examples; it is never inherited as a gene. Lessons written by a language model come in a later step.
-_Avoid_: training, education (alone)
+**Parent transfer**:
+What a child receives from its parents' lives besides genes and Phase state. In imprinting, after the child's first answer each of its Workers is shifted toward the current Phase state of each parent Worker it came from (one, or two after a crossover, taken in parent order), each time by that parent Worker's Coupling strength, without a model call and without changing the parents. In teaching, a prompt section is written fresh at birth from its parents' best solved examples; it is never inherited as a gene. Lessons written by a language model come in a later step. German texts call it Elternübertragung.
+_Avoid_: Upbringing, Erziehung (former names), training, education (alone)
 
-**Souletics**:
-Soul inheritance: a child's Soul is a copy of one parent's Soul from birth, or a mix of both parents' Souls, with small random changes, and now and then an entirely new Soul. The Coupling strength passes the same way, with a small random step, although it is not part of the Soul. It is one of three channels of inheritance besides genes and Upbringing; experience passes only through Upbringing. German reports call it Seeletik.
-_Avoid_: soul genetics
+**Phase inheritance**:
+Inheritance of the Phase state: a child's Phase state is a copy of one parent's Phase state from birth, or a mix of both parents' Phase states, with small random changes, and now and then an entirely new Phase state. The Coupling strength passes the same way, with a small random step, although it is not part of the Phase state. It is one of three channels of inheritance besides genes and Parent transfer; experience passes only through Parent transfer. German texts call it Phasenvererbung.
+_Avoid_: Souletics, Seeletik (former names), soul genetics
 
 **Readout**:
-How a Soul's hidden angles are read: as unit phasors (complex), or as the sign of the nearer of 0 and half a turn (real, the control of arm V). Both readouts read the same angles, and a phasor has length 1 in either, so the Soul carries no strength.
+How a Phase state's hidden angles are read: as unit phasors (complex), or as the sign of the nearer of 0 and half a turn (real, the control of arm V). Both readouts read the same angles, and a phasor has length 1 in either, so the Phase state carries no strength.
 _Avoid_: projection, measurement (that is an Observation)
 
 ### A language of its own (planned screen)

@@ -36,15 +36,15 @@ unverändert. Einzelheiten stehen unten im Abschnitt „Lerner-Modus“.
 Seit Stufe 2c züchtet die Brutmaschine außerdem **Kaskaden** aus Sprachmodell-Workern,
 die einander blind bewerten. Schritt 1 öffnet diese Zucht für eine zweite Aufgabenart:
 Quantenschaltungen, deren Richtigkeit ein exakter Simulator prüft.
-Beides beschreiben die Abschnitte „Kaskaden-Zucht (Stufe 2c)“ und „Universen, die
-erfinden (Schritt 1)“.
+Beides beschreiben die Abschnitte „Kaskaden-Zucht (Stufe 2c)“ und
+„Schaltungssynthese (Schritt 1)“.
 
-**Schritt 2** gibt jedem Worker eine verborgene, vererbte **Seele (Phasenzustand)**, die sich
-nur in seinem Charakter zeigt. Ein Urteil wird zur Beobachtung: Es rückt die Seelen beider
+**Schritt 2** gibt jedem Worker eine verborgene, vererbte **Phasenlage**, die sich
+nur in seinem Interferenzpegel zeigt. Ein Urteil wird zur Beobachtung: Es rückt die Phasenlagen beider
 Seiten aufeinander zu, so stark, wie die **Kopplungsstärke des Beobachters** κ es sagt. Das ist
-gebaut und in der Voreinstellung aus (siehe „Seele und Kopplungsstärke (Schritt 2)“). Sein Pilot
+gebaut und in der Voreinstellung aus (siehe „Phasenlage und Kopplungsstärke (Schritt 2)“). Sein Pilot
 fand keine Wirkung auf die Bestehenszeit, deshalb entfällt der gezählte Vergleich. Danach
-wurden zwei Seelen-Modelle vorgetestet, die früher wirken; keines erreichte ein Go.
+wurden zwei Phasenmodelle vorgetestet, die früher wirken; keines erreichte ein Go.
 
 Einen bebilderten Überblick gibt der [Atlas](docs/atlas/index.html), eine Seite auf
 Deutsch und Englisch mit Diagrammen, einem Speckle-Simulator und dem Ergebnis von Schritt 1.
@@ -75,37 +75,37 @@ Stand: 2026-11-02.
   `brut arc-grid`
   ([ADR 0010](docs/adr/0010-arc-grid-tasks-train-a-fresh-cnn-per-training-task-and-score-whole-grids.md));
   siehe „ARC-Raster als Aufgaben“.
-- **Entwurf von Schritt 2 (PR #28 und #29).** Er beschreibt Seele und Kopplungsstärke κ
+- **Entwurf von Schritt 2 (PR #28 und #29).** Er beschreibt Phasenlage und Kopplungsstärke κ
   ([Spezifikation](.scratch/seele-und-kappa/spec.md)). PR #28 war der erste Entwurf, PR #29
   ist die Endfassung. Die Fragen Q67 bis Q74 wurden am 2026-10-31 mit der jeweils
   empfohlenen Antwort entschieden: Q67 a, Q68 a, Q69 a, Q70 a, Q71 a, Q72 a, Q73 a und d,
   Q74 a ([Fragen](.scratch/seele-und-kappa/owner-questions.md)). Die Eigentümerin bzw. der
   Eigentümer kann jede dieser Entscheidungen aufheben.
-- **Schritt 2: die Seele (Tickets 01 bis 09 und 12).** Seelen und Familienstärken, der
-  Charakter, die komplexe Abstimmung der Stufe, Beobachtungen und die Kopplungsstärke κ, die
-  Seeletik, die Erziehung, die Seele in den simulierten Modellen, die Gruppe `soul` der
-  `state`-Zeile, `brut-breed --soul s|v|k` und die Auswertung des Charakters
+- **Schritt 2: die Phasenlage (Tickets 01 bis 09 und 12).** Phasenlagen und Familienstärken, der
+  Interferenzpegel, die komplexe Abstimmung der Stufe, Beobachtungen und die Kopplungsstärke κ, die
+  Phasenvererbung, die Elternübertragung, die Phasenlage in den simulierten Modellen, die Gruppe `soul` der
+  `state`-Zeile, `brut-breed --soul s|v|k` und die Auswertung des Interferenzpegels
   ([ADR 0009](docs/adr/0009-workers-carry-an-inherited-soul-whose-votes-interfere.md),
-  [docs/SCHRITT2_SEELE.md](docs/SCHRITT2_SEELE.md)); siehe „Seele und Kopplungsstärke
+  [docs/SCHRITT2_SEELE.md](docs/SCHRITT2_SEELE.md)); siehe „Phasenlage und Kopplungsstärke
   (Schritt 2)“. Ohne `--soul` schreibt jeder Lauf dieselben Bytes wie zuvor.
 - **Schritt 2, Pilot (Ticket 11, PR #50).** 60 Läufe auf den Pilot-Seeds 901 bis 912. Die
-  Seele ändert Ergebnisse selten und meist erst nach der Bestehenszeit: S gegen V 4:4 bei 4
+  Phasenlage ändert Ergebnisse selten und meist erst nach der Bestehenszeit: S gegen V 4:4 bei 4
   Gleichständen, S gegen K 3:3 bei 6 ([Bericht](docs/pilot-step2/README.md), Englisch). Der
   gezählte Vergleich entfällt deshalb (Tickets 10 und 13).
 - **Begriffe von Schritt 2 (PR #49).** Die neuen Begriffe von Schritt 2 stehen in `CONTEXT.md`.
-- **Suche nach einem Seelen-Modell (PR #51 bis #54).** Der Entwurf nennt Kandidaten, die früh
+- **Suche nach einem Phasenmodell (PR #51 bis #54).** Der Entwurf nennt Kandidaten, die früh
   wirken ([Spezifikation](.scratch/seelen-modell/spec.md), Englisch). Auf Gittern wirkt die
-  Seele von Schritt 2 früh und oft, ihr Einfluss auf den Endpunkt ist aber nah am Münzwurf:
+  Phasenlage von Schritt 2 früh und oft, ihr Einfluss auf den Endpunkt ist aber nah am Münzwurf:
   S gegen N 21 zu 18, S gegen V 20 zu 18, S gegen K 18 zu 20
   ([Ergebnis](.scratch/seelen-modell/grid-screen.md), Englisch, PR #53). Die zwei offenen
   Vergleiche, S gegen N und S gegen V, hat die Eigentümerin bzw. der Eigentümer am 2026-11-11
   geschlossen, sodass kein gezähltes Experiment auf Gittern folgt. Bei Arm W gewichtet
-  die Geburtsseele die Abschnitts-Operatoren; er ist gebaut und in der Voreinstellung aus
+  die Geburtsphasenlage die Abschnitts-Operatoren; er ist gebaut und in der Voreinstellung aus
   ([ADR 0011](docs/adr/0011-with-variation-on-the-birth-soul-weights-the-section-operators.md),
   am 2026-11-20 verworfen). Sein Vortest endete mit Stopp: Die vererbten Vorlieben wandten sich nicht Linear, Phase und
   Hadamard zu ([Ergebnis](.scratch/seelen-modell/screen-w.md), Englisch, PR #52). Eine feste,
   von Hand gesetzte Vorliebe (Arm WF) schützte diese Familien; sie wird nur beschrieben. Eine
-  Forschungsnotiz sammelt Belege für ein chemisches QNN-Resnet als Seele
+  Forschungsnotiz sammelt Belege für ein chemisches QNN-Resnet als Phasenlage
   ([Notiz](.scratch/seelen-modell/research-qnn-resnet.md), PR #54).
 - **Echte Sprachmodelle (PR #33).** Das eigene Paket `backend-ollama` mit dem Programm
   `brut-breed-ollama`, siehe „Echte Modelle über Ollama“. Die ersten drei Läufe auf der H200
@@ -116,7 +116,7 @@ Stand: 2026-11-02.
 
 **Im Bau**
 
-- **Ein Seelen-Modell, das wirkt.** Die Suche nach einem Seelen-Modell, das Ergebnisse früh und
+- **Ein Phasenmodell, das wirkt.** Die Suche nach einem Phasenmodell, das Ergebnisse früh und
   oft ändert, sodass seine Wirkung messbar wird. Zwei Kandidaten erreichten kein Go (siehe
   oben). Ob und mit welchem Kandidaten die Suche weitergeht, entscheidet die Eigentümerin bzw.
   der Eigentümer.
@@ -129,8 +129,10 @@ Stand: 2026-11-02.
   Worker in einer Kaskade. F2: ein Sprachmodell als Architekt, der Baupläne für CNNs
   vorschlägt. F3: ein CNN als Werkzeug, welches das Sprachmodell aufruft, mit höchstens 3
   Aufrufen je Antwort.
-- **Chemische Netze (Recherche fertig, PR #37).** Chemische Reaktionsnetze als verallgemeinerte
-  neuronale Netze, eine spätere Modellart. Die Notiz mit 74 Quellen und vier Tickets für
+- **Chemische Reaktionsnetzwerke (Recherche fertig, PR #37).** Chemische Reaktionsnetzwerke
+  (CRN) als spätere Modellart: Mit rationalen Gewichten berechnen ratenunabhängige CRN und
+  ReLU-Netze dieselben Funktionen, CRN mit Massenwirkungskinetik mehr (Forschungsnotiz,
+  Abschnitt 2). Die Notiz mit 74 Quellen und vier Tickets für
   erste Prototypen liegen in [.scratch/chemische-netze/](.scratch/chemische-netze/map.md).
 
 **Geparkt**
@@ -1068,7 +1070,7 @@ hart (Kill, Absturz), zählt das Fortsetzen diese Rücklage als verbraucht, soda
 [docs/STUFE2C_KASKADEN_ZUCHT.md](docs/STUFE2C_KASKADEN_ZUCHT.md), Abschnitt 5.
 
 Seit Schritt 1 schreibt jeder Lauf nach jeder festgeschriebenen Generation eine
-`state`-Zeile ins Protokoll. Sie enthält sechs Kennzahlen des „Universums“: Leistung,
+`state`-Zeile ins Protokoll. Sie enthält sechs Kennzahlen der Generation: Leistung,
 Vielfalt (mit der Shannon-Entropie der Bausteine), Abstammung, Ehrlichkeit, Richter und
 Kosten. Die Zeile hängt nur vom festgeschriebenen Zustand ab. Darum ist sie nach Not-Aus
 und Fortsetzen dieselbe wie bei einem durchgehenden Lauf. Die Laufzeit je Generation
@@ -1146,7 +1148,7 @@ Exit-Code 2 heißt falsche Bedienung, auch bei einem unfertigen Lauf.
   `--allow-degraded-run` rechnet trotzdem, und Plan und Ergebnis nennen das in
   `run_failed_calls` und `predates_seed_fix`.
 
-## Universen, die erfinden (Schritt 1)
+## Schaltungssynthese (Schritt 1)
 
 Stand: gebaut; das gezählte Experiment ist gelaufen. Die sechs Entscheidungen unten wurden
 am 2026-10-30 freigegeben, Entscheidung 5 zuerst mit der Schwelle 20 und höchstens 60
@@ -1165,15 +1167,16 @@ vorab festgelegt. Spezifikation:
 [.scratch/universum-erfinden/spec.md](.scratch/universum-erfinden/spec.md), mit den
 Tickets in `.scratch/universum-erfinden/issues/`. Schritt 1 umfasst die Tickets 01 bis 03.
 
-Die Zucht soll vor allem **erfinden**: Artefakte, die ein exakter Prüfer als richtig
-bestätigt, die eine vorab festgelegte Referenz übertreffen und die neu sind. Das erste
+Langfristig soll die Zucht Schaltungen finden, die ein exakter Prüfer als richtig
+bestätigt, die eine vorab festgelegte Referenz übertreffen und die eine Literaturprüfung
+als neu ausweist. Das erste
 Feld sind Quantenschaltungen aus den Gattern H, S, S†, T, T†, X, Z und CNOT. Schritt 1
 misst zunächst als Positivkontrolle, ob die Zucht die bekannten besten T- und
 CNOT-Zahlen wiederentdeckt, die ihre Startprogramme verfehlen.
 
 Gebaut sind:
 
-- **Universums-Kennzahlen** (Ticket 01): die `state`-Zeile je Generation, siehe oben.
+- **Generationskennzahlen** (Ticket 01): die `state`-Zeile je Generation, siehe oben.
 - **Eine Zucht für jede Aufgabenart:** Die Bewerterseite einer Aufgabenart (`Domain`)
   sieht nie eine Kaskade; die Züchterseite (`GenePool`) liefert Startprogramme,
   Satzbausteine, den Auftrag an den Mutator und eine Aufnahmeregel. Gitter-Rätsel und
@@ -1194,7 +1197,7 @@ Gebaut sind:
   - Bewertet wird zuerst die Richtigkeit, dann die T-Anzahl, dann die CNOT-Anzahl.
   - Eine exakte Antwort unter einer bewiesenen oder abgeleiteten Schranke stoppt den Lauf
     als Integritätsalarm.
-  - Eine exakte Antwort unter einem besten bekannten Wert wird als Erfindungskandidat
+  - Eine exakte Antwort unter einem besten bekannten Wert wird als Verbesserungskandidat
     festgehalten, mit `literature_checked = false`, bis ein Mensch die Literatur geprüft
     hat.
 - **Positivkontrolle** (`src/cascade/designer.rs`, `src/cascade/circuit_genes.rs`): ein
@@ -1238,7 +1241,7 @@ Fassung:
    11/1024 = 0.0107 lag; die sequenzielle Regel ersetzt sie.
 6. Die Panels haben 33 Such- und 22 Auswahl-Aufgaben.
 
-## Seele und Kopplungsstärke (Schritt 2)
+## Phasenlage und Kopplungsstärke (Schritt 2)
 
 Stand: gebaut und in der Voreinstellung aus; sein Pilot fand keine Wirkung, deshalb entfällt der
 gezählte Vergleich (PR #50). Beschrieben in
@@ -1248,23 +1251,23 @@ Spezifikation: [.scratch/seele-und-kappa/spec.md](.scratch/seele-und-kappa/spec.
 Tickets in `.scratch/seele-und-kappa/issues/`; die Entscheidungen sind Q42 bis Q46 und Q51 bis
 Q74 von `.scratch/universum-erfinden/spec.md`.
 
-Jeder Worker trägt eine Seele (Phasenzustand): je Hypothesenfamilie der Domäne eine ganzzahlige
+Jeder Worker trägt eine Phasenlage: je Hypothesenfamilie der Domäne eine ganzzahlige
 Phase, vererbt und keinem Modell gezeigt. Jede Aufgabe gibt jeder Familie eine Familienstärke
 (Schaltungen: die Familien der Wege, die Schritt 1 festhielt; Gitter: die Familien der
-verborgenen Regel). Die Seele zeigt sich nur in ihrem Charakter, dem Betragsquadrat der Summe
+verborgenen Regel). Die Phasenlage zeigt sich nur in ihrem Interferenzpegel, dem Betragsquadrat der Summe
 ihrer Zeiger, gewichtet mit diesen Stärken. In der Abstimmung einer Stufe addieren sich die
 Zeiger der Urteilenden, und das Betragsquadrat entscheidet; die Gruppencharakteristik der Stufe
 ist das Muster über die Antworten. Bei Gleichstand zählt die Zahl der Urteile, dann die
 Reihenfolge. Jedes Urteil mit Antwort ist eine Beobachtung: Der Beobachtete rückt um κ mal den
 Phasenabstand auf den Beobachter zu, der Beobachter um die Hälfte davon zurück. Kinder erben
-Geburtsseele und κ durch die Seeletik (Kopie, Mischung, ein kleiner Zufallsschritt, ab und zu
-eine neue Seele), und nach ihrer ersten Aufgabe prägen die Eltern sie (Erziehung). Die
+Geburtsphasenlage und κ durch die Phasenvererbung (Kopie, Mischung, ein kleiner Zufallsschritt, ab und zu
+eine neue Phasenlage), und nach ihrer ersten Aufgabe prägen die Eltern sie (Elternübertragung). Die
 simulierten Modelle lesen die Phasen nur dort, wo sie sonst die erste von gleich guten Antworten
 nähmen oder eine Münze würfen; Kosten, Noten und die Kalibrierung von Schritt 1 bleiben.
 
-`--soul s|v|k` setzt einen der drei Arme des Vergleichs im Pilot: S, die Seele; V, dieselbe
-Seele nur als Vorzeichen gelesen, die reellwertige Kontrolle; K, die Seele mit κ fest bei 0.
-Ohne `--soul` hat ein Lauf keine Seele und schreibt dieselben Bytes wie vor Schritt 2. Ein
+`--soul s|v|k` setzt einen der drei Arme des Vergleichs im Pilot: S, die Phasenlage; V, dieselbe
+Phasenlage nur als Vorzeichen gelesen, die reellwertige Kontrolle; K, die Phasenlage mit κ fest bei 0.
+Ohne `--soul` hat ein Lauf keine Phasenlage und schreibt dieselben Bytes wie vor Schritt 2. Ein
 nachrechenbarer Lauf auf dem Pilot-Seed 901:
 
 ```sh
@@ -1273,7 +1276,7 @@ cargo build --release
   --children 8 --generations 60 --seed 901 --max-calls 200000 --soul s
 ./target/release/brut-breed --out runs/s901-S --verify
 
-# Den Charakter jedes Workers aus dem Protokoll nachrechnen
+# Den Interferenzpegel jedes Workers aus dem Protokoll nachrechnen
 cargo run --release --example soul_character -- runs/s901-S
 ```
 
@@ -1290,8 +1293,8 @@ brut-breed: 2046 events, hash chain intact, head e38339538f19d85fccd1d1a7a1c3a04
 ```
 
 Die Zahlen der Voreinstellungen (κ der Startprogramme 0.2, sein Schritt 0.02, ein Phasenschritt
-von 512 Einheiten, θ = 1) sind die Platzhalter, die der Pilot beibehielt. Bei einem fertigen Lauf mit Seelen, auf Schaltungen wie auf Gittern, bindet
-`--verify` zudem die Seelen-Datensätze und die aktuellen Seelen jedes Mitglieds an das
+von 512 Einheiten, θ = 1) sind die Platzhalter, die der Pilot beibehielt. Bei einem fertigen Lauf mit Phasenlagen, auf Schaltungen wie auf Gittern, bindet
+`--verify` zudem die Phasenlagen-Datensätze und die aktuellen Phasenlagen jedes Mitglieds an das
 Protokoll. Feinere Einstellungen kommen als Objekt `soul` über `--config`; `--soul` daneben ist
 ein Bedienfehler, und ein Fortsetzen lehnt `--soul` ab. Die Pilot-Seeds 901 bis 923 zählen nie.
 
@@ -1336,8 +1339,8 @@ Bausteine der Kaskaden-Zucht (Stufe 2c, Schritt 1 und Schritt 2):
 | Kaskaden und Varianten | Genom und Grenzen, Mutation und Kreuzung, Aufträge an den Mutator | `src/cascade/genome.rs`, `src/cascade/variation.rs` |
 | Gitter-Rätsel | Rätselgenerator, Prompt-Protokoll, simuliertes Modell | `src/cascade/puzzle.rs`, `src/cascade/sim.rs` |
 | Naht | Aufgabenart (`Domain`) und Gene (`GenePool`) | `src/cascade/domain.rs` |
-| Kennzahlen | die `state`-Zeile je Generation, in Läufen mit Seelen mit der Gruppe `soul` | `src/cascade/observe.rs` |
-| Seele | Seele, Charakter, komplexe Abstimmung, Beobachtungen, Seeletik; Erziehung | `src/cascade/soul.rs`, `src/cascade/upbringing.rs` |
+| Kennzahlen | die `state`-Zeile je Generation, in Läufen mit Phasenlagen mit der Gruppe `soul` | `src/cascade/observe.rs` |
+| Phasenlage | Phasenlage, Interferenzpegel, komplexe Abstimmung, Beobachtungen, Phasenvererbung; Elternübertragung | `src/cascade/soul.rs`, `src/cascade/upbringing.rs` |
 | Qubits | exakter Simulator, Textprotokoll für Schaltungen | `src/cascade/qubit.rs`, `src/cascade/circuit_text.rs` |
 | Schaltungen | Zielbibliothek, Aufgaben, Bewertung, Wiederentdeckung | `src/cascade/circuit.rs` |
 | Positivkontrolle | simulierter Entwerfer, Startprogramme, Satzbausteine | `src/cascade/designer.rs`, `src/cascade/circuit_genes.rs` |
@@ -1437,9 +1440,9 @@ Mehr dazu, und welche Lücken es gibt, steht in
   Generation 1000 besteht; wie hoch die Erfolgsquote ist, schätzt es nicht, und über echte
   Sprachmodelle sagt es nichts. Was das Experiment und der Pilot zeigen und was nicht,
   steht in [docs/SCHRITT1_SCHALTUNGEN.md](docs/SCHRITT1_SCHALTUNGEN.md), Abschnitt 8.
-- Schritt 2: Seele, Charakter und Kopplungsstärke sind Begriffe eines Modells, keine Physik,
-  und sagen nichts über Seelen in der Natur. Der Vergleich ist noch nicht gelaufen. Mit dem
-  simulierten Entwerfer wirkt die Seele vor allem über Abstimmung, Beobachtung und Erziehung;
+- Schritt 2: Phasenlage, Interferenzpegel und Kopplungsstärke sind Begriffe eines Modells des
+  Züchters und behaupten nichts über physikalische oder lebende Systeme. Der Vergleich ist noch nicht gelaufen. Mit dem
+  simulierten Entwerfer wirkt die Phasenlage vor allem über Abstimmung, Beobachtung und Elternübertragung;
   auf dem Pilot-Seed 901 änderte sie bis Generation 60 kein Ergebnis
   ([docs/SCHRITT2_SEELE.md](docs/SCHRITT2_SEELE.md), Abschnitt 4).
 
@@ -1611,12 +1614,12 @@ Die Tests der Kaskaden-Zucht:
   über Prozesse und bei 1 und 4 Threads, Stopp und Fortsetzen, `--verify` gegen eine
   veränderte `rediscovery.json`, abgelehnte Beförderung), legt die Kalibrierung der
   Positivkontrolle fest und vergleicht den exakten Simulator mit `src/quantum.rs`.
-- `tests/soul.rs` prüft Schritt 2. Ohne Seele ändert sich nichts: die Kennungen der
+- `tests/soul.rs` prüft Schritt 2. Ohne Phasenlage ändert sich nichts: die Kennungen der
   Startprogramme, die Prompts, die Einstellungen und in einem Release-Test
   (`cargo test --release --test soul -- --ignored`) die Prüfsumme des Pilotlaufs von Schritt 1.
   Mit `--soul` rechnet es auf beiden Domänen: die Voreinstellungen, gleiche Dateien über
-  Prozesse und bei 1 und 4 Threads in jedem Arm, `--verify` gegen veränderte Seelen, abgelehnte
-  Beförderung, die Wiederentdeckungs-Zählung und das Beispiel zum Charakter gegen
+  Prozesse und bei 1 und 4 Threads in jedem Arm, `--verify` gegen veränderte Phasenlagen, abgelehnte
+  Beförderung, die Wiederentdeckungs-Zählung und das Beispiel zum Interferenzpegel gegen
   `character()`.
 
 ## Schneller rechnen (freiwillig)

@@ -1552,7 +1552,7 @@ fn promote(out: &Path, cfg: &BreedConfig) -> Result<i32> {
         ));
     }
 
-    // A Soul belongs to its universe (step 2, spec 4.6).
+    // A Soul (Phase state) belongs to its Run (step 2, spec 4.6).
     if cfg.soul.is_some() {
         return Err(BrutError::Invalid(
             "promotion of Cascades with Souls is not part of step 2: a Soul belongs to its Run"
