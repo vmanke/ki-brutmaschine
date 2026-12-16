@@ -303,8 +303,8 @@ _Avoid_: condition, group
 ### Soul and Character (step 2)
 
 **Soul**:
-A Worker's hidden, inherited phases, one per hypothesis family, code name `phase_state`. The phases are its identity; their strengths are not part of the Soul but are the Family strengths of the Task. It is never seen directly, only through the Character it produces. A Worker has three: its birth Soul, part of its genome, the only one it passes on; its imprinted Soul, fixed at birth by Upbringing; and its current Soul, which starts as the imprinted Soul and which Observations change during the Run.
-_Avoid_: spirit, psyche, mind
+A Worker's hidden, inherited phases, one per hypothesis family, code name `phase_state`, together with the Soul interactions that move them. The phases alone are not the whole Soul: what a Worker's phases are at any moment depends on the Workers it was imprinted by, observed and observed by, and on their Coupling strengths. The phases are its identity; their strengths are not part of the Soul but are the Family strengths of the Task. It is never seen directly, only through the Character it produces. A Worker has three: its birth Soul, part of its genome, the only one it passes on; its imprinted Soul, fixed at birth by Imprinting; and its current Soul, which starts as the imprinted Soul and which Observations change during the Run.
+_Avoid_: phase vector (alone; that is the phases without their interactions), spirit, psyche, mind
 
 **Soul population**:
 All Souls of a universe. Every child brings its own unit of Soul and nobody gives any up; since the archive keeps every member, the Soul population only grows.
@@ -315,23 +315,31 @@ How well a hypothesis family fits a Task, as the Domain states it; the same for 
 _Avoid_: prior, weight (alone)
 
 **Character**:
-The visible pattern a Worker's Soul produces: for each Task, the squared magnitude of the sum of the Soul's phases, each weighted by its Family strength. It is recomputed from the Soul each time and never inherited; when an Observation changes the Soul, the Character changes with it. The logs use the normalised Character: the Character divided by the sum of the squared Family strengths, whose mean is 1 on every Task over Souls with independent, uniformly distributed phases; shared ancestry, Imprinting and Observations can move it away from 1.
+The visible pattern a Worker's Soul produces: for each Task, the squared magnitude of the sum of the Soul's phases, each weighted by its Family strength. It is recomputed from the Soul each time and never inherited; when a Soul interaction changes the Soul, the Character changes with it. The logs use the normalised Character: the Character divided by the sum of the squared Family strengths, whose mean is 1 on every Task over Souls with independent, uniformly distributed phases; shared ancestry, Imprinting and Observations can move it away from 1.
 _Avoid_: personality, temperament, profile
 
 **Array pattern**:
 The joint pattern of a Stage: for each answer, the squared magnitude of the sum of its Workers' contributions. Observations steer it by shifting phases.
 _Avoid_: stage character, collective judgment, vox populi
 
+**Soul interaction**:
+A change of one Worker's Soul toward the current Soul of another Worker, as strongly as the other's Coupling strength says. There are two: Observation, in which both sides move, and Imprinting, in which only the child moves. Souletics is none: it copies and mixes birth Souls without a Coupling strength. A Soul interaction never changes a birth Soul or a gene.
+_Avoid_: coupling (alone; that is the Coupling strength), feeling, measurement (alone)
+
 **Observation**:
-A Worker judging answers of others, in the vote of its own Stage or as a peer judge. It changes the Souls of both sides, as strongly as the observer's Coupling strength says.
+A Worker judging answers of others, in the vote of its own Stage or as a peer judge; the Soul interaction during a Run. It changes the current Souls of both sides, as strongly as the observer's Coupling strength says. A judgment without a reply observes nothing, and a Worker never observes itself.
 _Avoid_: measurement (alone), look
 
+**Imprinting**:
+The Soul interaction at birth: after the child's first answer, each of its Workers moves toward the current Soul of each parent Worker it came from (one, or two after a crossover, taken in parent order), each time by that parent Worker's Coupling strength. It is the observed side of an Observation by the parent Worker, without a judgment and without a model call; the parents do not move. Its result is the imprinted Soul.
+_Avoid_: imprint learning, training
+
 **Coupling strength**:
-The inherited number κ between 0 and 1 with which an observer pulls the phases of the Worker it observes toward its own and is pulled in turn, by half as much. At 1 the observed takes the observer's phases.
+The inherited number κ between 0 and 1 with which an observer pulls the phases of the Worker it observes toward its own and is pulled in turn, by half as much; in Imprinting a parent Worker pulls its child the same way and is not pulled. At 1 the observed takes the observer's phases; at 0 nothing moves when that Worker observes or imprints. The κ of the observed Worker plays no part.
 _Avoid_: feeling, measurement strength, gain
 
 **Upbringing**:
-What a child receives from its parents' lives besides genes and Soul. In imprinting, after the child's first answer each of its Workers is shifted toward the current Soul of each parent Worker it came from (one, or two after a crossover, taken in parent order), each time by that parent Worker's Coupling strength, without a model call and without changing the parents. In teaching, a prompt section is written fresh at birth from its parents' best solved examples; it is never inherited as a gene. Lessons written by a language model come in a later step.
+What a child receives from its parents' lives besides genes and birth Soul. In Imprinting, its Workers' Souls move toward the current Souls of the parent Workers they came from. In teaching, a prompt section is written fresh at birth from its parents' best solved examples; it is never inherited as a gene. Lessons written by a language model come in a later step.
 _Avoid_: training, education (alone)
 
 **Souletics**:
