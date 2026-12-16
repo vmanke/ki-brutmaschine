@@ -174,7 +174,7 @@ included: imprinted Phase states, where each Phase state came from, teaching, th
 the tally of votes. The birth Phase states and κ are in the genome and are compared with it. Each
 Worker's current Phase state must equal its last entry in the `souls` events, or its imprinted Phase state when
 no event names it. This now holds for grid Runs with Phase states too; their line ends with "archive
-and Phase states match the log". A Run with Phase states keeps every select-panel answer, so on grids too a
+and Souls match the log". A Run with Phase states keeps every select-panel answer, so on grids too a
 report that the checkpoint cannot recompute, because the checkpoint is unfinished or lacks
 select-panel answers, is an error, as for a circuit Run. Without a report the line says why
 nothing was checked: "archive and Souls not checked: the run is not finished", or, for a
