@@ -572,7 +572,7 @@ pub fn run_study<D: Domain>(
     let mut evaluations = 0usize;
     let mut champion_cycles = 0usize;
     let mut rediscoveries = 0usize;
-    let mut last_state: Option<crate::cascade::observe::UniverseState> = None;
+    let mut last_state: Option<crate::cascade::observe::GenerationState> = None;
 
     let reason = loop {
         let first_new = b.archive().len();

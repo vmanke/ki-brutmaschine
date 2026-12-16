@@ -11,11 +11,11 @@ built: the CNN genome, the families with their base models, the mutations and th
 promotion of winners (see "CNN models in the MLP mode"). Part 3, ARC grids as tasks
 (ticket 06), comes next.
 
-**Step 2** gives every Worker a hidden, inherited **Soul**, which shows itself only in the
-Worker's Character. A judgment becomes an Observation: it pulls the Souls of both sides
+**Step 2** gives every Worker a hidden, inherited **Phase state**, which shows itself only in the
+Worker's Interference level. A judgment becomes an Observation: it pulls the Phase states of both sides
 together, as strongly as the observer's **Coupling strength** κ says. It is built and off by
-default (see "The Soul (step 2)"). Its pilot found no effect on the pass time, so the counted
-comparison is not run. Two Soul models that act earlier were screened next; neither earned a
+default (see "The Phase state (step 2)"). Its pilot found no effect on the pass time, so the counted
+comparison is not run. Two Phase state models that act earlier were screened next; neither earned a
 go.
 
 An illustrated overview is the [Atlas](docs/atlas/index.html), a page in German and English
@@ -63,36 +63,36 @@ Status on 2026-11-02.
   U-Net and a fully convolutional network) and the command `brut arc-grid`
   ([ADR 0010](docs/adr/0010-arc-grid-tasks-train-a-fresh-cnn-per-training-task-and-score-whole-grids.md));
   see "ARC grids as tasks".
-- **Design of step 2 (PR #28 and #29).** It describes the Soul and the Coupling strength κ
+- **Design of step 2 (PR #28 and #29).** It describes the Phase state and the Coupling strength κ
   ([spec](.scratch/seele-und-kappa/spec.md)). PR #28 was the first draft, PR #29 is the
   final version. The questions Q67 to Q74 were decided by their recommended answers on
   2026-10-31: Q67 a, Q68 a, Q69 a, Q70 a, Q71 a, Q72 a, Q73 a and d, Q74 a
   ([questions](.scratch/seele-und-kappa/owner-questions.md), in German). The owner can
   overrule each of these decisions.
-- **Step 2: the Soul (tickets 01 to 09 and 12).** Souls and Family strengths, the Character,
-  the complex Stage vote, Observations and the Coupling strength κ, Souletics, Upbringing, the
-  Soul in the simulated models, the `soul` group of the `state` line, `brut-breed --soul s|v|k`
-  and the Character analysis
+- **Step 2: the Phase state (tickets 01 to 09 and 12).** Phase states and Family strengths, the Interference level,
+  the complex Stage vote, Observations and the Coupling strength κ, Phase inheritance, Parent transfer, the
+  Phase state in the simulated models, the `soul` group of the `state` line, `brut-breed --soul s|v|k`
+  and the Interference level analysis
   ([ADR 0009](docs/adr/0009-workers-carry-an-inherited-soul-whose-votes-interfere.md),
-  [docs/STEP2_SOUL.md](docs/STEP2_SOUL.md)); see "The Soul (step 2)". Without `--soul` every Run
+  [docs/STEP2_SOUL.md](docs/STEP2_SOUL.md)); see "The Phase state (step 2)". Without `--soul` every Run
   writes the same bytes as before.
-- **Step 2, pilot (ticket 11, PR #50).** 60 Runs on the pilot seeds 901 to 912. The Soul
+- **Step 2, pilot (ticket 11, PR #50).** 60 Runs on the pilot seeds 901 to 912. The Phase state
   changes outcomes rarely and mostly after the pass time: S against V 4:4 with 4 ties, S against
   K 3:3 with 6 ties ([report](docs/pilot-step2/README.md)). The counted comparison is therefore
   not run (tickets 10 and 13).
 - **Glossary of step 2 (PR #49).** The new terms of step 2 are in `CONTEXT.md`.
-- **Search for a Soul model (PR #51 to #54).** The design names candidates that act early
-  ([spec](.scratch/seelen-modell/spec.md)). On grids the Soul of step 2 acts early and often,
+- **Search for a Phase state model (PR #51 to #54).** The design names candidates that act early
+  ([spec](.scratch/seelen-modell/spec.md)). On grids the Phase state of step 2 acts early and often,
   but its effect on the endpoint is close to a coin toss: S against N 21 to 18, S against V 20
   to 18, S against K 18 to 20 ([result](.scratch/seelen-modell/grid-screen.md), PR #53). On
   2026-11-11 the owner closed the two open comparisons, S against N and S against V, so no
-  counted experiment on grids follows. In arm W the birth Soul weights the section operators;
+  counted experiment on grids follows. In arm W the birth Phase state weights the section operators;
   it is built and off by default
   ([ADR 0011](docs/adr/0011-with-variation-on-the-birth-soul-weights-the-section-operators.md),
   rejected on 2026-11-20). Its screen ended with stop: the inherited preferences did not turn towards Linear, Phase and
   Hadamard ([result](.scratch/seelen-modell/screen-w.md), PR #52). A fixed, hand-made
   preference (arm WF) protected these families; it is reported for description only. A
-  research note collects sources for a chemical QNN-ResNet as the Soul
+  research note collects sources for a chemical QNN-ResNet as the Phase state
   ([note](.scratch/seelen-modell/research-qnn-resnet.md), PR #54, in German).
 - **Real language models (PR #33).** The separate package `backend-ollama` with the program
   `brut-breed-ollama`; see "Real models through Ollama". The first three runs on the H200
@@ -103,7 +103,7 @@ Status on 2026-11-02.
 
 **Being built**
 
-- **A Soul model that works.** A search for a Soul model that changes outcomes early and often,
+- **A Phase state model that works.** A search for a Phase state model that changes outcomes early and often,
   so that its effect can be measured. Two candidates earned no go (see above). The owner
   decides whether the search goes on, and with which candidate.
 
@@ -114,8 +114,9 @@ Status on 2026-11-02.
 - **LLMs use CNNs (design written, pull request follows).** F1: a CNN as a Worker in a
   Cascade. F2: a language model as Architect that proposes CNN blueprints. F3: a CNN as a
   tool that the language model calls, at most 3 calls per answer.
-- **Chemical networks (research done, PR #37).** Chemical reaction networks as generalized
-  neural networks, a later model kind. The note with 74 sources and four tickets for first
+- **Chemical reaction networks (research done, PR #37).** Chemical reaction networks (CRNs)
+  as a later model kind: with rational weights, rate-independent CRNs and ReLU networks compute the same
+  functions, and mass-action CRNs compute more (research note, section 2). The note with 74 sources and four tickets for first
   prototypes are in [.scratch/chemische-netze/](.scratch/chemische-netze/map.md).
 
 **Parked**
@@ -641,7 +642,7 @@ Details are in [docs/STAGE2C_CASCADE_BREEDING.md](docs/STAGE2C_CASCADE_BREEDING.
 section 5.
 
 Since step 1, every Run writes one `state` line to its log after each committed
-generation. It holds six observables of the "universe": performance, diversity (with the
+generation. It holds six observables of the generation: performance, diversity (with the
 Shannon entropy of the building blocks), lineage, honesty, judging and cost. The line
 depends only on committed state. So it is the same after a kill switch and a resume as
 in a straight Run. The wall time per generation goes to `timings.jsonl`; that file is not
@@ -796,7 +797,7 @@ measured 143 771 MiB of GPU memory, 16 vCPU and 196 GB of RAM on it.
 through the API. A shutdown from inside the VM does not stop billing (according to the Nebius
 documentation). Disks are billed also while the VM is stopped.
 
-## Universes that invent (step 1)
+## Circuit synthesis (step 1)
 
 Status: built; the counted experiment has run. The six decisions below were confirmed on
 2026-10-30, decision 5 first with the threshold 20 and at most 60 pairs. Its
@@ -814,15 +815,15 @@ the experiment is pre-registered in
 [.scratch/universum-erfinden/spec.md](.scratch/universum-erfinden/spec.md), with the
 tickets in `.scratch/universum-erfinden/issues/`. Step 1 covers tickets 01 to 03.
 
-Above all, the breeding should **invent**: produce artefacts that an exact checker
-confirms as correct, that beat a pre-registered reference, and that are new. The first
+The long-term aim is circuits that an exact checker confirms as correct, that beat a
+pre-registered reference, and that a literature check finds new. The first
 field is quantum circuits over the gates H, S, S†, T, T†, X, Z and CNOT. As a positive
 control, step 1 first measures whether breeding rediscovers the best known T and CNOT
 counts that its seed Cascades miss.
 
 Built:
 
-- **Universe observables** (ticket 01): the `state` line per generation, see above.
+- **Generation observables** (ticket 01): the `state` line per generation, see above.
 - **One breeder for every kind of task:** the evaluator side of a task kind (`Domain`)
   never sees a Cascade; the breeder side (`GenePool`) supplies the seeds, the phrase
   pool, the Mutator's brief and an admission rule. Grid puzzles and circuits share one
@@ -841,7 +842,7 @@ Built:
   - Correctness is scored first, then the T count, then the CNOT count.
   - An exact answer below a proven or derived bound stops the Run with an integrity
     alarm.
-  - An exact answer below a best-known count is recorded as an invention candidate, with
+  - An exact answer below a best-known count is recorded as an improvement candidate, with
     `literature_checked = false` until a human has checked the literature.
 - **Positive control** (`src/cascade/designer.rs`, `src/cascade/circuit_genes.rs`): a
   simulated circuit designer under the model tags `sim:small` and `sim:large`. The
@@ -878,7 +879,7 @@ froze the pre-registration. Decision 5 is shown in that version:
    "9 of 10", whose bound was 11/1024 = 0.0107; the sequential rule replaces it.
 6. The panels have 33 search and 22 select tasks.
 
-## The Soul (step 2)
+## The Phase state (step 2)
 
 Status: built and off by default; its pilot found no effect, so the counted comparison is not run
 (PR #50). Described in
@@ -888,21 +889,21 @@ Specification: [.scratch/seele-und-kappa/spec.md](.scratch/seele-und-kappa/spec.
 tickets in `.scratch/seele-und-kappa/issues/`; the decisions are Q42 to Q46 and Q51 to Q74 of
 `.scratch/universum-erfinden/spec.md`.
 
-Every Worker carries a Soul: one integer phase per hypothesis family of the Domain, inherited and
+Every Worker carries a Phase state: one integer phase per hypothesis family of the Domain, inherited and
 never shown to a model. Each task gives every family a strength (circuits: the families of the
-routes that step 1 pinned; grids: the families of the hidden rule). The Soul shows itself only
-through its Character, the squared magnitude of the sum of its phasors weighted by these
+routes that step 1 pinned; grids: the families of the hidden rule). The Phase state shows itself only
+through its Interference level, the squared magnitude of the sum of its phasors weighted by these
 strengths. In a Stage vote the judges' phasors add, and the squared magnitude decides; a tie goes
 to the number of verdicts, then to the order. Every judgment with a reply is an Observation that
 pulls the observed Worker's phases toward the observer's by κ times their gap, and the observer's
-back by half of that. Children inherit birth Souls and κ by Souletics (copy, mix, a small random step, now and
-then a new Soul) and are imprinted toward their parents' current Souls after their first task.
+back by half of that. Children inherit birth Phase states and κ by Phase inheritance (copy, mix, a small random step, now and
+then a new Phase state) and are imprinted toward their parents' current Phase states after their first task.
 The simulated models read the phases only where they would otherwise take the first of equally
 good answers or flip a coin, so costs, scores and the calibration of step 1 stay as they are.
 
-`--soul s|v|k` sets one of the three arms of the pilot's comparison: S, the Soul; V, the same
-Soul read only as signs, the real-valued control; K, the Soul with κ fixed at 0. Without `--soul`
-a Run has no Soul and writes the same bytes as before step 2. A reproducible Run on pilot seed
+`--soul s|v|k` sets one of the three arms of the pilot's comparison: S, the Phase state; V, the same
+Phase state read only as signs, the real-valued control; K, the Phase state with κ fixed at 0. Without `--soul`
+a Run has no Phase state and writes the same bytes as before step 2. A reproducible Run on pilot seed
 901:
 
 ```sh
@@ -911,7 +912,7 @@ cargo build --release
   --children 8 --generations 60 --seed 901 --max-calls 200000 --soul s
 ./target/release/brut-breed --out runs/s901-S --verify
 
-# The Character of every Worker, recomputed from the record
+# The Interference level of every Worker, recomputed from the record
 cargo run --release --example soul_character -- runs/s901-S
 ```
 
@@ -929,8 +930,8 @@ brut-breed: 2046 events, hash chain intact, head e38339538f19d85fccd1d1a7a1c3a04
 
 The numbers of the presets (κ of the seeds 0.2, its step 0.02, a phase step of 512 units, θ = 1)
 are the placeholders, which the pilot kept. For a finished Run
-with Souls, on circuits and on grids, `--verify` also ties every member's Soul records and current
-Souls to the log. Finer settings come as a `soul` object in `--config`; `--soul` next to one is
+with Phase states, on circuits and on grids, `--verify` also ties every member's Phase state records and current
+Phase states to the log. Finer settings come as a `soul` object in `--config`; `--soul` next to one is
 wrong usage, and a resume refuses `--soul`. The pilot seeds 901 to 923 never count.
 
 ## Building blocks
@@ -941,8 +942,8 @@ wrong usage, and a resume refuses `--soul`. The pilot seeds 901 to 923 never cou
 | Cascades and variation | genome and limits, mutation and crossover, Mutator requests | `src/cascade/genome.rs`, `src/cascade/variation.rs` |
 | Grid puzzles | puzzle generator, prompt protocol, simulated model | `src/cascade/puzzle.rs`, `src/cascade/sim.rs` |
 | Seam | task kind (`Domain`) and genes (`GenePool`) | `src/cascade/domain.rs` |
-| Observables | the `state` line per generation, with the `soul` group in Runs with Souls | `src/cascade/observe.rs` |
-| Soul | Soul, Character, complex vote, Observations, Souletics; Upbringing | `src/cascade/soul.rs`, `src/cascade/upbringing.rs` |
+| Observables | the `state` line per generation, with the `soul` group in Runs with Phase states | `src/cascade/observe.rs` |
+| Phase state | Phase state, Interference level, complex vote, Observations, Phase inheritance; Parent transfer | `src/cascade/soul.rs`, `src/cascade/upbringing.rs` |
 | Qubits | exact simulator, text protocol for circuits | `src/cascade/qubit.rs`, `src/cascade/circuit_text.rs` |
 | Circuits | target library, tasks, scoring, rediscovery | `src/cascade/circuit.rs` |
 | Positive control | simulated designer, seed Cascades, phrase pool | `src/cascade/designer.rs`, `src/cascade/circuit_genes.rs` |
@@ -975,11 +976,11 @@ the scan is a strict filter, not a proof.
   processes and with 1 and 4 threads, stop and resume, `--verify` against a changed
   `rediscovery.json`, refused promotion), pins the calibration of the positive control
   and compares the exact simulator with `src/quantum.rs`.
-- `tests/soul.rs` checks step 2. Without Souls nothing changes: the seed ids, the prompts, the
+- `tests/soul.rs` checks step 2. Without Phase states nothing changes: the seed ids, the prompts, the
   settings, and in a release test (`cargo test --release --test soul -- --ignored`) the head
   hash of the step 1 pilot. With `--soul` it runs both Domains: the presets, equal files across
-  processes and with 1 and 4 threads in each arm, `--verify` against tampered Souls, refused
-  promotion, the rediscovery count, and the Character example against `character()`.
+  processes and with 1 and 4 threads in each arm, `--verify` against tampered Phase states, refused
+  promotion, the rediscovery count, and the Interference level example against `character()`.
 
 ## Limits
 
@@ -990,7 +991,7 @@ the scan is a strict filter, not a proof.
   estimate how high the pass rate is, and it says nothing about real language models. What
   the experiment and the pilot show and what they do not is in
   [docs/STEP1_CIRCUITS.md](docs/STEP1_CIRCUITS.md), section 8.
-- Step 2: Soul, Character and Coupling strength are terms of a model, not physics, and say
-  nothing about souls in nature. The comparison has not run yet. With the simulated designer the
-  Soul acts mainly through the vote, the Observations and Upbringing; on pilot seed 901 it
+- Step 2: Phase state, Interference level and Coupling strength are terms of a model of the
+  breeder and make no claim about physical or living systems. The comparison has not run yet. With the simulated designer the
+  Phase state acts mainly through the vote, the Observations and Parent transfer; on pilot seed 901 it
   changed no outcome up to generation 60 ([docs/STEP2_SOUL.md](docs/STEP2_SOUL.md), section 4).

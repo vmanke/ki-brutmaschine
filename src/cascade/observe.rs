@@ -1,4 +1,4 @@
-//! Universe observables (step 1, ticket 01): what one committed generation of a Run looks
+//! Generation observables (step 1, ticket 01): what one committed generation of a Run looks
 //! like, logged as one `state` event.
 //!
 //! Six groups: performance, diversity, the lineage tree, honesty, judging and cost. Each is
@@ -47,7 +47,7 @@ use crate::util::sha256_hex;
 
 /// The observables of one committed generation: the payload of a `state` event.
 #[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
-pub struct UniverseState {
+pub struct GenerationState {
     pub generation: usize,
     pub performance: Performance,
     pub diversity: Diversity,
@@ -384,8 +384,8 @@ pub struct ObserveInput<'a, A> {
 }
 
 /// The observables of one committed generation.
-pub fn observe<A: Serialize>(input: &ObserveInput<'_, A>) -> UniverseState {
-    UniverseState {
+pub fn observe<A: Serialize>(input: &ObserveInput<'_, A>) -> GenerationState {
+    GenerationState {
         generation: input.generation,
         performance: performance(input),
         diversity: diversity(input),

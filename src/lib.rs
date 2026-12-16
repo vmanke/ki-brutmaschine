@@ -39,7 +39,7 @@ pub mod meta_report;
 pub mod model;
 pub mod nn;
 pub mod promote;
-// Universes that invent (spec .scratch/universum-erfinden): exact qubit simulator.
+// Circuit synthesis (spec .scratch/universum-erfinden): exact qubit simulator.
 pub mod quantum;
 pub mod safety;
 pub mod score;

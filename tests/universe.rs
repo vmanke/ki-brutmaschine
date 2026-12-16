@@ -26,7 +26,7 @@ use brutmaschine::cascade::arena::{
 };
 use brutmaschine::cascade::domain::{CircuitConfig, DomainConfig, GenePool, GridDomain};
 use brutmaschine::cascade::genome::{CascadeLimits, Section, seed_cascades};
-use brutmaschine::cascade::observe::UniverseState;
+use brutmaschine::cascade::observe::GenerationState;
 use brutmaschine::cascade::sim::SimModel;
 use brutmaschine::cascade::variation::{llm_crossover_request, llm_mutate_request};
 use brutmaschine::util::sha256_hex;
@@ -244,7 +244,7 @@ fn grid_settings_keep_their_hashes() {
 }
 
 /// The state events of `events`, in order.
-fn states(events: &[Event]) -> Vec<&UniverseState> {
+fn states(events: &[Event]) -> Vec<&GenerationState> {
     events
         .iter()
         .filter_map(|e| match e {
